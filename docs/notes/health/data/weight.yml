@@ -95,5 +95,5 @@ weeks:
   # Week 18 — Mon 2026-11-23
   - days: [82.50, 82.50, 81.90, 81.90, 82.30, 82.30, 82.30]
   # Week 19 — Mon 2026-11-30
-  - days: [82.30, 82.80, null, null, null, null, null]
+  - days: [82.30, 82.80, 82.80, null, null, null, null]
 
