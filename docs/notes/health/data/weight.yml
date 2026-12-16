@@ -99,5 +99,5 @@ weeks:
   # Week 20 — Mon 2026-12-07
   - days: [83.10, 83.10, 83.40, 81.90, 82.50, 81.90, 81.90]
   # Week 21 — Mon 2026-12-14
-  - days: [82.60, 82.60, null, null, null, null, null]
+  - days: [82.60, 82.60, 82.10, null, null, null, null]
 
