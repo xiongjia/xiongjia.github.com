@@ -25,9 +25,9 @@ Usage:
 
 from __future__ import annotations
 
+import gzip
 import json
 import os
-import subprocess
 import sys
 import time
 from datetime import datetime
@@ -43,6 +43,8 @@ import yaml
 from scripts.bucket_sync import _rclone_path, resolve_remote
 from shared.env import load_env_files
 from shared.mkdocs_yaml import load_extra
+from shared.rclone import NETWORK_FLAGS
+from shared.rclone import run as run_rclone
 
 load_env_files()
 
@@ -295,6 +297,20 @@ def _pace_from_speed(speed_mps: float) -> str:
     return f"{m}:{s:02d}"
 
 
+def _gunzip_if_needed(path: Path) -> None:
+    """Decompress a gzip-compressed cache payload in place.
+
+    ``splits.json`` is uploaded as gzip (``Content-Encoding: gzip``); rclone is
+    asked to decompress via ``--s3-decompress``, but this guards against a
+    download that still lands compressed bytes (e.g. older rclone / proxy).
+    """
+    if not path.is_file():
+        return
+    data = path.read_bytes()
+    if data[:2] == b"\x1f\x8b":
+        path.write_bytes(gzip.decompress(data))
+
+
 def _seed_cache_from_bucket() -> None:
     """Seed the local splits cache from the R2 bucket when missing/empty.
 
@@ -327,15 +343,28 @@ def _seed_cache_from_bucket() -> None:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         src = f"{rpath}{data_key}"
         print(f"  seeding cache from bucket: {src}")
-        rc = subprocess.call(
-            ["rclone", "copyto", src, str(CACHE_FILE), "--s3-no-check-bucket", "--quiet"],
+        proc = run_rclone(
+            [
+                "rclone",
+                "copyto",
+                src,
+                str(CACHE_FILE),
+                "--s3-no-check-bucket",
+                "--s3-decompress",
+                "--quiet",
+                *NETWORK_FLAGS,
+            ],
             timeout=120,  # TimeoutExpired → except below → falls back to full sync
+            label="sync-running",
         )
-        if rc != 0:
+        if proc.returncode != 0:
             print(
-                f"  ⚠️  bucket cache seed failed (rclone exit {rc}) — falling back to full sync",
+                f"  ⚠️  bucket cache seed failed (rclone exit {proc.returncode}) — "
+                "falling back to full sync",
                 file=sys.stderr,
             )
+            return
+        _gunzip_if_needed(CACHE_FILE)
     except Exception as e:
         print(
             f"  ⚠️  bucket cache seed failed ({e}) — falling back to full sync",

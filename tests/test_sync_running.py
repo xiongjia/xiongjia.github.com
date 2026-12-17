@@ -366,6 +366,12 @@ def _bucket_cfg() -> dict:
     }
 
 
+def _completed(cmd, rc):
+    import subprocess as _subprocess
+
+    return _subprocess.CompletedProcess(cmd, rc)
+
+
 def test_seed_cache_skips_when_warm(tmp_path, monkeypatch):
     """A non-empty local cache means no bucket round-trip."""
     import sync_running as sr
@@ -376,7 +382,7 @@ def test_seed_cache_skips_when_warm(tmp_path, monkeypatch):
     monkeypatch.setattr(sr, "CACHE_DIR", tmp_path)
 
     called = []
-    monkeypatch.setattr(sr.subprocess, "call", lambda *a, **k: called.append(a) or 0)
+    monkeypatch.setattr(sr, "run_rclone", lambda cmd, **k: called.append(cmd) or _completed(cmd, 0))
     sr._seed_cache_from_bucket()
     assert called == []
 
@@ -392,19 +398,43 @@ def test_seed_cache_pulls_bucket_when_missing(tmp_path, monkeypatch):
     monkeypatch.setattr(sr, "resolve_remote", lambda *a, **k: "r2")
 
     cmds = []
-    monkeypatch.setattr(sr.subprocess, "call", lambda *a, **k: cmds.append(a[0]) or 0)
+    monkeypatch.setattr(sr, "run_rclone", lambda cmd, **k: cmds.append(cmd) or _completed(cmd, 0))
     sr._seed_cache_from_bucket()
 
-    assert cmds == [
-        [
-            "rclone",
-            "copyto",
-            "r2:web-assets/data/metadata/running/splits.json",
-            str(cache),
-            "--s3-no-check-bucket",
-            "--quiet",
-        ],
+    cmd = cmds[0]
+    assert cmd[:5] == [
+        "rclone",
+        "copyto",
+        "r2:web-assets/data/metadata/running/splits.json",
+        str(cache),
+        "--s3-no-check-bucket",
     ]
+    assert "--s3-decompress" in cmd
+    assert "--quiet" in cmd
+    assert "--retries" in cmd
+    assert "--low-level-retries" in cmd
+
+
+def test_seed_cache_decompresses_gzip_payload(tmp_path, monkeypatch):
+    """A gzip-encoded remote object lands as plain JSON locally."""
+    import gzip as _gzip
+
+    import sync_running as sr
+
+    cache = tmp_path / "splits.json"
+    monkeypatch.setattr(sr, "CACHE_FILE", cache)
+    monkeypatch.setattr(sr, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(sr, "load_extra", lambda *a, **k: _bucket_cfg())
+    monkeypatch.setattr(sr, "resolve_remote", lambda *a, **k: "r2")
+
+    def _fake_run(cmd, **k):
+        cache.write_bytes(_gzip.compress(b'{"activities": []}'))
+        return _completed(cmd, 0)
+
+    monkeypatch.setattr(sr, "run_rclone", _fake_run)
+    sr._seed_cache_from_bucket()
+
+    assert cache.read_bytes() == b'{"activities": []}'
 
 
 def test_seed_cache_rclone_failure_does_not_raise(tmp_path, monkeypatch, capsys):
@@ -416,7 +446,7 @@ def test_seed_cache_rclone_failure_does_not_raise(tmp_path, monkeypatch, capsys)
     monkeypatch.setattr(sr, "CACHE_DIR", tmp_path)
     monkeypatch.setattr(sr, "load_extra", lambda *a, **k: _bucket_cfg())
     monkeypatch.setattr(sr, "resolve_remote", lambda *a, **k: "r2")
-    monkeypatch.setattr(sr.subprocess, "call", lambda *a, **k: 1)  # rclone fails
+    monkeypatch.setattr(sr, "run_rclone", lambda cmd, **k: _completed(cmd, 1))
 
     sr._seed_cache_from_bucket()  # must not raise
     assert "full sync" in capsys.readouterr().err
@@ -432,7 +462,7 @@ def test_seed_cache_missing_mapping_skips(tmp_path, monkeypatch):
     monkeypatch.setattr(sr, "load_extra", lambda *a, **k: {"mappings": []})
 
     called = []
-    monkeypatch.setattr(sr.subprocess, "call", lambda *a, **k: called.append(a) or 0)
+    monkeypatch.setattr(sr, "run_rclone", lambda cmd, **k: called.append(cmd) or _completed(cmd, 0))
     sr._seed_cache_from_bucket()
     assert called == []
 
@@ -449,10 +479,10 @@ def test_seed_cache_timeout_falls_back(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(sr, "load_extra", lambda *a, **k: _bucket_cfg())
     monkeypatch.setattr(sr, "resolve_remote", lambda *a, **k: "r2")
 
-    def _hang(*a, **k):
-        raise _subprocess.TimeoutExpired(cmd=a[0], timeout=k.get("timeout"))
+    def _hang(cmd, **k):
+        raise _subprocess.TimeoutExpired(cmd=cmd, timeout=k.get("timeout"))
 
-    monkeypatch.setattr(sr.subprocess, "call", _hang)
+    monkeypatch.setattr(sr, "run_rclone", _hang)
     sr._seed_cache_from_bucket()  # must not raise
     assert "falling back to full sync" in capsys.readouterr().err
 
