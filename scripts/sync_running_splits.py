@@ -13,17 +13,31 @@ Usage:
 
 from __future__ import annotations
 
+import gzip
 import os
 import sys
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from scripts.bucket_sync import _rclone_path, _run, resolve_remote
+from scripts.bucket_sync import _rclone_path, resolve_remote
 from shared.env import load_env_files
 from shared.mkdocs_yaml import load_extra
+from shared.rclone import NETWORK_FLAGS
+from shared.rclone import run as run_rclone
 
 CACHE_FILE = Path(__file__).resolve().parent.parent / ".running" / "splits.json"
+
+
+def _gzip_temp(src: Path) -> Path:
+    """Compress *src* to a temp .json.gz file; caller unlinks it."""
+    fd, name = tempfile.mkstemp(prefix="splits-", suffix=".json.gz")
+    os.close(fd)
+    path = Path(name)
+    with gzip.open(path, "wb", compresslevel=9) as fh:
+        fh.write(src.read_bytes())
+    return path
 
 
 def _resolve_mapping(cfg: dict) -> dict:
@@ -55,23 +69,36 @@ def main() -> int:
         "true",
     )
 
-    cmd = [
-        "rclone",
-        "copyto",
-        str(CACHE_FILE),
-        f"{rpath}{data_key}",
-        "--progress",
-        "--verbose",
-        "--s3-no-check-bucket",
-    ]
-    if not confirm:
-        cmd.append("--dry-run")
+    # Upload gzipped bytes with Content-Encoding: gzip; browsers (and
+    # Cloudflare) negotiate it transparently, cutting ~760 KiB to ~150 KiB.
+    compressed = _gzip_temp(CACHE_FILE)
+    try:
+        cmd = [
+            "rclone",
+            "copyto",
+            str(compressed),
+            f"{rpath}{data_key}",
+            "--progress",
+            "--verbose",
+            "--s3-no-check-bucket",
+            "--header-upload",
+            "Content-Encoding: gzip",
+            "--header-upload",
+            "Content-Type: application/json",
+            *NETWORK_FLAGS,
+        ]
+        if not confirm:
+            cmd.append("--dry-run")
 
-    print(
-        f"sync-running-splits: upload {CACHE_FILE} -> {rpath}{data_key}"
-        + (" (dry-run)" if not confirm else "")
-    )
-    return _run(cmd)
+        raw_size = CACHE_FILE.stat().st_size
+        gz_size = compressed.stat().st_size
+        print(
+            f"sync-running-splits: upload {CACHE_FILE} ({raw_size} B -> {gz_size} B gzip) "
+            f"-> {rpath}{data_key}" + (" (dry-run)" if not confirm else "")
+        )
+        return run_rclone(cmd, label="sync-running-splits").returncode
+    finally:
+        compressed.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":
