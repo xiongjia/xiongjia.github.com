@@ -1,7 +1,302 @@
 {
  "count": 200,
- "first_date": "2016-05-21",
+ "first_date": "2016-05-28",
  "items": [
+  {
+   "casts": [
+    "Vin Diesel（范·迪塞尔）",
+    "Paul Walker（保罗·沃克）",
+    "Jason Statham（杰森·斯坦森）",
+    "Michelle Rodriguez（米歇尔·罗德里格兹）",
+    "Jordana Brewster（乔丹娜·布鲁斯特）",
+    "Tyrese Gibson（泰瑞斯·吉布森）",
+    "卢达克里斯",
+    "Dwayne Johnson（道恩·强森）",
+    "Lucas Black（卢卡斯·布莱克）",
+    "Kurt Russell（库尔特·拉塞尔）"
+   ],
+   "category": "feature",
+   "cover": "covers/23761370/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/23761370/01.webp",
+   "date": "2016-05-28",
+   "directors": [
+    "温子仁"
+   ],
+   "douban_score": 8.4,
+   "genres": [
+    "动作",
+    "犯罪"
+   ],
+   "id": "23761370",
+   "missing": false,
+   "original_title": "Furious 7",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "中国",
+    "日本"
+   ],
+   "runtime": 137,
+   "slug": "furious-7",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "速度与激情7",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/23761370/",
+   "writers": [
+    "克里斯·摩根",
+    "盖瑞·斯科特·汤普森"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "Vin Diesel（范·迪塞尔）",
+    "Paul Walker（保罗·沃克）",
+    "Michelle Rodriguez（米歇尔·罗德里格兹）",
+    "Jordana Brewster（乔丹娜·布鲁斯特）",
+    "Gal Gadot（盖尔·加朵）",
+    "John Ortiz（约翰·奥提兹）",
+    "拉兹·阿隆索",
+    "Shea Whigham（谢伊·惠格姆）",
+    "Liza Lapira（莉萨·拉皮拉）",
+    "姜成镐"
+   ],
+   "category": "feature",
+   "cover": "covers/2132930/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2132930/01.webp",
+   "date": "2016-05-28",
+   "directors": [
+    "林诣彬"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "动作",
+    "犯罪"
+   ],
+   "id": "2132930",
+   "missing": false,
+   "original_title": "Fast & Furious",
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 107,
+   "slug": "fast-furious",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "速度与激情4",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/2132930/",
+   "writers": [
+    "克里斯·摩根",
+    "盖瑞·斯科特·汤普森"
+   ],
+   "year": 2009
+  },
+  {
+   "casts": [
+    "Lucas Black（卢卡斯·布莱克）",
+    "Nathalie Kelley（纳塔莉·凯利）",
+    "姜成镐",
+    "Brian Tee（布莱恩·泰）",
+    "鲍沃",
+    "莱昂纳多·南",
+    "布莱恩·古德曼",
+    "千叶真一",
+    "扎切里·泰·布莱恩",
+    "北川景子"
+   ],
+   "category": "feature",
+   "cover": "covers/1652618/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1652618/01.webp",
+   "date": "2016-05-28",
+   "directors": [
+    "林诣彬"
+   ],
+   "douban_score": 7.1,
+   "genres": [
+    "动作",
+    "犯罪"
+   ],
+   "id": "1652618",
+   "missing": false,
+   "original_title": "The Fast and the Furious: Tokyo Drift",
+   "pending": false,
+   "rating": 1,
+   "regions": [
+    "美国",
+    "德国",
+    "日本"
+   ],
+   "runtime": 104,
+   "slug": "the-fast-and-the-furious-tokyo-drift",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "ENU"
+   ],
+   "title": "速度与激情3：东京漂移",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1652618/",
+   "writers": [
+    "克里斯·摩根"
+   ],
+   "year": 2006
+  },
+  {
+   "casts": [
+    "Alan Cumming（艾伦·卡明）",
+    "Garret Dillahunt（加瑞特·迪拉胡特）",
+    "Frances Fisher（弗兰西丝·费舍）",
+    "Gregg Henry（格雷格·亨利）",
+    "Jamie Anne Allman（杰米·安妮·奥尔曼）"
+   ],
+   "category": "feature",
+   "cover": "covers/6873747/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6873747/01.webp",
+   "date": "2016-05-22",
+   "directors": [
+    "Travis Fine（特拉维斯·费恩）"
+   ],
+   "douban_score": 8.0,
+   "genres": [
+    "剧情",
+    "同性"
+   ],
+   "id": "6873747",
+   "missing": false,
+   "original_title": "Any Day Now",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 97,
+   "slug": "any-day-now",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "爱若此时",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/6873747/",
+   "writers": [
+    "Travis Fine（特拉维斯·费恩）",
+    "乔治·阿瑟·布鲁姆"
+   ],
+   "year": 2012
+  },
+  {
+   "casts": [
+    "铃木亮平",
+    "永野芽郁",
+    "坂口健太郎",
+    "森高爱",
+    "高桥春织",
+    "恒松祐里",
+    "伊藤健太郎",
+    "小松直树",
+    "中尾明庆",
+    "高田里穗"
+   ],
+   "category": "feature",
+   "cover": "covers/26386691/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26386691/01.webp",
+   "date": "2016-05-22",
+   "directors": [
+    "河合勇人"
+   ],
+   "douban_score": 7.4,
+   "genres": [
+    "喜剧"
+   ],
+   "id": "26386691",
+   "missing": false,
+   "original_title": "俺物語!!",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 105,
+   "slug": "ore-monogatari",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "Animation"
+   ],
+   "title": "俺物语",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26386691/",
+   "writers": [
+    "野木亚纪子"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "Nikolaj Coster-Waldau（尼古拉·科斯特-瓦尔道）",
+    "Brenton Thwaites（布伦顿·思韦茨）",
+    "Gerard Butler（杰拉德·巴特勒）",
+    "Chadwick Boseman（查德维克·博斯曼）",
+    "Elodie Yung（艾洛蒂·袁）",
+    "考特尼·伊顿",
+    "Rufus Sewell（卢夫斯·塞维尔）",
+    "Geoffrey Rush（杰弗里·拉什）",
+    "布莱恩·布朗",
+    "Rachael Blake（瑞切尔·布莱克）"
+   ],
+   "category": "feature",
+   "comment": "大魔王多死於不補刀...",
+   "cover": "covers/26662345/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26662345/01.webp",
+   "date": "2016-05-21",
+   "directors": [
+    "Alex Proyas（亚历克斯·普罗亚斯）"
+   ],
+   "douban_score": 6.6,
+   "genres": [
+    "动作",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "26662345",
+   "missing": false,
+   "original_title": "Gods of Egypt",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "澳大利亚"
+   ],
+   "runtime": 127,
+   "slug": "gods-of-egypt",
+   "status": "collect",
+   "tags": [
+    "ENU",
+    "Movie"
+   ],
+   "title": "神战：权力之眼",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26662345/",
+   "writers": [
+    "马特·萨兹马",
+    "伯克·沙普利斯"
+   ],
+   "year": 2016
+  },
   {
    "casts": [
     "Paul Walker（保罗·沃克）",
@@ -9687,282 +9982,7 @@
     "海伦·埃德蒙森"
    ],
    "year": 2015
-  },
-  {
-   "casts": [
-    "北野武",
-    "关口雄介",
-    "岸本加世子",
-    "吉行和子",
-    "细川典江",
-    "大家由祐子",
-    "磨赤儿",
-    "铃木忠幸",
-    "井手博士",
-    "今村鼠"
-   ],
-   "category": "feature",
-   "comment": "配乐好棒...看了结尾的字幕，久石让！",
-   "cover": "covers/1293359/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1293359/01.webp",
-   "date": "2015-10-06",
-   "directors": [
-    "北野武"
-   ],
-   "douban_score": 8.9,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "1293359",
-   "missing": false,
-   "original_title": "菊次郎の夏",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 121,
-   "slug": "kikujiro-no-natsu",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "菊次郎的夏天",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1293359/",
-   "writers": [
-    "北野武"
-   ],
-   "year": 1999
-  },
-  {
-   "casts": [
-    "Antonio Banderas（安东尼奥·班德拉斯）",
-    "Eric Bauza（艾瑞克·鲍扎）",
-    "Tim Conway（蒂姆·康威）",
-    "Eddie Deezen（埃迪·狄森）",
-    "罗伯·鲍森",
-    "凯文·迈克尔·理查德森",
-    "艾普尔·斯图瓦特",
-    "克里·萨莫",
-    "Billy West（比利·维斯特）",
-    "卡洛斯·阿拉斯拉奇"
-   ],
-   "category": "anime",
-   "cover": "covers/11808948/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/11808948/01.webp",
-   "date": "2015-10-06",
-   "directors": [
-    "Paul Tibbitt（保罗·提比特）",
-    "Mike Mitchell（迈克·米切尔）"
-   ],
-   "douban_score": 7.7,
-   "genres": [
-    "喜剧",
-    "动画",
-    "冒险"
-   ],
-   "id": "11808948",
-   "missing": false,
-   "original_title": "The SpongeBob Movie: Sponge Out of Water",
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 93,
-   "slug": "the-spongebob-movie-sponge-out-of-water",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "海绵宝宝",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/11808948/",
-   "writers": [
-    "格伦·伯杰",
-    "乔纳森·阿里斯",
-    "史蒂芬·海伦伯格"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "郑拓疆",
-    "戴安娜",
-    "张宇"
-   ],
-   "category": "feature",
-   "cover": "covers/26582799/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26582799/01.webp",
-   "date": "2015-10-05",
-   "directors": [
-    "带路"
-   ],
-   "douban_score": 5.4,
-   "genres": [
-    "爱情"
-   ],
-   "id": "26582799",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 80,
-   "slug": "my-wife-is-not-an-adult",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "我的老婆未成年",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26582799/",
-   "writers": [
-    "带路"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "Sandra Bullock（桑德拉·布洛克）",
-    "Jon Hamm（乔恩·哈姆）",
-    "Michael Keaton（迈克尔·基顿）",
-    "Allison Janney（艾莉森·珍妮）",
-    "Steve Coogan（史蒂夫·库根）",
-    "Jennifer Saunders（珍妮弗·桑德斯）",
-    "Geoffrey Rush（杰弗里·拉什）",
-    "Steve Carell（史蒂夫·卡瑞尔）",
-    "Pierre Coffin（皮埃尔·柯芬）",
-    "凯蒂·米克松"
-   ],
-   "category": "anime",
-   "cover": "covers/11624706/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/11624706/01.webp",
-   "date": "2015-10-05",
-   "directors": [
-    "Kyle Balda（凯尔·巴尔达）",
-    "Pierre Coffin（皮埃尔·柯芬）"
-   ],
-   "douban_score": 7.9,
-   "genres": [
-    "喜剧",
-    "动画"
-   ],
-   "id": "11624706",
-   "missing": false,
-   "original_title": "Minions",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 91,
-   "slug": "minions",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "小黄人大眼萌",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/11624706/",
-   "writers": [
-    "布莱恩·林奇"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "新垣结衣"
-   ],
-   "category": "documentary",
-   "cover": "covers/26387746/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26387746/01.webp",
-   "date": "2015-10-04",
-   "directors": [
-    "NHK"
-   ],
-   "douban_score": 8.7,
-   "episodes": 3,
-   "genres": [
-    "纪录片"
-   ],
-   "id": "26387746",
-   "missing": false,
-   "original_title": "生命大躍進",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 54,
-   "slug": "seimeidaiyakushin",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "生命大跃进",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/26387746/",
-   "writers": [
-    "NHK"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "梁洛施",
-    "黄秋生",
-    "田朴珺",
-    "贾晓晨",
-    "曾国祥",
-    "何超仪",
-    "詹瑞文",
-    "余文乐"
-   ],
-   "category": "feature",
-   "cover": "covers/1468155/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1468155/01.webp",
-   "date": "2015-10-04",
-   "directors": [
-    "彭浩翔"
-   ],
-   "douban_score": 7.6,
-   "genres": [
-    "剧情"
-   ],
-   "id": "1468155",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "香港"
-   ],
-   "runtime": 91,
-   "slug": "isabella",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "伊莎贝拉",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1468155/",
-   "writers": [
-    "彭浩翔",
-    "彭秀慧",
-    "曾国祥",
-    "尹志文"
-   ],
-   "year": 2006
   }
  ],
- "last_date": "2015-10-04"
+ "last_date": "2015-10-06"
 }

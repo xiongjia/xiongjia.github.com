@@ -1,7 +1,328 @@
 {
  "count": 200,
- "first_date": "2014-09-29",
+ "first_date": "2014-10-03",
  "items": [
+  {
+   "casts": [
+    "本田翼",
+    "小田切让",
+    "青柳翔",
+    "和田聪宏",
+    "永冈佑",
+    "木南晴夏",
+    "宇野祥平",
+    "河井青叶"
+   ],
+   "category": "series",
+   "comment": "\"赤果果\"得美化加班...",
+   "cover": "covers/21328758/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/21328758/01.webp",
+   "date": "2014-10-03",
+   "directors": [
+    "山下敦弘",
+    "今泉力哉"
+   ],
+   "douban_score": 7.4,
+   "episodes": 12,
+   "genres": [
+    "剧情"
+   ],
+   "id": "21328758",
+   "missing": false,
+   "original_title": "午前3時の無法地帯",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 12,
+   "slug": "douban-21328758",
+   "status": "collect",
+   "tags": [
+    "Teleplay",
+    "Animation",
+    "JPN"
+   ],
+   "title": "凌晨三点的混乱地带",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/21328758/",
+   "writers": [
+    "高田亮"
+   ],
+   "year": 2013
+  },
+  {
+   "casts": [
+    "北川景子",
+    "原田美枝子",
+    "贯地谷栞",
+    "平冈祐太",
+    "高桥一生",
+    "室井滋",
+    "片冈鹤太郎",
+    "大杉涟",
+    "松冈昌宏"
+   ],
+   "category": "feature",
+   "comment": "囧子姐姐好刀功啊...",
+   "cover": "covers/25872179/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25872179/01.webp",
+   "date": "2014-10-02",
+   "directors": [
+    "片山修"
+   ],
+   "douban_score": 6.7,
+   "genres": [
+    "古装"
+   ],
+   "id": "25872179",
+   "missing": false,
+   "original_title": "みをつくし料理帖 パート2",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": null,
+   "slug": "douban-25872179",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "SP",
+    "JPN"
+   ],
+   "title": "澪之料理帖2",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/25872179/",
+   "writers": [
+    "髙田郁（原作）",
+    "吉田紀子"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "松隆子",
+    "倍赏千惠子",
+    "黑木华",
+    "片冈孝太郎",
+    "吉冈秀隆",
+    "妻夫木聪",
+    "夏川结衣",
+    "吉行和子",
+    "林家正藏",
+    "桥爪功"
+   ],
+   "category": "feature",
+   "comment": "不打仗多好啊...",
+   "cover": "covers/20389706/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/20389706/01.webp",
+   "date": "2014-10-02",
+   "directors": [
+    "山田洋次"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "剧情",
+    "爱情",
+    "家庭",
+    "传记",
+    "历史"
+   ],
+   "id": "20389706",
+   "missing": false,
+   "original_title": "小さいおうち",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 136,
+   "slug": "chiisai-ouchi",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "小小的家",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/20389706/",
+   "writers": [
+    "山田洋次",
+    "平松惠美子",
+    "中岛京子"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "Clive Owen（克里夫·欧文）",
+    "Julianne Moore（朱丽安·摩尔）",
+    "Michael Caine（迈克尔·凯恩）",
+    "Rita Davies（丽塔·戴维斯）",
+    "Michael Haughey（迈克尔·豪伊）",
+    "Phaldut Sharma（法尔杜特·夏尔马）",
+    "Charlie Hunnam（查理·汉纳姆）",
+    "Juan Gabriel Yacuzzi",
+    "Mishal Husain",
+    "Rob Curling"
+   ],
+   "category": "feature",
+   "cover": "covers/1478064/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1478064/01.webp",
+   "date": "2014-10-02",
+   "directors": [
+    "阿方索·卡隆"
+   ],
+   "douban_score": 7.6,
+   "genres": [
+    "剧情",
+    "动作",
+    "科幻",
+    "惊悚"
+   ],
+   "id": "1478064",
+   "missing": false,
+   "original_title": "Children of Men",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "英国",
+    "日本",
+    "墨西哥"
+   ],
+   "runtime": 109,
+   "slug": "children-of-men",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU",
+    "Sci-Fi"
+   ],
+   "title": "人类之子",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1478064/",
+   "writers": [
+    "阿方索·卡隆",
+    "蒂莫西·J·塞克斯顿",
+    "大卫·阿莱塔",
+    "马克·弗格斯",
+    "霍克·奥斯比",
+    "P·D·詹姆斯"
+   ],
+   "year": 2006
+  },
+  {
+   "casts": [
+    "津田宽治",
+    "村井良大",
+    "平野良",
+    "松本若菜",
+    "相泽梨纱",
+    "大西礼芳",
+    "增本庄一郎",
+    "福士诚治"
+   ],
+   "category": "anime",
+   "cover": "covers/25823118/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25823118/01.webp",
+   "date": "2014-09-30",
+   "directors": [
+    "清水崇",
+    "井口升",
+    "增本庄一郎"
+   ],
+   "douban_score": 7.5,
+   "episodes": 13,
+   "genres": [
+    "剧情",
+    "动画",
+    "悬疑",
+    "惊悚",
+    "恐怖"
+   ],
+   "id": "25823118",
+   "missing": false,
+   "original_title": "闇芝居 第2期",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 6,
+   "slug": "douban-25823118",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Animation",
+    "Teleplay"
+   ],
+   "title": "暗芝居 第二季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/25823118/",
+   "writers": [
+    "清水崇",
+    "井口升",
+    "增本庄一郎"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "浪川大辅",
+    "佐藤利奈",
+    "白石凉子",
+    "小野坂昌也",
+    "中井和哉",
+    "小林优",
+    "神谷浩史",
+    "玄田哲章"
+   ],
+   "category": "anime",
+   "comment": "蠢萌的恶魔们...",
+   "cover": "covers/5446211/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5446211/01.webp",
+   "date": "2014-09-29",
+   "directors": [
+    "水岛努",
+    "满仲劝",
+    "湖山祯崇",
+    "岩崎太郎"
+   ],
+   "douban_score": 8.9,
+   "episodes": 13,
+   "genres": [
+    "喜剧",
+    "动画",
+    "奇幻"
+   ],
+   "id": "5446211",
+   "missing": false,
+   "original_title": "よんでますよ、アザゼルさん。",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 12,
+   "slug": "you-re-being-summoned-azazel-san",
+   "status": "collect",
+   "tags": [
+    "Teleplay",
+    "JPN",
+    "Animation"
+   ],
+   "title": "恶魔阿萨谢尔在召唤你",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/5446211/",
+   "writers": [
+    "满仲劝",
+    "谷村大四郎",
+    "后藤绿"
+   ],
+   "year": 2011
+  },
   {
    "casts": [
     "小野大辅",
@@ -9460,295 +9781,7 @@
     "有川浩"
    ],
    "year": 2013
-  },
-  {
-   "casts": [
-    "伊藤淳史",
-    "小出惠介",
-    "长泽雅美",
-    "木村文乃",
-    "川口春奈",
-    "佐佐木藏之介",
-    "佐藤二朗",
-    "大仓孝二",
-    "室毅",
-    "贝基"
-   ],
-   "category": "feature",
-   "cover": "covers/10744783/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10744783/01.webp",
-   "date": "2013-12-27",
-   "directors": [
-    "内村光良"
-   ],
-   "douban_score": 7.5,
-   "genres": [
-    "剧情"
-   ],
-   "id": "10744783",
-   "missing": false,
-   "original_title": "ボクたちの交換日記",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 115,
-   "slug": "the-last-chance-diary-of-comedians",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "我们的交换日记",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/10744783/",
-   "writers": [
-    "内村光良",
-    "铃木收"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "柴崎幸",
-    "真木阳子",
-    "寺岛忍",
-    "染谷将太",
-    "井浦新"
-   ],
-   "category": "feature",
-   "cover": "covers/10567515/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10567515/01.webp",
-   "date": "2013-12-27",
-   "directors": [
-    "御法川修"
-   ],
-   "douban_score": 7.7,
-   "genres": [
-    "剧情"
-   ],
-   "id": "10567515",
-   "missing": false,
-   "original_title": "すーちゃん まいちゃん さわ子さん",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 106,
-   "slug": "sue-mai-sawa-righting-the-girl-ship",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "小好、小麻、佐和子",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/10567515/",
-   "writers": [
-    "田中幸子",
-    "益田米莉"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "堤真一",
-    "桥本爱",
-    "生濑胜久",
-    "山田孝之",
-    "滨田岳",
-    "石桥莲司",
-    "指原莉乃",
-    "水野美纪"
-   ],
-   "category": "feature",
-   "cover": "covers/10864706/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10864706/01.webp",
-   "date": "2013-12-25",
-   "directors": [
-    "福田雄一"
-   ],
-   "douban_score": 7.3,
-   "genres": [
-    "喜剧"
-   ],
-   "id": "10864706",
-   "missing": false,
-   "original_title": "俺はまだ本気出してないだけ",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 105,
-   "slug": "i-ll-give-it-my-all-tomorr",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "我只是还没有全力以赴",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/10864706/",
-   "writers": [
-    "福田雄一"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "米仓凉子",
-    "藤木直人",
-    "内田有纪",
-    "远藤宪一",
-    "满岛真之介",
-    "笛木优子",
-    "水泽绘玲奈",
-    "六角慎司",
-    "浅野和之",
-    "笹野高史"
-   ],
-   "category": "series",
-   "cover": "covers/25704580/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25704580/01.webp",
-   "date": "2013-12-24",
-   "directors": [
-    "田村直己",
-    "松田秀知"
-   ],
-   "douban_score": 8.7,
-   "episodes": 9,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "悬疑"
-   ],
-   "id": "25704580",
-   "missing": false,
-   "original_title": "ドクターX 外科医・大門未知子 第2期",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 54,
-   "slug": "x-2",
-   "status": "collect",
-   "tags": [
-    "Teleplay",
-    "JPN"
-   ],
-   "title": "X医生：外科医生大门未知子 第2季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/25704580/",
-   "writers": [
-    "中園ミホ",
-    "武井彩",
-    "林誠人",
-    "寺田敏雄"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "Michael Pitt（迈克尔·皮特）",
-    "Eva Green（伊娃·格林）",
-    "Louis Garrel（路易·加瑞尔）",
-    "Anna Chancellor（安娜·钱斯勒）",
-    "Robin Renucci（罗宾·瑞努奇）",
-    "琼-皮尔里·卡尔弗恩",
-    "让-皮埃尔·利奥德",
-    "吉尔伯特·阿代尔",
-    "让-保罗·贝尔蒙多",
-    "亨利·朗格卢瓦"
-   ],
-   "category": "feature",
-   "cover": "covers/1291856/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1291856/01.webp",
-   "date": "2013-12-23",
-   "directors": [
-    "Bernardo Bertolucci（贝纳尔多·贝托鲁奇）"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "剧情",
-    "爱情",
-    "情色"
-   ],
-   "id": "1291856",
-   "missing": false,
-   "original_title": "The Dreamers",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "法国",
-    "英国",
-    "意大利"
-   ],
-   "runtime": 115,
-   "slug": "the-dreamers",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "戏梦巴黎",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1291856/",
-   "writers": [
-    "吉尔伯特·阿代尔"
-   ],
-   "year": 2003
-  },
-  {
-   "casts": [
-    "柏原崇",
-    "佐藤蓝子",
-    "内藤刚志",
-    "浅田美代子",
-    "小泽真珠",
-    "青木伸辅",
-    "德井优"
-   ],
-   "category": "series",
-   "cover": "covers/2148799/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2148799/01.webp",
-   "date": "2013-12-22",
-   "directors": [
-    "森田光则"
-   ],
-   "douban_score": 8.4,
-   "episodes": 9,
-   "genres": [
-    "喜剧",
-    "爱情"
-   ],
-   "id": "2148799",
-   "missing": false,
-   "original_title": "イタズラなKiss",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 46,
-   "slug": "kiss",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "一吻定情",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/2148799/",
-   "writers": [
-    "楠本弘美",
-    "森治美"
-   ],
-   "year": 1996
   }
  ],
- "last_date": "2013-12-22"
+ "last_date": "2013-12-27"
 }

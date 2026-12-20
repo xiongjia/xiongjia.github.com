@@ -1,7 +1,275 @@
 {
  "count": 200,
- "first_date": "2012-04-08",
+ "first_date": "2012-04-21",
  "items": [
+  {
+   "casts": [
+    "宫崎葵",
+    "堺雅人",
+    "余贵美子",
+    "大杉涟",
+    "田村三郎",
+    "中野裕太",
+    "吹越满",
+    "山本浩司",
+    "津田宽治",
+    "犬塚弘"
+   ],
+   "category": "feature",
+   "cover": "covers/5968334/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5968334/01.webp",
+   "date": "2012-04-21",
+   "directors": [
+    "佐佐部清"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "剧情",
+    "爱情",
+    "家庭"
+   ],
+   "id": "5968334",
+   "missing": false,
+   "original_title": "ツレがうつになりまして。",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 121,
+   "slug": "blue",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "大叔"
+   ],
+   "title": "丈夫得了抑郁症",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/5968334/",
+   "writers": [
+    "青岛武"
+   ],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "Kate Beckinsale（凯特·贝金赛尔）",
+    "India Eisley（英迪娅·埃斯利）",
+    "Michael Ealy（迈克尔·伊雷）",
+    "Kris Holden-Ried（克里斯·霍尔登-里德）",
+    "何家蓓",
+    "理查德·赛特伦",
+    "罗伯特·劳兰逊",
+    "Theo James（西奥·詹姆斯）"
+   ],
+   "category": "feature",
+   "cover": "covers/3990098/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3990098/01.webp",
+   "date": "2012-04-21",
+   "directors": [
+    "曼斯·马林德",
+    "比约恩·史坦"
+   ],
+   "douban_score": 6.7,
+   "genres": [
+    "动作",
+    "惊悚",
+    "奇幻"
+   ],
+   "id": "3990098",
+   "missing": false,
+   "original_title": "Underworld: Awakening",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "英国"
+   ],
+   "runtime": 88,
+   "slug": "underworld-awakening",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Sci-Fi",
+    "ENU"
+   ],
+   "title": "黑夜传说4：觉醒",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3990098/",
+   "writers": [
+    "Len Wiseman（伦·怀斯曼）",
+    "J·迈克尔·斯特拉辛斯基"
+   ],
+   "year": 2012
+  },
+  {
+   "casts": [
+    "Ellen DeGeneres（艾伦·德杰尼勒斯）",
+    "Miranda Kerr（米兰达·可儿）"
+   ],
+   "category": "series",
+   "cover": "covers/6856547/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6856547/01.webp",
+   "date": "2012-04-15",
+   "directors": [],
+   "douban_score": 8.6,
+   "genres": [],
+   "id": "6856547",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 40,
+   "slug": "the-ellen-degeneres-show-season-8",
+   "status": "collect",
+   "tags": [
+    "ENU",
+    "Teleplay",
+    "talkshow"
+   ],
+   "title": "艾伦秀 第八季 The Ellen DeGeneres Show Season 8",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/6856547/",
+   "writers": [],
+   "year": 2010
+  },
+  {
+   "casts": [
+    "沟端淳平",
+    "忽那汐里"
+   ],
+   "category": "feature",
+   "cover": "covers/10521670/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10521670/01.webp",
+   "date": "2012-04-15",
+   "directors": [
+    "位部将人"
+   ],
+   "douban_score": 6.3,
+   "genres": [
+    "剧情",
+    "爱情",
+    "悬疑",
+    "犯罪"
+   ],
+   "id": "10521670",
+   "missing": false,
+   "original_title": "工藤新一 京都新撰組殺人事件",
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 88,
+   "slug": "sp4",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "SP",
+    "JPN",
+    "Animation"
+   ],
+   "title": "工藤新一 京都新撰组杀人事件",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/10521670/",
+   "writers": [
+    "青山刚昌"
+   ],
+   "year": 2012
+  },
+  {
+   "casts": [
+    "木南晴夏",
+    "叶山丽子",
+    "星野真里",
+    "西村和彦",
+    "野波麻帆",
+    "千叶雅子",
+    "滨野谦太",
+    "桥本润",
+    "本田博太郎",
+    "堀部圭亮"
+   ],
+   "category": "series",
+   "cover": "covers/6984068/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6984068/01.webp",
+   "date": "2012-04-12",
+   "directors": [
+    "堤幸彦"
+   ],
+   "douban_score": 7.5,
+   "episodes": 10,
+   "genres": [
+    "剧情"
+   ],
+   "id": "6984068",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 24,
+   "slug": "nanase-telepathy-girl-s-ballad",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay"
+   ],
+   "title": "家族八景",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/6984068/",
+   "writers": [
+    "筒井康隆",
+    "佐藤二朗",
+    "池田铁洋",
+    "前田司郎",
+    "江本纯子",
+    "上田诚"
+   ],
+   "year": 2012
+  },
+  {
+   "casts": [
+    "市原隼人",
+    "户田惠梨香"
+   ],
+   "category": "feature",
+   "comment": "老套了点...",
+   "cover": "covers/6091423/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6091423/01.webp",
+   "date": "2012-04-09",
+   "directors": [
+    "七高剛"
+   ],
+   "douban_score": 6.4,
+   "genres": [],
+   "id": "6091423",
+   "missing": false,
+   "original_title": "DOG×POLICE 純白の絆",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 104,
+   "slug": "dogpolice",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "狗与警察",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/6091423/",
+   "writers": [
+    "大石哲也"
+   ],
+   "year": 2011
+  },
   {
    "casts": [
     "杉山纪彰",
@@ -9603,269 +9871,7 @@
     "郑丹瑞"
    ],
    "year": 2010
-  },
-  {
-   "casts": [],
-   "category": "anime",
-   "cover": "covers/6041194/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6041194/01.webp",
-   "date": "2011-04-09",
-   "directors": [],
-   "douban_score": 7.8,
-   "genres": [
-    "动画",
-    "短片"
-   ],
-   "id": "6041194",
-   "missing": false,
-   "original_title": "おなかがいたくなった原発くん",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": null,
-   "slug": "douban-6041194",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "Animation"
-   ],
-   "title": "肚子痛的核电站君",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/6041194/",
-   "writers": [],
-   "year": 2011
-  },
-  {
-   "casts": [
-    "Thom Hoffman（汤姆·霍夫曼）",
-    "Halina Reijn（哈里纳·雷金）"
-   ],
-   "category": "anime",
-   "cover": "covers/5313100/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5313100/01.webp",
-   "date": "2011-04-09",
-   "directors": [
-    "Colin Levy"
-   ],
-   "douban_score": 7.4,
-   "genres": [
-    "动画",
-    "短片",
-    "奇幻"
-   ],
-   "id": "5313100",
-   "missing": false,
-   "original_title": "Sintel",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "荷兰"
-   ],
-   "runtime": 14,
-   "slug": "sintel",
-   "status": "collect",
-   "tags": [
-    "ENU",
-    "Animation",
-    "Movie",
-    "OpenSource"
-   ],
-   "title": "寻龙记",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/5313100/",
-   "writers": [
-    "Martin Lodewijk"
-   ],
-   "year": 2010
-  },
-  {
-   "casts": [
-    "阿部宽",
-    "大桥望美",
-    "吉高由里子",
-    "远藤雄弥",
-    "远藤宪一",
-    "白石美帆",
-    "绀野真昼"
-   ],
-   "category": "series",
-   "cover": "covers/3740093/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3740093/01.webp",
-   "date": "2011-04-09",
-   "directors": [
-    "三宅喜重",
-    "小松隆志",
-    "植田尚"
-   ],
-   "douban_score": 8.4,
-   "episodes": 11,
-   "genres": [
-    "剧情"
-   ],
-   "id": "3740093",
-   "missing": false,
-   "original_title": "白い春",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 46,
-   "slug": "shiroi-haru",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay",
-    "大叔"
-   ],
-   "title": "白色之春",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/3740093/",
-   "writers": [
-    "尾崎将也"
-   ],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "金城武",
-    "深田恭子",
-    "仲间由纪惠",
-    "加藤晴彦",
-    "田中好子",
-    "平田满"
-   ],
-   "category": "series",
-   "cover": "covers/1464829/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1464829/01.webp",
-   "date": "2011-04-09",
-   "directors": [
-    "武内英树",
-    "田岛大辅",
-    "岩本仁志",
-    "西浦匡规"
-   ],
-   "douban_score": 7.9,
-   "episodes": 12,
-   "genres": [
-    "爱情"
-   ],
-   "id": "1464829",
-   "missing": false,
-   "original_title": "神様、もう少しだけ",
-   "pending": false,
-   "rating": 1,
-   "regions": [
-    "日本"
-   ],
-   "runtime": null,
-   "slug": "god-give-me-more-time",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "神，再多给点时间",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/1464829/",
-   "writers": [
-    "浅野妙子"
-   ],
-   "year": 1998
-  },
-  {
-   "casts": [
-    "北川景子",
-    "木村多江",
-    "平冈祐太",
-    "须藤理彩",
-    "要润",
-    "小泽征悦",
-    "中山裕介"
-   ],
-   "category": "series",
-   "cover": "covers/5355155/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5355155/01.webp",
-   "date": "2011-04-05",
-   "directors": [
-    "平野俊一"
-   ],
-   "douban_score": 6.5,
-   "episodes": 10,
-   "genres": [
-    "犯罪"
-   ],
-   "id": "5355155",
-   "missing": false,
-   "original_title": "LADY〜最後の犯罪プロファイル〜",
-   "pending": false,
-   "rating": 1,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 54,
-   "slug": "lady",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "LADY~最后的犯罪心理分析官~",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/5355155/",
-   "writers": [
-    "荒井修子",
-    "渡边雄介"
-   ],
-   "year": 2011
-  },
-  {
-   "casts": [
-    "堤真一",
-    "永濑正敏",
-    "宫迫博之",
-    "阿部宽",
-    "田中丽奈"
-   ],
-   "category": "feature",
-   "comment": "没有小说的感觉...",
-   "cover": "covers/1486396/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1486396/01.webp",
-   "date": "2011-04-05",
-   "directors": [
-    "实相寺昭雄"
-   ],
-   "douban_score": 6.0,
-   "genres": [
-    "恐怖"
-   ],
-   "id": "1486396",
-   "missing": false,
-   "original_title": "姑獲鳥の夏",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 122,
-   "slug": "ubume-no-natsu",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Animation",
-    "JPN"
-   ],
-   "title": "姑获鸟之夏",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1486396/",
-   "writers": [
-    "猪爪慎一"
-   ],
-   "year": 2005
   }
  ],
- "last_date": "2011-04-05"
+ "last_date": "2011-04-10"
 }

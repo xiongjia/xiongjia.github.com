@@ -1,7 +1,269 @@
 {
  "count": 200,
- "first_date": "2011-04-04",
+ "first_date": "2011-04-09",
  "items": [
+  {
+   "casts": [],
+   "category": "anime",
+   "cover": "covers/6041194/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6041194/01.webp",
+   "date": "2011-04-09",
+   "directors": [],
+   "douban_score": 7.8,
+   "genres": [
+    "动画",
+    "短片"
+   ],
+   "id": "6041194",
+   "missing": false,
+   "original_title": "おなかがいたくなった原発くん",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": null,
+   "slug": "douban-6041194",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "Animation"
+   ],
+   "title": "肚子痛的核电站君",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/6041194/",
+   "writers": [],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "Thom Hoffman（汤姆·霍夫曼）",
+    "Halina Reijn（哈里纳·雷金）"
+   ],
+   "category": "anime",
+   "cover": "covers/5313100/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5313100/01.webp",
+   "date": "2011-04-09",
+   "directors": [
+    "Colin Levy"
+   ],
+   "douban_score": 7.4,
+   "genres": [
+    "动画",
+    "短片",
+    "奇幻"
+   ],
+   "id": "5313100",
+   "missing": false,
+   "original_title": "Sintel",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "荷兰"
+   ],
+   "runtime": 14,
+   "slug": "sintel",
+   "status": "collect",
+   "tags": [
+    "ENU",
+    "Animation",
+    "Movie",
+    "OpenSource"
+   ],
+   "title": "寻龙记",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/5313100/",
+   "writers": [
+    "Martin Lodewijk"
+   ],
+   "year": 2010
+  },
+  {
+   "casts": [
+    "阿部宽",
+    "大桥望美",
+    "吉高由里子",
+    "远藤雄弥",
+    "远藤宪一",
+    "白石美帆",
+    "绀野真昼"
+   ],
+   "category": "series",
+   "cover": "covers/3740093/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3740093/01.webp",
+   "date": "2011-04-09",
+   "directors": [
+    "三宅喜重",
+    "小松隆志",
+    "植田尚"
+   ],
+   "douban_score": 8.4,
+   "episodes": 11,
+   "genres": [
+    "剧情"
+   ],
+   "id": "3740093",
+   "missing": false,
+   "original_title": "白い春",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 46,
+   "slug": "shiroi-haru",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay",
+    "大叔"
+   ],
+   "title": "白色之春",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/3740093/",
+   "writers": [
+    "尾崎将也"
+   ],
+   "year": 2009
+  },
+  {
+   "casts": [
+    "金城武",
+    "深田恭子",
+    "仲间由纪惠",
+    "加藤晴彦",
+    "田中好子",
+    "平田满"
+   ],
+   "category": "series",
+   "cover": "covers/1464829/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1464829/01.webp",
+   "date": "2011-04-09",
+   "directors": [
+    "武内英树",
+    "田岛大辅",
+    "岩本仁志",
+    "西浦匡规"
+   ],
+   "douban_score": 7.9,
+   "episodes": 12,
+   "genres": [
+    "爱情"
+   ],
+   "id": "1464829",
+   "missing": false,
+   "original_title": "神様、もう少しだけ",
+   "pending": false,
+   "rating": 1,
+   "regions": [
+    "日本"
+   ],
+   "runtime": null,
+   "slug": "god-give-me-more-time",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay"
+   ],
+   "title": "神，再多给点时间",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/1464829/",
+   "writers": [
+    "浅野妙子"
+   ],
+   "year": 1998
+  },
+  {
+   "casts": [
+    "北川景子",
+    "木村多江",
+    "平冈祐太",
+    "须藤理彩",
+    "要润",
+    "小泽征悦",
+    "中山裕介"
+   ],
+   "category": "series",
+   "cover": "covers/5355155/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5355155/01.webp",
+   "date": "2011-04-05",
+   "directors": [
+    "平野俊一"
+   ],
+   "douban_score": 6.5,
+   "episodes": 10,
+   "genres": [
+    "犯罪"
+   ],
+   "id": "5355155",
+   "missing": false,
+   "original_title": "LADY〜最後の犯罪プロファイル〜",
+   "pending": false,
+   "rating": 1,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 54,
+   "slug": "lady",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay"
+   ],
+   "title": "LADY~最后的犯罪心理分析官~",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/5355155/",
+   "writers": [
+    "荒井修子",
+    "渡边雄介"
+   ],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "堤真一",
+    "永濑正敏",
+    "宫迫博之",
+    "阿部宽",
+    "田中丽奈"
+   ],
+   "category": "feature",
+   "comment": "没有小说的感觉...",
+   "cover": "covers/1486396/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1486396/01.webp",
+   "date": "2011-04-05",
+   "directors": [
+    "实相寺昭雄"
+   ],
+   "douban_score": 6.0,
+   "genres": [
+    "恐怖"
+   ],
+   "id": "1486396",
+   "missing": false,
+   "original_title": "姑獲鳥の夏",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 122,
+   "slug": "ubume-no-natsu",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Animation",
+    "JPN"
+   ],
+   "title": "姑获鸟之夏",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1486396/",
+   "writers": [
+    "猪爪慎一"
+   ],
+   "year": 2005
+  },
   {
    "casts": [
     "长泽雅美",
@@ -9584,314 +9846,7 @@
     "马特奥·希尔"
    ],
    "year": 2009
-  },
-  {
-   "casts": [
-    "佩内洛普·克鲁兹",
-    "Carmen Maura（卡门·毛拉）",
-    "洛拉·杜埃尼亚斯",
-    "Blanca Portillo（布兰卡·波蒂略）",
-    "Yohana Cobo（约阿娜·科沃）",
-    "丘斯·兰普雷亚维",
-    "安东尼奥·德·拉·托雷",
-    "卡洛斯·布兰科",
-    "玛利亚·迪亚兹",
-    "内乌丝·桑兹"
-   ],
-   "category": "feature",
-   "comment": "对于这个国家的国情不太了解...看不太懂...",
-   "cover": "covers/1689787/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1689787/01.webp",
-   "date": "2010-03-27",
-   "directors": [
-    "佩德罗·阿莫多瓦"
-   ],
-   "douban_score": 8.2,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "悬疑",
-    "犯罪"
-   ],
-   "id": "1689787",
-   "missing": false,
-   "original_title": "Volver",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "西班牙"
-   ],
-   "runtime": 121,
-   "slug": "volver",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "other_lang"
-   ],
-   "title": "回归",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1689787/",
-   "writers": [
-    "佩德罗·阿莫多瓦"
-   ],
-   "year": 2006
-  },
-  {
-   "casts": [
-    "陈坤",
-    "胡军",
-    "房祖名",
-    "李玖哲",
-    "维塔斯",
-    "刘玥霏",
-    "于荣光",
-    "徐娇",
-    "孙周",
-    "徐敏"
-   ],
-   "category": "feature",
-   "comment": "台词好生硬...好像没背熟的样子...",
-   "cover": "covers/3264045/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3264045/01.webp",
-   "date": "2010-03-26",
-   "directors": [
-    "马楚成"
-   ],
-   "douban_score": 6.3,
-   "genres": [
-    "剧情",
-    "爱情",
-    "冒险"
-   ],
-   "id": "3264045",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 114,
-   "slug": "mulan-2009",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "History",
-    "CHS",
-    "War"
-   ],
-   "title": "花木兰",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3264045/",
-   "writers": [
-    "张挺",
-    "马楚成"
-   ],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "小日向文世",
-    "松田龙平",
-    "小西真奈美",
-    "栗山千明",
-    "要润",
-    "生濑胜久",
-    "吉高由里子"
-   ],
-   "category": "series",
-   "comment": "小忍 是亮点...",
-   "cover": "covers/2376370/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2376370/01.webp",
-   "date": "2010-03-21",
-   "directors": [
-    "下山天",
-    "麻生学",
-    "三宅喜重"
-   ],
-   "douban_score": 7.5,
-   "episodes": 11,
-   "genres": [
-    "剧情"
-   ],
-   "id": "2376370",
-   "missing": false,
-   "original_title": "あしたの喜多善男～世界一不運な男の、奇跡の11日間～",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 46,
-   "slug": "ashita-no-kita-yoshio",
-   "status": "collect",
-   "tags": [
-    "Teleplay",
-    "JPN",
-    "大叔"
-   ],
-   "title": "明天的喜多善男~世界上最倒霉的男人的梦幻11天~",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/2376370/",
-   "writers": [
-    "饭田让治"
-   ],
-   "year": 2008
-  },
-  {
-   "casts": [
-    "成龙",
-    "王力宏",
-    "刘承俊",
-    "杜玉明",
-    "林鹏",
-    "徐冬梅",
-    "王宝强",
-    "于荣光",
-    "卢惠光",
-    "晋松"
-   ],
-   "category": "feature",
-   "comment": "剧情简单了点...",
-   "cover": "covers/3279107/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3279107/01.webp",
-   "date": "2010-03-20",
-   "directors": [
-    "丁晟"
-   ],
-   "douban_score": 6.9,
-   "genres": [
-    "喜剧",
-    "动作",
-    "冒险"
-   ],
-   "id": "3279107",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国",
-    "香港"
-   ],
-   "runtime": 96,
-   "slug": "little-big-soldier",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS",
-    "History",
-    "War",
-    "Kung-Fu"
-   ],
-   "title": "大兵小将",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3279107/",
-   "writers": [
-    "丁晟"
-   ],
-   "year": 2010
-  },
-  {
-   "casts": [
-    "范艾理",
-    "秀兰丽梅",
-    "王赤",
-    "张春仲",
-    "王洪涛",
-    "许忠全"
-   ],
-   "category": "feature",
-   "comment": "真神奇...我好想看过这个...",
-   "cover": "covers/2347268/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2347268/01.webp",
-   "date": "2010-03-18",
-   "directors": [
-    "刘云舟",
-    "王赤"
-   ],
-   "douban_score": 5.3,
-   "genres": [
-    "喜剧",
-    "动作",
-    "古装"
-   ],
-   "id": "2347268",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 82,
-   "slug": "sherlock-holmes-in-china",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS",
-    "Kung-Fu",
-    "Detective",
-    "History"
-   ],
-   "title": "福尔摩斯与中国女侠",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/2347268/",
-   "writers": [
-    "柯章和",
-    "李昌福",
-    "王凤奎"
-   ],
-   "year": 1994
-  },
-  {
-   "casts": [
-    "唐泽寿明",
-    "丰川悦司",
-    "平爱梨",
-    "常盘贵子",
-    "黑木瞳",
-    "香川照之",
-    "宫迫博之",
-    "石桥莲司",
-    "木南晴夏",
-    "神木隆之介"
-   ],
-   "category": "feature",
-   "comment": "小时候的心理阴影会影响一生...走出来不容易...",
-   "cover": "covers/2980437/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2980437/01.webp",
-   "date": "2010-03-17",
-   "directors": [
-    "堤幸彦"
-   ],
-   "douban_score": 7.1,
-   "genres": [
-    "冒险"
-   ],
-   "id": "2980437",
-   "missing": false,
-   "original_title": "20世紀少年 最終章 ぼくらの旗",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 156,
-   "slug": "20th-century-boys-3",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "Animation",
-    "Sci-Fi"
-   ],
-   "title": "20世纪少年 最终章",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/2980437/",
-   "writers": [
-    "长崎尚志",
-    "浦泽直树"
-   ],
-   "year": 2009
   }
  ],
- "last_date": "2010-03-17"
+ "last_date": "2010-03-27"
 }

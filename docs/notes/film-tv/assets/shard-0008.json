@@ -1,7 +1,273 @@
 {
  "count": 200,
- "first_date": "2018-05-10",
+ "first_date": "2018-05-19",
  "items": [
+  {
+   "casts": [
+    "松下奈绪",
+    "古田新太",
+    "田中哲司",
+    "要润",
+    "藤井美菜",
+    "野间口彻",
+    "池田铁洋",
+    "柳原晴郎",
+    "石丸谦二郎",
+    "真野响子"
+   ],
+   "category": "series",
+   "cover": "covers/26309935/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26309935/01.webp",
+   "date": "2018-05-19",
+   "directors": [
+    "三木孝浩"
+   ],
+   "douban_score": 8.4,
+   "episodes": 5,
+   "genres": [
+    "剧情",
+    "悬疑"
+   ],
+   "id": "26309935",
+   "missing": false,
+   "original_title": "闇の伴走者",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 52,
+   "slug": "yami-no-bansosha",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "暗之伴走者",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/26309935/",
+   "writers": [
+    "阿相久美子"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "Emily Blunt（艾米莉·布朗特）",
+    "John Krasinski（约翰·卡拉辛斯基）",
+    "Millicent Simmonds（米利森特·西蒙兹）",
+    "Noah Jupe（诺亚·尤佩）",
+    "Cade Woodward（凯德·伍德沃德）",
+    "里昂·拉瑟姆",
+    "桃乐丝·麦卡锡"
+   ],
+   "category": "feature",
+   "comment": "为啥还有空生小孩啊...还有个没看懂的，为啥荒了这么久，也没交电费，还一直有电啊...这片音效很关键，建议去影院看",
+   "cover": "covers/26997663/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26997663/01.webp",
+   "date": "2018-05-18",
+   "directors": [
+    "John Krasinski（约翰·卡拉辛斯基）"
+   ],
+   "douban_score": 6.3,
+   "genres": [
+    "惊悚",
+    "恐怖"
+   ],
+   "id": "26997663",
+   "missing": false,
+   "original_title": "A Quiet Place",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 90,
+   "slug": "a-quiet-place",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "寂静之地",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26997663/",
+   "writers": [
+    "Bryan Woods（布莱恩·伍兹）",
+    "Scott Beck（斯科特·贝克）",
+    "John Krasinski（约翰·卡拉辛斯基）"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "伊藤节生",
+    "樱井孝宏",
+    "大塚明夫",
+    "入野自由"
+   ],
+   "category": "anime",
+   "comment": "听师匠出了一集牛皮...第二季和真人版将会陆续出现",
+   "cover": "covers/27186354/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27186354/01.webp",
+   "date": "2018-05-17",
+   "directors": [
+    "立川让"
+   ],
+   "douban_score": 8.9,
+   "genres": [
+    "动画",
+    "奇幻"
+   ],
+   "id": "27186354",
+   "missing": false,
+   "original_title": "モブサイコ100 REIGEN ～知られざる奇跡の霊能力者～",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 60,
+   "slug": "100-reigen",
+   "status": "collect",
+   "tags": [
+    "OVA"
+   ],
+   "title": "灵能百分百 REIGEN",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/27186354/",
+   "writers": [
+    "濑古浩司"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [],
+   "category": "documentary",
+   "cover": "covers/4275559/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4275559/01.webp",
+   "date": "2018-05-16",
+   "directors": [
+    "蓝冰"
+   ],
+   "douban_score": 8.2,
+   "episodes": 9,
+   "genres": [
+    "纪录片"
+   ],
+   "id": "4275559",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 37,
+   "slug": "taoism-and-wudang-mountains",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS"
+   ],
+   "title": "问道武当",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/4275559/",
+   "writers": [],
+   "year": 2009
+  },
+  {
+   "casts": [
+    "三浦春马",
+    "白石麻衣"
+   ],
+   "category": "feature",
+   "comment": "仓科那个故事不行，其他不错",
+   "cover": "covers/30196755/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30196755/01.webp",
+   "date": "2018-05-13",
+   "directors": [
+    "植田泰史"
+   ],
+   "douban_score": 7.5,
+   "genres": [
+    "科幻",
+    "悬疑",
+    "惊悚",
+    "恐怖"
+   ],
+   "id": "30196755",
+   "missing": false,
+   "original_title": "世にも奇妙な物語 ’18春の特別編",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 106,
+   "slug": "douban-30196755",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "世界奇妙物语 2018年春季特别篇",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30196755/",
+   "writers": [
+    "安江 渡"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "Robert Downey Jr.（小罗伯特·唐尼）",
+    "Chris Evans（克里斯·埃文斯）",
+    "Chris Hemsworth（克里斯·海姆斯沃斯）",
+    "Scarlett Johansson（斯嘉丽·约翰逊）",
+    "Mark Ruffalo（马克·鲁法洛）",
+    "Josh Brolin（乔什·布洛林）",
+    "Benedict Cumberbatch（本尼迪克特·康伯巴奇）",
+    "Tom Holland（汤姆·霍兰德）",
+    "Chris Pratt（克里斯·帕拉特）",
+    "Zoe Saldana（佐伊·索尔达娜）"
+   ],
+   "category": "feature",
+   "comment": "真是热闹...说个有趣的：上字幕后，工作的阿姨说字幕很长，可以帮我们快进到彩蛋，半数人同意后，啪一个响指，快进到彩蛋附近了...还是第一次遇到这种操作",
+   "cover": "covers/24773958/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/24773958/01.webp",
+   "date": "2018-05-11",
+   "directors": [
+    "Anthony Russo（安东尼·罗素）",
+    "Joe Russo（乔·罗素）"
+   ],
+   "douban_score": 8.1,
+   "genres": [
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "24773958",
+   "missing": false,
+   "original_title": "Avengers: Infinity War",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 149,
+   "slug": "avengers-infinity-war",
+   "status": "collect",
+   "tags": [],
+   "title": "复仇者联盟3：无限战争",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/24773958/",
+   "writers": [
+    "杰克·科比",
+    "克里斯托弗·马库斯",
+    "斯蒂芬·麦克菲利",
+    "吉姆·斯特林"
+   ],
+   "year": 2018
+  },
   {
    "casts": [
     "Julie Gautier（朱莉·戈蒂埃）"
@@ -9080,289 +9346,7 @@
     "苏彪"
    ],
    "year": 2017
-  },
-  {
-   "casts": [
-    "Ben Whishaw（本·卫肖）",
-    "Hugh Grant（休·格兰特）",
-    "Hugh Bonneville（休·博纳维尔）",
-    "Sally Hawkins（莎莉·霍金斯）",
-    "Samuel Joslin（萨缪尔·乔斯林）",
-    "马德琳·哈里斯",
-    "Julie Walters（朱丽·沃特斯）",
-    "Brendan Gleeson（布莱丹·格里森）",
-    "Jim Broadbent（吉姆·布劳德本特）",
-    "Imelda Staunton（艾美达·斯丹顿）"
-   ],
-   "category": "anime",
-   "comment": "英国监狱管理这么人性化",
-   "cover": "covers/26340419/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26340419/01.webp",
-   "date": "2017-12-09",
-   "directors": [
-    "Paul King（保罗·金）"
-   ],
-   "douban_score": 8.0,
-   "genres": [
-    "喜剧",
-    "动画",
-    "家庭"
-   ],
-   "id": "26340419",
-   "missing": false,
-   "original_title": "Paddington 2",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "英国",
-    "法国",
-    "美国"
-   ],
-   "runtime": 103,
-   "slug": "paddington-2",
-   "status": "collect",
-   "tags": [],
-   "title": "帕丁顿熊2",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26340419/",
-   "writers": [
-    "Paul King（保罗·金）",
-    "西蒙·法纳比",
-    "迈克尔·邦德"
-   ],
-   "year": 2017
-  },
-  {
-   "casts": [
-    "高斗心",
-    "金成畇",
-    "柳善",
-    "朴哲民",
-    "金姬贞",
-    "申世景"
-   ],
-   "category": "feature",
-   "cover": "covers/27054071/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27054071/01.webp",
-   "date": "2017-12-07",
-   "directors": [
-    "曹英俊"
-   ],
-   "douban_score": 7.7,
-   "genres": [
-    "剧情"
-   ],
-   "id": "27054071",
-   "missing": false,
-   "original_title": "채비",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "韩国"
-   ],
-   "runtime": 114,
-   "slug": "the-preparation",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "KOR"
-   ],
-   "title": "准备",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/27054071/",
-   "writers": [
-    "曹英俊"
-   ],
-   "year": 2017
-  },
-  {
-   "casts": [
-    "桥本爱",
-    "永野芽郁",
-    "染谷将太",
-    "石桥静河",
-    "森冈龙",
-    "佐野史郎",
-    "柾木玲弥",
-    "长尾宁音",
-    "黑田大辅",
-    "齐藤阳一郎"
-   ],
-   "category": "feature",
-   "cover": "covers/26765233/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26765233/01.webp",
-   "date": "2017-12-07",
-   "directors": [
-    "濑田夏希"
-   ],
-   "douban_score": 6.8,
-   "genres": [
-    "剧情",
-    "音乐"
-   ],
-   "id": "26765233",
-   "missing": false,
-   "original_title": "PARKS パークス",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 118,
-   "slug": "parks",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "井之头恩赐公园",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26765233/",
-   "writers": [
-    "濑田夏希"
-   ],
-   "year": 2017
-  },
-  {
-   "casts": [
-    "Winona Ryder（薇诺娜·瑞德）",
-    "Ellen Burstyn（艾伦·伯斯汀）",
-    "Anne Bancroft（安妮·班克罗夫特）",
-    "Jean Simmons（简·西蒙斯）"
-   ],
-   "category": "feature",
-   "comment": "95 年时的 Winona Ryder ...",
-   "cover": "covers/1293549/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1293549/01.webp",
-   "date": "2017-12-07",
-   "directors": [
-    "Jocelyn Moorhouse（乔瑟琳·穆尔豪斯）"
-   ],
-   "douban_score": 7.7,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "爱情"
-   ],
-   "id": "1293549",
-   "missing": false,
-   "original_title": "How to Make an American Quilt",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 109,
-   "slug": "how-to-make-an-american-quilt",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "恋爱编织梦",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1293549/",
-   "writers": [
-    "简·安德森"
-   ],
-   "year": 1995
-  },
-  {
-   "casts": [
-    "张艾嘉",
-    "田壮壮",
-    "郎月婷",
-    "宋宁峰",
-    "吴彦姝",
-    "耿乐",
-    "谭维维",
-    "刘若英",
-    "王志文",
-    "李雪健"
-   ],
-   "category": "feature",
-   "cover": "covers/26773744/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26773744/01.webp",
-   "date": "2017-12-06",
-   "directors": [
-    "张艾嘉"
-   ],
-   "douban_score": 8.3,
-   "genres": [
-    "剧情",
-    "爱情",
-    "家庭"
-   ],
-   "id": "26773744",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国",
-    "台湾"
-   ],
-   "runtime": 120,
-   "slug": "love-education",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "相爱相亲",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26773744/",
-   "writers": [
-    "张艾嘉",
-    "游晓颖"
-   ],
-   "year": 2017
-  },
-  {
-   "casts": [
-    "Jennifer Lawrence（詹妮弗·劳伦斯）",
-    "Javier Bardem（哈维尔·巴登）",
-    "Ed Harris（艾德·哈里斯）",
-    "Michelle Pfeiffer（米歇尔·菲佛）",
-    "Brian Gleeson（布莱恩·格里森）",
-    "Domhnall Gleeson（多姆纳尔·格里森）",
-    "Jovan Adepo（约万·艾德坡）",
-    "阿曼达·赵",
-    "帕特丽夏·萨默塞特",
-    "埃里克·戴维斯"
-   ],
-   "category": "feature",
-   "cover": "covers/26648284/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26648284/01.webp",
-   "date": "2017-12-06",
-   "directors": [
-    "Darren Aronofsky（达伦·阿伦诺夫斯基）"
-   ],
-   "douban_score": 6.6,
-   "genres": [
-    "剧情",
-    "悬疑",
-    "恐怖"
-   ],
-   "id": "26648284",
-   "missing": false,
-   "original_title": "Mother!",
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 121,
-   "slug": "mother",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "母亲！",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26648284/",
-   "writers": [
-    "Darren Aronofsky（达伦·阿伦诺夫斯基）"
-   ],
-   "year": 2017
   }
  ],
- "last_date": "2017-12-06"
+ "last_date": "2017-12-09"
 }

@@ -1,7 +1,262 @@
 {
  "count": 200,
- "first_date": "2021-05-03",
+ "first_date": "2021-05-09",
  "items": [
+  {
+   "casts": [],
+   "category": "documentary",
+   "cover": "covers/34909062/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34909062/01.webp",
+   "date": "2021-05-09",
+   "directors": [
+    "Anabel Rodriguez Rios（安娜贝尔·罗德里格斯·里奥斯）"
+   ],
+   "douban_score": 7.6,
+   "genres": [
+    "纪录片"
+   ],
+   "id": "34909062",
+   "missing": false,
+   "original_title": "Once Upon a Time in Venezuela",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "委内瑞拉",
+    "英国",
+    "巴西",
+    "奥地利"
+   ],
+   "runtime": 99,
+   "slug": "once-upon-a-time-in-venezuela",
+   "status": "collect",
+   "tags": [],
+   "title": "委内瑞拉往事",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/34909062/",
+   "writers": [
+    "Ricardo Acosta（里卡多·阿科斯塔）",
+    "Sepp R. Brudermann",
+    "玛丽安内拉·马尔多纳多",
+    "Anabel Rodriguez Rios（安娜贝尔·罗德里格斯·里奥斯）"
+   ],
+   "year": 2020
+  },
+  {
+   "casts": [
+    "Mads Mikkelsen（麦斯·米科尔森）",
+    "Thomas Bo Larsen（托玛斯·博·拉森）",
+    "Magnus Millang（马格努斯·米兰）",
+    "Lars Ranthe（拉斯·兰特）",
+    "Maria Bonnevie（玛丽亚·邦妮薇）",
+    "海伦娜·赖因科德·纳曼",
+    "苏西·沃德",
+    "艾伯特·鲁德贝克·林哈特",
+    "弗莱德瑞克·温瑟·拉斯穆森",
+    "多尔特·回斯特德"
+   ],
+   "category": "feature",
+   "cover": "covers/30323120/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30323120/01.webp",
+   "date": "2021-05-09",
+   "directors": [
+    "Thomas Vinterberg（托马斯·温特伯格）"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "id": "30323120",
+   "missing": false,
+   "original_title": "Druk",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "丹麦",
+    "瑞典",
+    "荷兰"
+   ],
+   "runtime": 117,
+   "slug": "druk",
+   "status": "collect",
+   "tags": [],
+   "title": "酒精计划",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30323120/",
+   "writers": [
+    "Thomas Vinterberg（托马斯·温特伯格）",
+    "Tobias Lindholm（托比亚斯·林道赫姆）"
+   ],
+   "year": 2020
+  },
+  {
+   "casts": [
+    "古天乐",
+    "王凯",
+    "杨祐宁",
+    "韩庚",
+    "古力娜扎",
+    "刘嘉玲",
+    "吕良伟",
+    "林雪",
+    "姜皓文",
+    "张建声"
+   ],
+   "category": "feature",
+   "cover": "covers/26747869/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26747869/01.webp",
+   "date": "2021-05-07",
+   "directors": [
+    "周显扬"
+   ],
+   "douban_score": 3.8,
+   "genres": [
+    "动作",
+    "奇幻",
+    "古装"
+   ],
+   "id": "26747869",
+   "missing": false,
+   "pending": false,
+   "rating": 1,
+   "regions": [
+    "中国",
+    "香港"
+   ],
+   "runtime": 117,
+   "slug": "dynasty-warriors",
+   "status": "collect",
+   "tags": [],
+   "title": "真·三国无双",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26747869/",
+   "writers": [
+    "杜致朗"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "Bob Odenkirk（鲍勃·奥登科克）",
+    "Aleksey Serebryakov（阿列克谢·谢列布里亚科夫）",
+    "Connie Nielsen（康妮·尼尔森）",
+    "Christopher Lloyd（克里斯托弗·洛伊德）",
+    "Michael Ironside（迈克尔·艾恩塞德）",
+    "Colin Salmon（科林·萨尔蒙）",
+    "罗伯特·菲茨杰拉德·迪格斯",
+    "比利·麦克莱伦",
+    "阿拉亚·门格沙",
+    "盖奇·芒罗"
+   ],
+   "category": "feature",
+   "cover": "covers/34865507/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34865507/01.webp",
+   "date": "2021-05-05",
+   "directors": [
+    "Ilya Naishuller（伊利亚·奈舒勒）"
+   ],
+   "douban_score": 7.8,
+   "genres": [
+    "动作",
+    "犯罪"
+   ],
+   "id": "34865507",
+   "missing": false,
+   "original_title": "Nobody",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "日本"
+   ],
+   "runtime": 92,
+   "slug": "nobody-2021",
+   "status": "collect",
+   "tags": [],
+   "title": "小人物",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/34865507/",
+   "writers": [
+    "德里克·科尔斯塔德"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "吴彦姝",
+    "英泽",
+    "国村隼",
+    "永濑正敏",
+    "鹏飞",
+    "张巍",
+    "秋山真太郎"
+   ],
+   "category": "feature",
+   "cover": "covers/30437716/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30437716/01.webp",
+   "date": "2021-05-04",
+   "directors": [
+    "鹏飞"
+   ],
+   "douban_score": 7.3,
+   "genres": [
+    "剧情"
+   ],
+   "id": "30437716",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国",
+    "日本"
+   ],
+   "runtime": 100,
+   "slug": "tracing-her-shadow",
+   "status": "collect",
+   "tags": [],
+   "title": "又见奈良",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30437716/",
+   "writers": [
+    "鹏飞"
+   ],
+   "year": 2020
+  },
+  {
+   "casts": [
+    "津端修一",
+    "津端英子",
+    "树木希林"
+   ],
+   "category": "documentary",
+   "cover": "covers/26874505/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26874505/01.webp",
+   "date": "2021-05-03",
+   "directors": [
+    "伏原健之"
+   ],
+   "douban_score": 8.5,
+   "genres": [
+    "纪录片"
+   ],
+   "id": "26874505",
+   "missing": false,
+   "original_title": "人生フルーツ",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 91,
+   "slug": "life-is-fruity",
+   "status": "collect",
+   "tags": [],
+   "title": "人生果实",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26874505/",
+   "writers": [],
+   "year": 2017
+  },
   {
    "casts": [
     "郎雄",
@@ -8813,290 +9068,7 @@
     "唐家三少"
    ],
    "year": 2019
-  },
-  {
-   "casts": [
-    "刘北辰",
-    "沈达威",
-    "樊俊航",
-    "孟祥龙",
-    "醋醋",
-    "夏磊",
-    "吴磊",
-    "张杰",
-    "谢添天",
-    "冯骏骅"
-   ],
-   "category": "anime",
-   "cover": "covers/34815551/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34815551/01.webp",
-   "date": "2020-02-20",
-   "directors": [
-    "钟智行",
-    "麦正乐"
-   ],
-   "douban_score": 7.7,
-   "episodes": 22,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻"
-   ],
-   "id": "34815551",
-   "missing": false,
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 15,
-   "slug": "douban-34815551",
-   "status": "collect",
-   "tags": [],
-   "title": "西行纪之集结篇",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/34815551/",
-   "writers": [
-    "郑健和"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "沈磊",
-    "程玉珠",
-    "黄翔宇",
-    "王肖兵",
-    "倪康",
-    "赵乾景",
-    "吴磊",
-    "张琦"
-   ],
-   "category": "anime",
-   "cover": "covers/30393997/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30393997/01.webp",
-   "date": "2020-02-20",
-   "directors": [
-    "沈乐平"
-   ],
-   "douban_score": 7.5,
-   "episodes": 52,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻"
-   ],
-   "id": "30393997",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "soul-land",
-   "status": "collect",
-   "tags": [],
-   "title": "斗罗大陆1 第二季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/30393997/",
-   "writers": [
-    "沈乐平",
-    "唐家三少"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "沈磊",
-    "程玉珠",
-    "黄翔宇",
-    "王肖兵",
-    "倪康",
-    "赵乾景",
-    "吴磊",
-    "张琦",
-    "秦紫翼"
-   ],
-   "category": "anime",
-   "cover": "covers/27040807/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27040807/01.webp",
-   "date": "2020-02-20",
-   "directors": [
-    "沈乐平"
-   ],
-   "douban_score": 7.2,
-   "episodes": 26,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻"
-   ],
-   "id": "27040807",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "soul-land-2018",
-   "status": "collect",
-   "tags": [],
-   "title": "斗罗大陆1 第一季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/27040807/",
-   "writers": [
-    "沈乐平",
-    "唐家三少"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "Rob Mac（罗布·麦克）",
-    "Ashly Burch（雅士利·伯奇）",
-    "Jessie Ennis（杰茜·恩尼斯）",
-    "Imani Hakim（伊马尼·哈基姆）",
-    "大卫·霍恩斯比",
-    "夏洛特·尼克道",
-    "Danny Pudi（丹尼·朴迪）",
-    "F. Murray Abraham（F·默里·亚伯拉罕）",
-    "以利沙 亨葛",
-    "阿帕娜·南切拉"
-   ],
-   "category": "series",
-   "cover": "covers/33390305/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/33390305/01.webp",
-   "date": "2020-02-15",
-   "directors": [
-    "Todd Biermann（托德·比尔曼）",
-    "David Gordon Green（大卫·戈登·格林）"
-   ],
-   "douban_score": 7.6,
-   "episodes": 11,
-   "genres": [
-    "喜剧"
-   ],
-   "id": "33390305",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 30,
-   "slug": "mythic-quest-raven-s-banquet-season-1",
-   "status": "collect",
-   "tags": [],
-   "title": "神话任务：群鸦盛宴 第一季 Mythic Quest: Raven's Banquet Season 1",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/33390305/",
-   "writers": [
-    "Charlie Day（查理·戴）",
-    "梅根.甘茨",
-    "Rob Mac（罗布·麦克）"
-   ],
-   "year": 2020
-  },
-  {
-   "casts": [
-    "Robert Downey Jr.（小罗伯特·唐尼）",
-    "Tom Holland（汤姆·霍兰德）",
-    "Rami Malek（拉米·马雷克）",
-    "Michael Sheen（麦克·辛）",
-    "Jessie Buckley（杰西·巴克利）",
-    "Emma Thompson（艾玛·汤普森）",
-    "Ralph Fiennes（拉尔夫·费因斯）",
-    "Antonio Banderas（安东尼奥·班德拉斯）",
-    "Marion Cotillard（玛丽昂·歌迪亚）",
-    "Selena Gomez（赛琳娜·戈麦斯）"
-   ],
-   "category": "feature",
-   "cover": "covers/27000981/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27000981/01.webp",
-   "date": "2020-02-15",
-   "directors": [
-    "Stephen Gaghan（斯蒂芬·加汉）"
-   ],
-   "douban_score": 5.7,
-   "genres": [
-    "喜剧",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "27000981",
-   "missing": false,
-   "original_title": "Dolittle",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "中国",
-    "英国"
-   ],
-   "runtime": 101,
-   "slug": "dolittle",
-   "status": "collect",
-   "tags": [],
-   "title": "多力特的奇幻冒险",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/27000981/",
-   "writers": [
-    "Stephen Gaghan（斯蒂芬·加汉）",
-    "丹·格雷戈尔",
-    "休·洛夫廷",
-    "道格·曼德"
-   ],
-   "year": 2020
-  },
-  {
-   "casts": [
-    "Kristen Stewart（克里斯汀·斯图尔特）",
-    "Naomi Scott（娜奥米·斯科特）",
-    "Ella Balinska（埃拉·巴林斯卡）",
-    "Elizabeth Banks（伊丽莎白·班克斯）",
-    "Patrick Stewart（帕特里克·斯图尔特）",
-    "Sam Claflin（山姆·克拉弗林）",
-    "乔纳森·塔克",
-    "奈特·法松",
-    "Noah Centineo（诺亚·琴蒂内奥）",
-    "路易斯·赫拉尔多·门德斯"
-   ],
-   "category": "feature",
-   "cover": "covers/26612258/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26612258/01.webp",
-   "date": "2020-02-15",
-   "directors": [
-    "Elizabeth Banks（伊丽莎白·班克斯）"
-   ],
-   "douban_score": 5.3,
-   "genres": [
-    "动作",
-    "冒险"
-   ],
-   "id": "26612258",
-   "missing": false,
-   "original_title": "Charlie's Angels",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 119,
-   "slug": "charlie-s-angels",
-   "status": "collect",
-   "tags": [],
-   "title": "霹雳娇娃",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26612258/",
-   "writers": [
-    "Elizabeth Banks（伊丽莎白·班克斯）",
-    "埃文·斯彼里奥托普洛斯",
-    "大卫·奥伯恩"
-   ],
-   "year": 2019
   }
  ],
- "last_date": "2020-02-15"
+ "last_date": "2020-02-20"
 }

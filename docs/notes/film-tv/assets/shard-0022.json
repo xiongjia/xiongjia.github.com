@@ -1,7 +1,338 @@
 {
- "count": 84,
+ "count": 90,
  "first_date": "2008-10-11",
  "items": [
+  {
+   "casts": [
+    "张国荣",
+    "林青霞",
+    "梁朝伟",
+    "张学友",
+    "张曼玉",
+    "刘嘉玲",
+    "梁家辉",
+    "杨采妮",
+    "邹兆龙"
+   ],
+   "category": "feature",
+   "comment": "中等...",
+   "cover": "covers/1292328/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1292328/01.webp",
+   "date": "2008-10-11",
+   "directors": [
+    "王家卫"
+   ],
+   "douban_score": 8.6,
+   "genres": [
+    "剧情",
+    "动作",
+    "爱情",
+    "武侠",
+    "古装"
+   ],
+   "id": "1292328",
+   "missing": false,
+   "original_title": "東邪西毒",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "香港",
+    "台湾"
+   ],
+   "runtime": 98,
+   "slug": "ashes-of-time",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS",
+    "Kung-Fu",
+    "Adventure",
+    "Romance"
+   ],
+   "title": "东邪西毒",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1292328/",
+   "writers": [
+    "王家卫",
+    "金庸"
+   ],
+   "year": 1994
+  },
+  {
+   "casts": [
+    "张曼玉",
+    "林青霞",
+    "梁家辉",
+    "甄子丹",
+    "熊欣欣",
+    "刘洵",
+    "任世官",
+    "吴启华",
+    "袁祥仁",
+    "徐锦江"
+   ],
+   "category": "feature",
+   "comment": "一般...",
+   "cover": "covers/1292287/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1292287/01.webp",
+   "date": "2008-10-11",
+   "directors": [
+    "李惠民"
+   ],
+   "douban_score": 8.7,
+   "genres": [
+    "动作",
+    "爱情",
+    "武侠",
+    "古装"
+   ],
+   "id": "1292287",
+   "missing": false,
+   "original_title": "新龍門客棧",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "香港",
+    "中国"
+   ],
+   "runtime": 103,
+   "slug": "new-dragon-gate-inn",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS",
+    "Romance",
+    "Kung-Fu"
+   ],
+   "title": "新龙门客栈",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1292287/",
+   "writers": [
+    "徐克",
+    "张炭",
+    "何冀平"
+   ],
+   "year": 1992
+  },
+  {
+   "casts": [
+    "车太贤",
+    "全智贤",
+    "金仁文",
+    "宋钰宿",
+    "韩振熙",
+    "玄淑熙",
+    "金一宇",
+    "徐东元",
+    "金敏载",
+    "李在浩"
+   ],
+   "category": "feature",
+   "comment": "还行...",
+   "cover": "covers/1292286/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1292286/01.webp",
+   "date": "2008-10-11",
+   "directors": [
+    "郭在容"
+   ],
+   "douban_score": 8.3,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "爱情"
+   ],
+   "id": "1292286",
+   "missing": false,
+   "original_title": "엽기적인 그녀",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 123,
+   "slug": "my-sassy-girl",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "KOR",
+    "Romance",
+    "Comedy"
+   ],
+   "title": "我的野蛮女友",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1292286/",
+   "writers": [
+    "金浩植",
+    "郭在容"
+   ],
+   "year": 2001
+  },
+  {
+   "casts": [
+    "周星驰",
+    "吴孟达",
+    "朱茵",
+    "蔡少芬",
+    "蓝洁瑛",
+    "莫文蔚",
+    "罗家英",
+    "刘镇伟",
+    "陆树铭",
+    "李健仁"
+   ],
+   "category": "feature",
+   "comment": "星爷...",
+   "cover": "covers/1292213/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1292213/01.webp",
+   "date": "2008-10-11",
+   "directors": [
+    "刘镇伟"
+   ],
+   "douban_score": 9.2,
+   "genres": [
+    "喜剧",
+    "爱情",
+    "奇幻",
+    "古装"
+   ],
+   "id": "1292213",
+   "missing": false,
+   "original_title": "西遊記大結局之仙履奇緣",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "香港",
+    "中国"
+   ],
+   "runtime": 95,
+   "slug": "a-chinese-odyssey-part-two-cinderella",
+   "status": "collect",
+   "tags": [
+    "Adventure",
+    "Movie",
+    "CHS",
+    "Kung-Fu",
+    "Comedy",
+    "Romance"
+   ],
+   "title": "大话西游之大圣娶亲",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1292213/",
+   "writers": [
+    "刘镇伟",
+    "吴承恩"
+   ],
+   "year": 1995
+  },
+  {
+   "casts": [
+    "森山周一郎",
+    "加藤登纪子",
+    "冈村明美",
+    "桂三枝",
+    "上条恒彦",
+    "大塚明夫",
+    "关弘子",
+    "阪脩",
+    "田中信夫",
+    "野本礼三"
+   ],
+   "category": "anime",
+   "comment": "很好...很好...",
+   "cover": "covers/1291838/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1291838/01.webp",
+   "date": "2008-10-11",
+   "directors": [
+    "宫崎骏"
+   ],
+   "douban_score": 8.6,
+   "genres": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "id": "1291838",
+   "missing": false,
+   "original_title": "紅の豚",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 94,
+   "slug": "porco-rosso",
+   "status": "collect",
+   "tags": [
+    "Romance",
+    "Animation",
+    "Movie",
+    "JPN",
+    "Adventure",
+    "宮﨑駿",
+    "大叔"
+   ],
+   "title": "红猪",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1291838/",
+   "writers": [
+    "宫崎骏"
+   ],
+   "year": 1992
+  },
+  {
+   "casts": [
+    "岛本须美",
+    "松田洋治",
+    "榊原良子",
+    "辻村真人",
+    "京田尚子",
+    "纳谷悟朗",
+    "永井一郎",
+    "宫内幸平",
+    "八奈见乘儿",
+    "矢田稔"
+   ],
+   "category": "anime",
+   "comment": "很好...很好...很好...星星不够用...",
+   "cover": "covers/1291585/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1291585/01.webp",
+   "date": "2008-10-11",
+   "directors": [
+    "宫崎骏"
+   ],
+   "douban_score": 8.9,
+   "genres": [
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "1291585",
+   "missing": false,
+   "original_title": "風の谷のナウシカ",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 117,
+   "slug": "kaze-no-tani-no-naushika",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Romance",
+    "Adventure",
+    "Movie",
+    "Animation",
+    "宮﨑駿"
+   ],
+   "title": "风之谷",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1291585/",
+   "writers": [
+    "宫崎骏"
+   ],
+   "year": 1984
+  },
   {
    "casts": [
     "田中真弓",
