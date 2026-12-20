@@ -1,7 +1,270 @@
 {
  "count": 200,
- "first_date": "2024-10-19",
+ "first_date": "2024-11-10",
  "items": [
+  {
+   "casts": [
+    "羊仔",
+    "刘校妤",
+    "季冠霖",
+    "叶知秋"
+   ],
+   "category": "anime",
+   "cover": "covers/36591275/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36591275/01.webp",
+   "date": "2024-11-10",
+   "directors": [
+    "郝超"
+   ],
+   "douban_score": 7.4,
+   "episodes": 16,
+   "genres": [
+    "动画"
+   ],
+   "id": "36591275",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "my-heroic-husband",
+   "status": "collect",
+   "tags": [],
+   "title": "赘婿·龙蛇篇",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/36591275/",
+   "writers": [
+    "锦蓉"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "满岛光",
+    "冈田将生",
+    "阿部贞夫",
+    "藤冈靛",
+    "火野正平",
+    "宇野祥平",
+    "安藤玉惠",
+    "根本真阳",
+    "磯村アメリ",
+    "丸山智己"
+   ],
+   "category": "feature",
+   "cover": "covers/36680228/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36680228/01.webp",
+   "date": "2024-11-09",
+   "directors": [
+    "冢原亚由子"
+   ],
+   "douban_score": 7.0,
+   "genres": [
+    "剧情",
+    "悬疑"
+   ],
+   "id": "36680228",
+   "missing": false,
+   "original_title": "ラストマイル",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 128,
+   "slug": "last-mile",
+   "status": "collect",
+   "tags": [],
+   "title": "最后的里程",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36680228/",
+   "writers": [
+    "野木亚纪子"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "Gudrun Ure",
+    "Iain Cuthbertson"
+   ],
+   "category": "series",
+   "cover": "covers/3023110/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3023110/01.webp",
+   "date": "2024-10-28",
+   "directors": [
+    "Roger Cheveley",
+    "Tony Kysh",
+    "Gerald Blake",
+    "Gerry Mill",
+    "Anthony Simmons",
+    "Tim Dowd"
+   ],
+   "douban_score": 8.8,
+   "episodes": 27,
+   "genres": [
+    "喜剧",
+    "家庭",
+    "犯罪",
+    "奇幻"
+   ],
+   "id": "3023110",
+   "missing": false,
+   "original_title": "Super Gran",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "英国"
+   ],
+   "runtime": 30,
+   "slug": "super-gran",
+   "status": "collect",
+   "tags": [],
+   "title": "神奇老太太",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/3023110/",
+   "writers": [
+    "Jenny McDade",
+    "Forrest Wilson"
+   ],
+   "year": 1986
+  },
+  {
+   "casts": [
+    "河合优实",
+    "吉田美月喜"
+   ],
+   "category": "anime",
+   "cover": "covers/36765646/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36765646/01.webp",
+   "date": "2024-10-26",
+   "directors": [
+    "押山清高"
+   ],
+   "douban_score": 8.1,
+   "genres": [
+    "剧情",
+    "动画"
+   ],
+   "id": "36765646",
+   "missing": false,
+   "original_title": "ルックバック",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 75,
+   "slug": "look-back",
+   "status": "collect",
+   "tags": [],
+   "title": "蓦然回首",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36765646/",
+   "writers": [
+    "押山清高"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "Tom Hardy（汤姆·哈迪）",
+    "Chiwetel Ejiofor（切瓦特·埃加福）",
+    "Juno Temple（朱诺·坦普尔）",
+    "Rhys Ifans（瑞斯·伊凡斯）",
+    "Stephen Graham（斯蒂芬·格拉汉姆）",
+    "佩吉·陆",
+    "Andy Serkis（安迪·瑟金斯）",
+    "克拉克·巴茨科",
+    "Alanna Ubach（阿兰娜·乌巴赫）",
+    "克里斯托·费尔南德斯"
+   ],
+   "category": "feature",
+   "cover": "covers/35087675/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35087675/01.webp",
+   "date": "2024-10-26",
+   "directors": [
+    "Kelly Marcel（凯莉·马塞尔）"
+   ],
+   "douban_score": 6.2,
+   "genres": [
+    "动作",
+    "科幻",
+    "惊悚",
+    "冒险"
+   ],
+   "id": "35087675",
+   "missing": false,
+   "original_title": "Venom: The Last Dance",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 109,
+   "slug": "venom-the-last-dance",
+   "status": "collect",
+   "tags": [],
+   "title": "毒液：最后一舞",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35087675/",
+   "writers": [
+    "Kelly Marcel（凯莉·马塞尔）",
+    "Tom Hardy（汤姆·哈迪）"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "Joaquin Phoenix（华金·菲尼克斯）",
+    "Lady Gaga",
+    "Brendan Gleeson（布莱丹·格里森）",
+    "Catherine Keener（凯瑟琳·基纳）",
+    "Zazie Beetz（莎姬·贝兹）",
+    "Steve Coogan（史蒂夫·库根）",
+    "哈利·劳蒂",
+    "雷伊·吉尔",
+    "梁振邦",
+    "雅库布·洛弗兰德"
+   ],
+   "category": "feature",
+   "cover": "covers/34909341/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34909341/01.webp",
+   "date": "2024-10-19",
+   "directors": [
+    "Todd Phillips（托德·菲利普斯）"
+   ],
+   "douban_score": 6.0,
+   "genres": [
+    "剧情",
+    "惊悚",
+    "歌舞",
+    "犯罪"
+   ],
+   "id": "34909341",
+   "missing": false,
+   "original_title": "Joker: Folie à Deux",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "加拿大"
+   ],
+   "runtime": 138,
+   "slug": "joker-folie-a-deux",
+   "status": "collect",
+   "tags": [],
+   "title": "小丑2：双重妄想",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/34909341/",
+   "writers": [
+    "斯科特·西尔弗",
+    "Todd Phillips（托德·菲利普斯）"
+   ],
+   "year": 2024
+  },
   {
    "casts": [
     "李英爱",
@@ -8997,294 +9260,7 @@
     "陈骥"
    ],
    "year": 2023
-  },
-  {
-   "casts": [
-    "Pedro Pascal（佩德罗·帕斯卡）",
-    "Katee Sackhoff（凯缇·萨克霍夫）",
-    "Emily Swallow（艾米莉·斯沃洛）",
-    "Carl Weathers（卡尔·韦瑟斯）",
-    "Giancarlo Esposito（吉安卡罗·埃斯波西托）",
-    "Taika Waititi（塔伊加·维迪提）",
-    "Amy Sedaris（艾米·塞德丽丝）",
-    "凯蒂·M·奥布莱恩",
-    "奥米德·阿布塔西",
-    "Temuera Morrison（特穆拉·莫里森）"
-   ],
-   "category": "series",
-   "cover": "covers/35048728/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35048728/01.webp",
-   "date": "2023-05-02",
-   "directors": [
-    "Rick Famuyiwa（瑞克·法穆易瓦）",
-    "Rachel Morrison（瑞秋·莫里森）",
-    "李·以萨克·郑",
-    "Carl Weathers（卡尔·韦瑟斯）",
-    "Peter Ramsey（彼得·拉姆齐）",
-    "Bryce Dallas Howard（布莱丝·达拉斯·霍华德）"
-   ],
-   "douban_score": 9.0,
-   "episodes": 8,
-   "genres": [
-    "动作",
-    "科幻",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "35048728",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 40,
-   "slug": "the-mandalorian-season-3",
-   "status": "collect",
-   "tags": [],
-   "title": "曼达洛人 第三季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/35048728/",
-   "writers": [
-    "Jon Favreau（乔恩·费儒）",
-    "诺亚·克鲁尔",
-    "Dave Filoni（戴夫·菲洛尼）"
-   ],
-   "year": 2023
-  },
-  {
-   "casts": [
-    "大黄",
-    "冯小刚",
-    "陈冲",
-    "白举纲",
-    "黄楚桐",
-    "钱波",
-    "阳博",
-    "薛旭春",
-    "刘军",
-    "张磊"
-   ],
-   "category": "feature",
-   "cover": "covers/26999802/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26999802/01.webp",
-   "date": "2023-05-02",
-   "directors": [
-    "徐昂"
-   ],
-   "douban_score": 7.5,
-   "genres": [
-    "剧情"
-   ],
-   "id": "26999802",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 124,
-   "slug": "hachiko",
-   "status": "collect",
-   "tags": [],
-   "title": "忠犬八公",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26999802/",
-   "writers": [
-    "张寒寺",
-    "徐昂",
-    "李亮文",
-    "李林"
-   ],
-   "year": 2023
-  },
-  {
-   "casts": [
-    "张晓晨",
-    "刘雅瑟",
-    "刘晓庆",
-    "蒋列",
-    "王洪千",
-    "徐绍航",
-    "孙文雪",
-    "吴豪",
-    "王滋润",
-    "丁博"
-   ],
-   "category": "feature",
-   "cover": "covers/35617081/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35617081/01.webp",
-   "date": "2023-04-29",
-   "directors": [
-    "项秋良",
-    "项河生"
-   ],
-   "douban_score": 5.7,
-   "genres": [
-    "剧情",
-    "动作",
-    "恐怖"
-   ],
-   "id": "35617081",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 91,
-   "slug": "douban-35617081",
-   "status": "collect",
-   "tags": [],
-   "title": "奇门遁甲2",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35617081/",
-   "writers": [
-    "于奥"
-   ],
-   "year": 2023
-  },
-  {
-   "casts": [
-    "Christian Convery（克里斯蒂安·康佛瑞）",
-    "Amie Donald（艾米·唐纳德）",
-    "Will Forte（威尔·福特）",
-    "Nonso Anozie（侬索·阿诺斯）",
-    "Dania Ramirez（丹妮亚·拉米雷兹）",
-    "James Brolin（詹姆斯·布洛林）",
-    "阿迪勒·阿赫塔尔",
-    "Stefania Owen（斯蒂芬妮娅·欧文）",
-    "尼尔·桑迪兰兹",
-    "约纳斯·基布雷亚布"
-   ],
-   "category": "series",
-   "cover": "covers/35561694/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35561694/01.webp",
-   "date": "2023-04-29",
-   "directors": [
-    "Jim Mickle（吉姆·米可）"
-   ],
-   "douban_score": 7.3,
-   "episodes": 8,
-   "genres": [
-    "剧情",
-    "动作",
-    "科幻",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "35561694",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 40,
-   "slug": "sweet-tooth-season-2",
-   "status": "collect",
-   "tags": [],
-   "title": "鹿角男孩 第二季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/35561694/",
-   "writers": [
-    "杰夫·勒米尔",
-    "Jim Mickle（吉姆·米可）"
-   ],
-   "year": 2023
-  },
-  {
-   "casts": [
-    "Julianne Moore（朱丽安·摩尔）",
-    "Sebastian Stan（塞巴斯蒂安·斯坦）",
-    "Justice Smith（贾斯蒂斯·史密斯）",
-    "Briana Middleton（布莉安娜·米德尔顿）",
-    "Darren Goldstein（达伦·戈德斯坦）",
-    "John Lithgow（约翰·利思戈）",
-    "菲利普·约翰逊·理查森",
-    "凯瑞·弗拉纳根",
-    "大卫·皮图",
-    "昆西·杜恩-巴克"
-   ],
-   "category": "feature",
-   "cover": "covers/35116322/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35116322/01.webp",
-   "date": "2023-04-29",
-   "directors": [
-    "Ben Caron（本·卡隆）"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "剧情",
-    "惊悚",
-    "犯罪"
-   ],
-   "id": "35116322",
-   "missing": false,
-   "original_title": "Sharper",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 116,
-   "slug": "sharper",
-   "status": "collect",
-   "tags": [],
-   "title": "行骗高手",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35116322/",
-   "writers": [
-    "布莱恩·盖特伍德",
-    "亚历桑德罗·田中"
-   ],
-   "year": 2023
-  },
-  {
-   "casts": [
-    "仲村宗悟",
-    "笠间淳",
-    "木村昴",
-    "神尾晋一郎",
-    "三宅健太",
-    "岩崎谅太",
-    "坂本真绫",
-    "濑户麻沙美",
-    "宝龟克寿",
-    "小林亲弘"
-   ],
-   "category": "anime",
-   "cover": "covers/35315950/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35315950/01.webp",
-   "date": "2023-04-20",
-   "directors": [
-    "井上雄彦"
-   ],
-   "douban_score": 8.9,
-   "genres": [
-    "动画",
-    "运动"
-   ],
-   "id": "35315950",
-   "missing": false,
-   "original_title": "The First Slam Dunk",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 124,
-   "slug": "the-first-slam-dunk",
-   "status": "collect",
-   "tags": [],
-   "title": "灌篮高手",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35315950/",
-   "writers": [
-    "井上雄彦"
-   ],
-   "year": 2022
   }
  ],
- "last_date": "2023-04-20"
+ "last_date": "2023-05-02"
 }

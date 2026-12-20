@@ -1,7 +1,290 @@
 {
  "count": 200,
- "first_date": "2020-02-14",
+ "first_date": "2020-02-20",
  "items": [
+  {
+   "casts": [
+    "刘北辰",
+    "沈达威",
+    "樊俊航",
+    "孟祥龙",
+    "醋醋",
+    "夏磊",
+    "吴磊",
+    "张杰",
+    "谢添天",
+    "冯骏骅"
+   ],
+   "category": "anime",
+   "cover": "covers/34815551/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34815551/01.webp",
+   "date": "2020-02-20",
+   "directors": [
+    "钟智行",
+    "麦正乐"
+   ],
+   "douban_score": 7.7,
+   "episodes": 22,
+   "genres": [
+    "剧情",
+    "动画",
+    "奇幻"
+   ],
+   "id": "34815551",
+   "missing": false,
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 15,
+   "slug": "douban-34815551",
+   "status": "collect",
+   "tags": [],
+   "title": "西行纪之集结篇",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/34815551/",
+   "writers": [
+    "郑健和"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "沈磊",
+    "程玉珠",
+    "黄翔宇",
+    "王肖兵",
+    "倪康",
+    "赵乾景",
+    "吴磊",
+    "张琦"
+   ],
+   "category": "anime",
+   "cover": "covers/30393997/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30393997/01.webp",
+   "date": "2020-02-20",
+   "directors": [
+    "沈乐平"
+   ],
+   "douban_score": 7.5,
+   "episodes": 52,
+   "genres": [
+    "剧情",
+    "动画",
+    "奇幻"
+   ],
+   "id": "30393997",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "soul-land",
+   "status": "collect",
+   "tags": [],
+   "title": "斗罗大陆1 第二季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/30393997/",
+   "writers": [
+    "沈乐平",
+    "唐家三少"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "沈磊",
+    "程玉珠",
+    "黄翔宇",
+    "王肖兵",
+    "倪康",
+    "赵乾景",
+    "吴磊",
+    "张琦",
+    "秦紫翼"
+   ],
+   "category": "anime",
+   "cover": "covers/27040807/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27040807/01.webp",
+   "date": "2020-02-20",
+   "directors": [
+    "沈乐平"
+   ],
+   "douban_score": 7.2,
+   "episodes": 26,
+   "genres": [
+    "剧情",
+    "动画",
+    "奇幻"
+   ],
+   "id": "27040807",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "soul-land-2018",
+   "status": "collect",
+   "tags": [],
+   "title": "斗罗大陆1 第一季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/27040807/",
+   "writers": [
+    "沈乐平",
+    "唐家三少"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "Rob Mac（罗布·麦克）",
+    "Ashly Burch（雅士利·伯奇）",
+    "Jessie Ennis（杰茜·恩尼斯）",
+    "Imani Hakim（伊马尼·哈基姆）",
+    "大卫·霍恩斯比",
+    "夏洛特·尼克道",
+    "Danny Pudi（丹尼·朴迪）",
+    "F. Murray Abraham（F·默里·亚伯拉罕）",
+    "以利沙 亨葛",
+    "阿帕娜·南切拉"
+   ],
+   "category": "series",
+   "cover": "covers/33390305/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/33390305/01.webp",
+   "date": "2020-02-15",
+   "directors": [
+    "Todd Biermann（托德·比尔曼）",
+    "David Gordon Green（大卫·戈登·格林）"
+   ],
+   "douban_score": 7.6,
+   "episodes": 11,
+   "genres": [
+    "喜剧"
+   ],
+   "id": "33390305",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 30,
+   "slug": "mythic-quest-raven-s-banquet-season-1",
+   "status": "collect",
+   "tags": [],
+   "title": "神话任务：群鸦盛宴 第一季 Mythic Quest: Raven's Banquet Season 1",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/33390305/",
+   "writers": [
+    "Charlie Day（查理·戴）",
+    "梅根.甘茨",
+    "Rob Mac（罗布·麦克）"
+   ],
+   "year": 2020
+  },
+  {
+   "casts": [
+    "Robert Downey Jr.（小罗伯特·唐尼）",
+    "Tom Holland（汤姆·霍兰德）",
+    "Rami Malek（拉米·马雷克）",
+    "Michael Sheen（麦克·辛）",
+    "Jessie Buckley（杰西·巴克利）",
+    "Emma Thompson（艾玛·汤普森）",
+    "Ralph Fiennes（拉尔夫·费因斯）",
+    "Antonio Banderas（安东尼奥·班德拉斯）",
+    "Marion Cotillard（玛丽昂·歌迪亚）",
+    "Selena Gomez（赛琳娜·戈麦斯）"
+   ],
+   "category": "feature",
+   "cover": "covers/27000981/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27000981/01.webp",
+   "date": "2020-02-15",
+   "directors": [
+    "Stephen Gaghan（斯蒂芬·加汉）"
+   ],
+   "douban_score": 5.7,
+   "genres": [
+    "喜剧",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "27000981",
+   "missing": false,
+   "original_title": "Dolittle",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "中国",
+    "英国"
+   ],
+   "runtime": 101,
+   "slug": "dolittle",
+   "status": "collect",
+   "tags": [],
+   "title": "多力特的奇幻冒险",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/27000981/",
+   "writers": [
+    "Stephen Gaghan（斯蒂芬·加汉）",
+    "丹·格雷戈尔",
+    "休·洛夫廷",
+    "道格·曼德"
+   ],
+   "year": 2020
+  },
+  {
+   "casts": [
+    "Kristen Stewart（克里斯汀·斯图尔特）",
+    "Naomi Scott（娜奥米·斯科特）",
+    "Ella Balinska（埃拉·巴林斯卡）",
+    "Elizabeth Banks（伊丽莎白·班克斯）",
+    "Patrick Stewart（帕特里克·斯图尔特）",
+    "Sam Claflin（山姆·克拉弗林）",
+    "乔纳森·塔克",
+    "奈特·法松",
+    "Noah Centineo（诺亚·琴蒂内奥）",
+    "路易斯·赫拉尔多·门德斯"
+   ],
+   "category": "feature",
+   "cover": "covers/26612258/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26612258/01.webp",
+   "date": "2020-02-15",
+   "directors": [
+    "Elizabeth Banks（伊丽莎白·班克斯）"
+   ],
+   "douban_score": 5.3,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "id": "26612258",
+   "missing": false,
+   "original_title": "Charlie's Angels",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 119,
+   "slug": "charlie-s-angels",
+   "status": "collect",
+   "tags": [],
+   "title": "霹雳娇娃",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26612258/",
+   "writers": [
+    "Elizabeth Banks（伊丽莎白·班克斯）",
+    "埃文·斯彼里奥托普洛斯",
+    "大卫·奥伯恩"
+   ],
+   "year": 2019
+  },
   {
    "casts": [
     "于震",
@@ -8984,282 +9267,7 @@
     "葛蕾熙达·柯维尔"
    ],
    "year": 2014
-  },
-  {
-   "casts": [
-    "Mashama Bailey（马什马·贝利）",
-    "Asma Khan（阿斯玛·坎）"
-   ],
-   "category": "documentary",
-   "comment": "一个 Chef 就是一个架构，一桌菜多少磨练。",
-   "cover": "covers/30459044/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30459044/01.webp",
-   "date": "2019-03-03",
-   "directors": [
-    "Abigail Fuller（阿比盖尔·福勒）",
-    "Clay Jeter（克雷·杰特）"
-   ],
-   "douban_score": 8.5,
-   "episodes": 4,
-   "genres": [
-    "纪录片"
-   ],
-   "id": "30459044",
-   "missing": false,
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 50,
-   "slug": "chef-s-table-season-6",
-   "status": "collect",
-   "tags": [],
-   "title": "主厨的餐桌 第六季 Chef's Table Season 6",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/30459044/",
-   "writers": [],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "小野大辅",
-    "市道真央",
-    "西村和泉",
-    "早见沙织",
-    "池田秀一",
-    "津嘉山正种",
-    "小野坂昌也",
-    "津田健次郎",
-    "小川辉晃",
-    "吉田尚令"
-   ],
-   "category": "anime",
-   "comment": "滑头鬼。陆生少主?",
-   "cover": "covers/26666177/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26666177/01.webp",
-   "date": "2019-03-03",
-   "directors": [
-    "佐藤敬一",
-    "川村泰"
-   ],
-   "douban_score": 8.2,
-   "genres": [
-    "动作",
-    "科幻",
-    "动画"
-   ],
-   "id": "26666177",
-   "missing": false,
-   "original_title": "GANTZ:O",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 96,
-   "slug": "gantz-o",
-   "status": "collect",
-   "tags": [],
-   "title": "杀戮都市：O",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26666177/",
-   "writers": [
-    "黑岩勉"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Keanu Reeves（基努·里维斯）",
-    "Alice Eve（爱丽丝·伊芙）",
-    "Emily Alyn Lind（艾米丽·阿琳·林德）",
-    "Thomas Middleditch（托马斯·米德蒂奇）",
-    "Emjay Anthony（恩杰伊·安东尼）",
-    "John Ortiz（约翰·奥提兹）",
-    "尼亚切·海邓迪",
-    "艾莉亚·莱蕊克·勒布",
-    "艾梅柏·里维拉",
-    "艾梅柏·汤森"
-   ],
-   "category": "feature",
-   "cover": "covers/26219713/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26219713/01.webp",
-   "date": "2019-03-03",
-   "directors": [
-    "Jeffrey Nachmanoff（杰弗里·纳赫马诺夫）"
-   ],
-   "douban_score": 6.0,
-   "genres": [
-    "科幻",
-    "悬疑",
-    "犯罪"
-   ],
-   "id": "26219713",
-   "missing": false,
-   "original_title": "Replicas",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "英国",
-    "中国",
-    "波多黎各",
-    "美国"
-   ],
-   "runtime": 107,
-   "slug": "replicas",
-   "status": "collect",
-   "tags": [],
-   "title": "克隆人",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26219713/",
-   "writers": [
-    "查德·圣·约翰",
-    "史蒂芬·哈梅尔"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "Brie Larson（布丽·拉尔森）",
-    "Emilia Clarke（艾米莉亚·克拉克）",
-    "Bradley Cooper（布莱德利·库珀）",
-    "Jason Momoa（杰森·莫玛）",
-    "Lady Gaga",
-    "Tessa Thompson（泰莎·汤普森）",
-    "James McAvoy（詹姆斯·麦卡沃伊）",
-    "Michael B. Jordan（迈克尔·B·乔丹）",
-    "Danai Gurira（丹娜·奎里拉）",
-    "Charlize Theron（查理兹·塞隆）"
-   ],
-   "category": "variety",
-   "cover": "covers/30395844/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30395844/01.webp",
-   "date": "2019-03-02",
-   "directors": [
-    "Glenn Weiss（格伦·维斯）"
-   ],
-   "douban_score": 5.5,
-   "genres": [
-    "真人秀"
-   ],
-   "id": "30395844",
-   "missing": false,
-   "original_title": "The 91st Annual Academy Awards",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 156,
-   "slug": "the-91st-annual-academy-awards",
-   "status": "collect",
-   "tags": [],
-   "title": "第91届奥斯卡颁奖典礼",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30395844/",
-   "writers": [
-    "迈克·里斯",
-    "马特·罗伯茨",
-    "贝丝·谢尔曼"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "潘粤明",
-    "高伟光",
-    "辛芷蕾",
-    "曹卫宇",
-    "盛少",
-    "阿丽亚",
-    "张承",
-    "姜宝成",
-    "桑茗胜",
-    "莫涂弘哲"
-   ],
-   "category": "series",
-   "cover": "covers/27202985/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27202985/01.webp",
-   "date": "2019-03-02",
-   "directors": [
-    "费振翔"
-   ],
-   "douban_score": 7.1,
-   "episodes": 21,
-   "genres": [
-    "剧情",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "27202985",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 35,
-   "slug": "candle-in-the-tomb-the-wrath-of-time",
-   "status": "collect",
-   "tags": [],
-   "title": "怒晴湘西",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/27202985/",
-   "writers": [
-    "刘安琪",
-    "沈娟",
-    "葛瑞",
-    "天下霸唱"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "Mark Wahlberg（马克·沃尔伯格）",
-    "Rose Byrne（萝丝·拜恩）",
-    "Isabela Merced（伊莎贝拉·莫塞德）",
-    "Gustavo Quiroz（古斯塔夫·奇洛兹）",
-    "Julianna Gamiz（朱莉安娜·甘米兹）",
-    "Octavia Spencer（奥克塔维亚·斯宾瑟）",
-    "泰格·诺塔洛",
-    "汤姆·赛格拉",
-    "艾琳·瑞秋",
-    "布瑞特·伦茨勒"
-   ],
-   "category": "feature",
-   "cover": "covers/27150284/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27150284/01.webp",
-   "date": "2019-03-02",
-   "directors": [
-    "Sean Anders（西恩·安德斯）"
-   ],
-   "douban_score": 7.5,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "27150284",
-   "missing": false,
-   "original_title": "Instant Family",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 118,
-   "slug": "instant-family",
-   "status": "collect",
-   "tags": [],
-   "title": "速成家庭",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/27150284/",
-   "writers": [
-    "Sean Anders（西恩·安德斯）",
-    "John Morris（约翰·莫里斯）"
-   ],
-   "year": 2018
   }
  ],
- "last_date": "2019-03-02"
+ "last_date": "2019-03-03"
 }

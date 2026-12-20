@@ -1,7 +1,286 @@
 {
  "count": 200,
- "first_date": "2026-11-01",
+ "first_date": "2026-12-19",
  "items": [
+  {
+   "casts": [
+    "Ranbir Kapoor（兰比尔·卡普尔）",
+    "亚什",
+    "Sai Pallavi（赛·帕拉维）",
+    "Ravi Dubey（拉维·杜贝）",
+    "Sunny Deol（桑尼·戴尔）",
+    "卡加·艾嘉",
+    "阿伦·戈维尔",
+    "英迪拉·克里希南",
+    "拉腊·杜塔",
+    "拉库尔·普雷特·辛格"
+   ],
+   "category": "feature",
+   "cover": "covers/36899714/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36899714/01.webp",
+   "date": "2026-12-19",
+   "directors": [
+    "Nitesh Tiwari（涅提·蒂瓦里）"
+   ],
+   "douban_score": 8.5,
+   "genres": [
+    "剧情",
+    "动作",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "36899714",
+   "missing": false,
+   "original_title": "रामायणम्",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "印度"
+   ],
+   "runtime": 193,
+   "slug": "ramayana-our-truth-our-history",
+   "status": "collect",
+   "tags": [],
+   "title": "罗摩衍那：传奇崛起",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36899714/",
+   "writers": [
+    "什里达·拉加万",
+    "Nitesh Tiwari（涅提·蒂瓦里）",
+    "蚁垤"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "Robert Downey Jr.（小罗伯特·唐尼）",
+    "Chris Evans（克里斯·埃文斯）",
+    "Chris Hemsworth（克里斯·海姆斯沃斯）",
+    "Pedro Pascal（佩德罗·帕斯卡）",
+    "Paul Rudd（保罗·路德）",
+    "Anthony Mackie（安东尼·麦凯）",
+    "Florence Pugh（弗洛伦丝·皮尤）",
+    "Vanessa Kirby（凡妮莎·柯比）",
+    "Ian McKellen（伊恩·麦克莱恩）",
+    "Patrick Stewart（帕特里克·斯图尔特）"
+   ],
+   "category": "feature",
+   "cover": "covers/36011202/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36011202/01.webp",
+   "date": "2026-12-16",
+   "directors": [
+    "Anthony Russo（安东尼·罗素）",
+    "Joe Russo（乔·罗素）"
+   ],
+   "douban_score": 5.8,
+   "genres": [
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "id": "36011202",
+   "missing": false,
+   "original_title": "Avengers: Doomsday",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 151,
+   "slug": "avengers-doomsday",
+   "status": "collect",
+   "tags": [],
+   "title": "复仇者联盟5",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36011202/",
+   "writers": [
+    "斯蒂芬·麦克菲利",
+    "迈克尔·沃尔德伦"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "全度妍",
+    "薛景求",
+    "赵寅成",
+    "赵汝贞",
+    "郑燮",
+    "曺柔理",
+    "崔珉"
+   ],
+   "category": "feature",
+   "cover": "covers/36847425/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36847425/01.webp",
+   "date": "2026-12-15",
+   "directors": [
+    "李沧东"
+   ],
+   "douban_score": 8.6,
+   "genres": [
+    "剧情",
+    "爱情"
+   ],
+   "id": "36847425",
+   "missing": false,
+   "original_title": "가능한 사랑",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 164,
+   "slug": "possible-love",
+   "status": "collect",
+   "tags": [],
+   "title": "可能的爱",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36847425/",
+   "writers": [
+    "李沧东",
+    "吴政美"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "本木雅弘",
+    "菅田将晖",
+    "吉高由里子",
+    "青木崇高",
+    "柄本佑",
+    "小田切让",
+    "宫馆凉太",
+    "中山裕介",
+    "吉原光夫",
+    "坂东龙汰"
+   ],
+   "category": "feature",
+   "cover": "covers/38112572/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/38112572/01.webp",
+   "date": "2026-12-12",
+   "directors": [
+    "黑泽清"
+   ],
+   "douban_score": 6.4,
+   "genres": [
+    "悬疑",
+    "历史"
+   ],
+   "id": "38112572",
+   "missing": false,
+   "original_title": "黒牢城",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 147,
+   "slug": "kokurojo-the-samurai-and-the-prisoner",
+   "status": "collect",
+   "tags": [],
+   "title": "黑牢城",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/38112572/",
+   "writers": [
+    "黑泽清"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "沈腾",
+    "蒋奇明",
+    "Omar Sherif（奥马尔·谢里夫）",
+    "李治廷",
+    "Sherif Sobhy（谢里夫·萨比）",
+    "艾哈迈德·塞利姆",
+    "法鲁克·穆罕穆德",
+    "拉塞尔·希利",
+    "奈拉·阿克西姆",
+    "卡尔玛·哈齐姆"
+   ],
+   "category": "feature",
+   "cover": "covers/35811064/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35811064/01.webp",
+   "date": "2026-11-28",
+   "directors": [
+    "文牧野"
+   ],
+   "douban_score": 8.7,
+   "genres": [
+    "剧情",
+    "战争"
+   ],
+   "id": "35811064",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 140,
+   "slug": "once-upon-a-time-in-the-middle-east",
+   "status": "collect",
+   "tags": [],
+   "title": "欢迎来龙餐馆",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35811064/",
+   "writers": [
+    "文牧野",
+    "郎群力",
+    "钟伟"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "Saoirse Ronan（西尔莎·罗南）",
+    "Eddie Waller（埃迪·沃勒）",
+    "Nia Brown（尼亚·布朗）",
+    "Jacob Anderson（雅各布·安德森）",
+    "Rakie Ayola（芮姬·阿约拉）",
+    "罗伯特·埃姆斯",
+    "肖恩·吉尔德",
+    "杰克·阿什顿",
+    "凯莉·霍华德",
+    "杰伊·雅各布斯"
+   ],
+   "category": "feature",
+   "cover": "covers/36623663/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36623663/01.webp",
+   "date": "2026-11-15",
+   "directors": [
+    "Jonatan Etzler（乔纳坦·埃茨勒）"
+   ],
+   "douban_score": 7.5,
+   "genres": [
+    "喜剧",
+    "悬疑",
+    "惊悚",
+    "犯罪"
+   ],
+   "id": "36623663",
+   "missing": false,
+   "original_title": "Bad Apples",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "英国"
+   ],
+   "runtime": 100,
+   "slug": "bad-apples",
+   "status": "collect",
+   "tags": [],
+   "title": "害群之马",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36623663/",
+   "writers": [
+    "杰西·奥卡恩",
+    "Jonatan Etzler（乔纳坦·埃茨勒）"
+   ],
+   "year": 2025
+  },
   {
    "casts": [
     "崔岷植",
@@ -9131,270 +9410,7 @@
     "万佳龙"
    ],
    "year": 2024
-  },
-  {
-   "casts": [
-    "羊仔",
-    "刘校妤",
-    "季冠霖",
-    "叶知秋"
-   ],
-   "category": "anime",
-   "cover": "covers/36591275/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36591275/01.webp",
-   "date": "2024-11-10",
-   "directors": [
-    "郝超"
-   ],
-   "douban_score": 7.4,
-   "episodes": 16,
-   "genres": [
-    "动画"
-   ],
-   "id": "36591275",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "my-heroic-husband",
-   "status": "collect",
-   "tags": [],
-   "title": "赘婿·龙蛇篇",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/36591275/",
-   "writers": [
-    "锦蓉"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "满岛光",
-    "冈田将生",
-    "阿部贞夫",
-    "藤冈靛",
-    "火野正平",
-    "宇野祥平",
-    "安藤玉惠",
-    "根本真阳",
-    "磯村アメリ",
-    "丸山智己"
-   ],
-   "category": "feature",
-   "cover": "covers/36680228/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36680228/01.webp",
-   "date": "2024-11-09",
-   "directors": [
-    "冢原亚由子"
-   ],
-   "douban_score": 7.0,
-   "genres": [
-    "剧情",
-    "悬疑"
-   ],
-   "id": "36680228",
-   "missing": false,
-   "original_title": "ラストマイル",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 128,
-   "slug": "last-mile",
-   "status": "collect",
-   "tags": [],
-   "title": "最后的里程",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/36680228/",
-   "writers": [
-    "野木亚纪子"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "Gudrun Ure",
-    "Iain Cuthbertson"
-   ],
-   "category": "series",
-   "cover": "covers/3023110/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3023110/01.webp",
-   "date": "2024-10-28",
-   "directors": [
-    "Roger Cheveley",
-    "Tony Kysh",
-    "Gerald Blake",
-    "Gerry Mill",
-    "Anthony Simmons",
-    "Tim Dowd"
-   ],
-   "douban_score": 8.8,
-   "episodes": 27,
-   "genres": [
-    "喜剧",
-    "家庭",
-    "犯罪",
-    "奇幻"
-   ],
-   "id": "3023110",
-   "missing": false,
-   "original_title": "Super Gran",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "英国"
-   ],
-   "runtime": 30,
-   "slug": "super-gran",
-   "status": "collect",
-   "tags": [],
-   "title": "神奇老太太",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/3023110/",
-   "writers": [
-    "Jenny McDade",
-    "Forrest Wilson"
-   ],
-   "year": 1986
-  },
-  {
-   "casts": [
-    "河合优实",
-    "吉田美月喜"
-   ],
-   "category": "anime",
-   "cover": "covers/36765646/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36765646/01.webp",
-   "date": "2024-10-26",
-   "directors": [
-    "押山清高"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "剧情",
-    "动画"
-   ],
-   "id": "36765646",
-   "missing": false,
-   "original_title": "ルックバック",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 75,
-   "slug": "look-back",
-   "status": "collect",
-   "tags": [],
-   "title": "蓦然回首",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/36765646/",
-   "writers": [
-    "押山清高"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "Tom Hardy（汤姆·哈迪）",
-    "Chiwetel Ejiofor（切瓦特·埃加福）",
-    "Juno Temple（朱诺·坦普尔）",
-    "Rhys Ifans（瑞斯·伊凡斯）",
-    "Stephen Graham（斯蒂芬·格拉汉姆）",
-    "佩吉·陆",
-    "Andy Serkis（安迪·瑟金斯）",
-    "克拉克·巴茨科",
-    "Alanna Ubach（阿兰娜·乌巴赫）",
-    "克里斯托·费尔南德斯"
-   ],
-   "category": "feature",
-   "cover": "covers/35087675/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35087675/01.webp",
-   "date": "2024-10-26",
-   "directors": [
-    "Kelly Marcel（凯莉·马塞尔）"
-   ],
-   "douban_score": 6.2,
-   "genres": [
-    "动作",
-    "科幻",
-    "惊悚",
-    "冒险"
-   ],
-   "id": "35087675",
-   "missing": false,
-   "original_title": "Venom: The Last Dance",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 109,
-   "slug": "venom-the-last-dance",
-   "status": "collect",
-   "tags": [],
-   "title": "毒液：最后一舞",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35087675/",
-   "writers": [
-    "Kelly Marcel（凯莉·马塞尔）",
-    "Tom Hardy（汤姆·哈迪）"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "Joaquin Phoenix（华金·菲尼克斯）",
-    "Lady Gaga",
-    "Brendan Gleeson（布莱丹·格里森）",
-    "Catherine Keener（凯瑟琳·基纳）",
-    "Zazie Beetz（莎姬·贝兹）",
-    "Steve Coogan（史蒂夫·库根）",
-    "哈利·劳蒂",
-    "雷伊·吉尔",
-    "梁振邦",
-    "雅库布·洛弗兰德"
-   ],
-   "category": "feature",
-   "cover": "covers/34909341/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34909341/01.webp",
-   "date": "2024-10-19",
-   "directors": [
-    "Todd Phillips（托德·菲利普斯）"
-   ],
-   "douban_score": 6.0,
-   "genres": [
-    "剧情",
-    "惊悚",
-    "歌舞",
-    "犯罪"
-   ],
-   "id": "34909341",
-   "missing": false,
-   "original_title": "Joker: Folie à Deux",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "加拿大"
-   ],
-   "runtime": 138,
-   "slug": "joker-folie-a-deux",
-   "status": "collect",
-   "tags": [],
-   "title": "小丑2：双重妄想",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/34909341/",
-   "writers": [
-    "斯科特·西尔弗",
-    "Todd Phillips（托德·菲利普斯）"
-   ],
-   "year": 2024
   }
  ],
- "last_date": "2024-10-19"
+ "last_date": "2024-11-11"
 }

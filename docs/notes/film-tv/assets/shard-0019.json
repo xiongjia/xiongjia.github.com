@@ -1,7 +1,314 @@
 {
  "count": 200,
- "first_date": "2010-03-14",
+ "first_date": "2010-03-27",
  "items": [
+  {
+   "casts": [
+    "佩内洛普·克鲁兹",
+    "Carmen Maura（卡门·毛拉）",
+    "洛拉·杜埃尼亚斯",
+    "Blanca Portillo（布兰卡·波蒂略）",
+    "Yohana Cobo（约阿娜·科沃）",
+    "丘斯·兰普雷亚维",
+    "安东尼奥·德·拉·托雷",
+    "卡洛斯·布兰科",
+    "玛利亚·迪亚兹",
+    "内乌丝·桑兹"
+   ],
+   "category": "feature",
+   "comment": "对于这个国家的国情不太了解...看不太懂...",
+   "cover": "covers/1689787/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1689787/01.webp",
+   "date": "2010-03-27",
+   "directors": [
+    "佩德罗·阿莫多瓦"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "悬疑",
+    "犯罪"
+   ],
+   "id": "1689787",
+   "missing": false,
+   "original_title": "Volver",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "西班牙"
+   ],
+   "runtime": 121,
+   "slug": "volver",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "other_lang"
+   ],
+   "title": "回归",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1689787/",
+   "writers": [
+    "佩德罗·阿莫多瓦"
+   ],
+   "year": 2006
+  },
+  {
+   "casts": [
+    "陈坤",
+    "胡军",
+    "房祖名",
+    "李玖哲",
+    "维塔斯",
+    "刘玥霏",
+    "于荣光",
+    "徐娇",
+    "孙周",
+    "徐敏"
+   ],
+   "category": "feature",
+   "comment": "台词好生硬...好像没背熟的样子...",
+   "cover": "covers/3264045/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3264045/01.webp",
+   "date": "2010-03-26",
+   "directors": [
+    "马楚成"
+   ],
+   "douban_score": 6.3,
+   "genres": [
+    "剧情",
+    "爱情",
+    "冒险"
+   ],
+   "id": "3264045",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 114,
+   "slug": "mulan-2009",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "History",
+    "CHS",
+    "War"
+   ],
+   "title": "花木兰",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3264045/",
+   "writers": [
+    "张挺",
+    "马楚成"
+   ],
+   "year": 2009
+  },
+  {
+   "casts": [
+    "小日向文世",
+    "松田龙平",
+    "小西真奈美",
+    "栗山千明",
+    "要润",
+    "生濑胜久",
+    "吉高由里子"
+   ],
+   "category": "series",
+   "comment": "小忍 是亮点...",
+   "cover": "covers/2376370/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2376370/01.webp",
+   "date": "2010-03-21",
+   "directors": [
+    "下山天",
+    "麻生学",
+    "三宅喜重"
+   ],
+   "douban_score": 7.5,
+   "episodes": 11,
+   "genres": [
+    "剧情"
+   ],
+   "id": "2376370",
+   "missing": false,
+   "original_title": "あしたの喜多善男～世界一不運な男の、奇跡の11日間～",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 46,
+   "slug": "ashita-no-kita-yoshio",
+   "status": "collect",
+   "tags": [
+    "Teleplay",
+    "JPN",
+    "大叔"
+   ],
+   "title": "明天的喜多善男~世界上最倒霉的男人的梦幻11天~",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/2376370/",
+   "writers": [
+    "饭田让治"
+   ],
+   "year": 2008
+  },
+  {
+   "casts": [
+    "成龙",
+    "王力宏",
+    "刘承俊",
+    "杜玉明",
+    "林鹏",
+    "徐冬梅",
+    "王宝强",
+    "于荣光",
+    "卢惠光",
+    "晋松"
+   ],
+   "category": "feature",
+   "comment": "剧情简单了点...",
+   "cover": "covers/3279107/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3279107/01.webp",
+   "date": "2010-03-20",
+   "directors": [
+    "丁晟"
+   ],
+   "douban_score": 6.9,
+   "genres": [
+    "喜剧",
+    "动作",
+    "冒险"
+   ],
+   "id": "3279107",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国",
+    "香港"
+   ],
+   "runtime": 96,
+   "slug": "little-big-soldier",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS",
+    "History",
+    "War",
+    "Kung-Fu"
+   ],
+   "title": "大兵小将",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3279107/",
+   "writers": [
+    "丁晟"
+   ],
+   "year": 2010
+  },
+  {
+   "casts": [
+    "范艾理",
+    "秀兰丽梅",
+    "王赤",
+    "张春仲",
+    "王洪涛",
+    "许忠全"
+   ],
+   "category": "feature",
+   "comment": "真神奇...我好想看过这个...",
+   "cover": "covers/2347268/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2347268/01.webp",
+   "date": "2010-03-18",
+   "directors": [
+    "刘云舟",
+    "王赤"
+   ],
+   "douban_score": 5.3,
+   "genres": [
+    "喜剧",
+    "动作",
+    "古装"
+   ],
+   "id": "2347268",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 82,
+   "slug": "sherlock-holmes-in-china",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS",
+    "Kung-Fu",
+    "Detective",
+    "History"
+   ],
+   "title": "福尔摩斯与中国女侠",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/2347268/",
+   "writers": [
+    "柯章和",
+    "李昌福",
+    "王凤奎"
+   ],
+   "year": 1994
+  },
+  {
+   "casts": [
+    "唐泽寿明",
+    "丰川悦司",
+    "平爱梨",
+    "常盘贵子",
+    "黑木瞳",
+    "香川照之",
+    "宫迫博之",
+    "石桥莲司",
+    "木南晴夏",
+    "神木隆之介"
+   ],
+   "category": "feature",
+   "comment": "小时候的心理阴影会影响一生...走出来不容易...",
+   "cover": "covers/2980437/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2980437/01.webp",
+   "date": "2010-03-17",
+   "directors": [
+    "堤幸彦"
+   ],
+   "douban_score": 7.1,
+   "genres": [
+    "冒险"
+   ],
+   "id": "2980437",
+   "missing": false,
+   "original_title": "20世紀少年 最終章 ぼくらの旗",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 156,
+   "slug": "20th-century-boys-3",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "Animation",
+    "Sci-Fi"
+   ],
+   "title": "20世纪少年 最终章",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/2980437/",
+   "writers": [
+    "长崎尚志",
+    "浦泽直树"
+   ],
+   "year": 2009
+  },
   {
    "casts": [
     "北川景子"
@@ -9641,287 +9948,6 @@
     "张士杰"
    ],
    "year": 1961
-  },
-  {
-   "casts": [
-    "杨文元",
-    "邱岳峰",
-    "阳华"
-   ],
-   "category": "anime",
-   "cover": "covers/1431719/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431719/01.webp",
-   "date": "2009-10-07",
-   "directors": [
-    "万古蟾"
-   ],
-   "douban_score": 8.8,
-   "genres": [
-    "动画",
-    "短片"
-   ],
-   "id": "1431719",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 23,
-   "slug": "douban-1431719",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Animation",
-    "CHS"
-   ],
-   "title": "渔童",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1431719/",
-   "writers": [
-    "虞和静"
-   ],
-   "year": 1959
-  },
-  {
-   "casts": [],
-   "category": "anime",
-   "cover": "covers/1431718/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431718/01.webp",
-   "date": "2009-10-07",
-   "directors": [
-    "靳夕",
-    "尤磊"
-   ],
-   "douban_score": 8.5,
-   "genres": [
-    "动画",
-    "短片"
-   ],
-   "id": "1431718",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "the-magical-pen",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Animation",
-    "CHS"
-   ],
-   "title": "神笔",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1431718/",
-   "writers": [
-    "洪汛涛"
-   ],
-   "year": 1955
-  },
-  {
-   "casts": [
-    "邱岳峰",
-    "富润生",
-    "毕克",
-    "尚华",
-    "于鼎",
-    "李梓",
-    "刘广宁"
-   ],
-   "category": "anime",
-   "cover": "covers/1418019/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1418019/01.webp",
-   "date": "2009-10-07",
-   "directors": [
-    "万籁鸣"
-   ],
-   "douban_score": 9.4,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻",
-    "古装"
-   ],
-   "id": "1418019",
-   "missing": false,
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 113,
-   "slug": "the-monkey-king-1961",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Animation",
-    "CHS",
-    "Kung-Fu"
-   ],
-   "title": "大闹天宫",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1418019/",
-   "writers": [
-    "李克弱",
-    "万籁鸣"
-   ],
-   "year": 1961
-  },
-  {
-   "casts": [
-    "Claude Brasseur（克洛德·布拉瑟）",
-    "Brigitte Fossey（布丽吉特·佛西）",
-    "Sophie Marceau（苏菲·玛索）",
-    "Denise Grey（丹尼丝·格雷）",
-    "Dominique Lavanant（多米尼克·拉冯纳特）",
-    "贝纳·纪欧多",
-    "Jacques Ardouin",
-    "理查德·波林热",
-    "让-克洛德·布约",
-    "米舍利娜·布尔戴"
-   ],
-   "category": "feature",
-   "comment": "少儿教育题材?",
-   "cover": "covers/1340517/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1340517/01.webp",
-   "date": "2009-10-07",
-   "directors": [
-    "Claude Pinoteau（克洛德·皮诺托）"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "喜剧",
-    "爱情"
-   ],
-   "id": "1340517",
-   "missing": false,
-   "original_title": "La boum",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "法国"
-   ],
-   "runtime": 110,
-   "slug": "la-boum",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "FRA"
-   ],
-   "title": "初吻",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1340517/",
-   "writers": [
-    "达妮埃尔·汤普森",
-    "Claude Pinoteau（克洛德·皮诺托）"
-   ],
-   "year": 1980
-  },
-  {
-   "casts": [
-    "Sigourney Weaver（西格妮·韦弗）",
-    "Tom Skerritt（汤姆·斯凯里特）",
-    "Veronica Cartwright（维罗尼卡·卡维特）",
-    "Harry Dean Stanton（哈利·迪恩·斯坦顿）",
-    "John Hurt（约翰·赫特）",
-    "Ian Holm（伊安·霍姆）",
-    "亚非特·科托",
-    "博拉吉·巴迪乔",
-    "海伦·霍顿"
-   ],
-   "category": "feature",
-   "cover": "covers/1300868/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1300868/01.webp",
-   "date": "2009-10-07",
-   "directors": [
-    "Ridley Scott（雷德利·斯科特）"
-   ],
-   "douban_score": 8.3,
-   "genres": [
-    "科幻",
-    "惊悚",
-    "恐怖"
-   ],
-   "id": "1300868",
-   "missing": false,
-   "original_title": "Alien",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "英国",
-    "美国"
-   ],
-   "runtime": 117,
-   "slug": "alien",
-   "status": "collect",
-   "tags": [
-    "Sci-Fi",
-    "Movie",
-    "ENU"
-   ],
-   "title": "异形",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1300868/",
-   "writers": [
-    "丹·欧班农",
-    "罗纳德·舒塞特"
-   ],
-   "year": 1979
-  },
-  {
-   "casts": [
-    "Peter Weller（彼得·威勒）",
-    "Nancy Allen（南茜·艾伦）",
-    "Dan O'Herlihy（丹·奥赫里奇）",
-    "Tom Noonan（汤姆·诺南）",
-    "Gabriel Damon（加布里埃尔·达蒙）",
-    "加琳·格罗",
-    "Frank Miller（弗兰克·米勒）",
-    "菲尔顿·派瑞",
-    "威拉德·E·普",
-    "菲尔·鲁本斯坦"
-   ],
-   "category": "feature",
-   "cover": "covers/1298574/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1298574/01.webp",
-   "date": "2009-10-07",
-   "directors": [
-    "Irvin Kershner（厄文·克什纳）"
-   ],
-   "douban_score": 7.1,
-   "genres": [
-    "动作",
-    "科幻",
-    "惊悚",
-    "犯罪"
-   ],
-   "id": "1298574",
-   "missing": false,
-   "original_title": "Robocop 2",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 117,
-   "slug": "robocop-2",
-   "status": "collect",
-   "tags": [
-    "Sci-Fi",
-    "Movie",
-    "ENU"
-   ],
-   "title": "机器战警2",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1298574/",
-   "writers": [
-    "Frank Miller（弗兰克·米勒）",
-    "沃伦·格林"
-   ],
-   "year": 1990
   }
  ],
  "last_date": "2009-10-07"

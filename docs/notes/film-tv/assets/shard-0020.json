@@ -4,6 +4,287 @@
  "items": [
   {
    "casts": [
+    "杨文元",
+    "邱岳峰",
+    "阳华"
+   ],
+   "category": "anime",
+   "cover": "covers/1431719/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431719/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "万古蟾"
+   ],
+   "douban_score": 8.8,
+   "genres": [
+    "动画",
+    "短片"
+   ],
+   "id": "1431719",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 23,
+   "slug": "douban-1431719",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Animation",
+    "CHS"
+   ],
+   "title": "渔童",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1431719/",
+   "writers": [
+    "虞和静"
+   ],
+   "year": 1959
+  },
+  {
+   "casts": [],
+   "category": "anime",
+   "cover": "covers/1431718/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431718/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "靳夕",
+    "尤磊"
+   ],
+   "douban_score": 8.5,
+   "genres": [
+    "动画",
+    "短片"
+   ],
+   "id": "1431718",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "the-magical-pen",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Animation",
+    "CHS"
+   ],
+   "title": "神笔",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1431718/",
+   "writers": [
+    "洪汛涛"
+   ],
+   "year": 1955
+  },
+  {
+   "casts": [
+    "邱岳峰",
+    "富润生",
+    "毕克",
+    "尚华",
+    "于鼎",
+    "李梓",
+    "刘广宁"
+   ],
+   "category": "anime",
+   "cover": "covers/1418019/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1418019/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "万籁鸣"
+   ],
+   "douban_score": 9.4,
+   "genres": [
+    "剧情",
+    "动画",
+    "奇幻",
+    "古装"
+   ],
+   "id": "1418019",
+   "missing": false,
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 113,
+   "slug": "the-monkey-king-1961",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Animation",
+    "CHS",
+    "Kung-Fu"
+   ],
+   "title": "大闹天宫",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1418019/",
+   "writers": [
+    "李克弱",
+    "万籁鸣"
+   ],
+   "year": 1961
+  },
+  {
+   "casts": [
+    "Claude Brasseur（克洛德·布拉瑟）",
+    "Brigitte Fossey（布丽吉特·佛西）",
+    "Sophie Marceau（苏菲·玛索）",
+    "Denise Grey（丹尼丝·格雷）",
+    "Dominique Lavanant（多米尼克·拉冯纳特）",
+    "贝纳·纪欧多",
+    "Jacques Ardouin",
+    "理查德·波林热",
+    "让-克洛德·布约",
+    "米舍利娜·布尔戴"
+   ],
+   "category": "feature",
+   "comment": "少儿教育题材?",
+   "cover": "covers/1340517/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1340517/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "Claude Pinoteau（克洛德·皮诺托）"
+   ],
+   "douban_score": 8.1,
+   "genres": [
+    "喜剧",
+    "爱情"
+   ],
+   "id": "1340517",
+   "missing": false,
+   "original_title": "La boum",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "法国"
+   ],
+   "runtime": 110,
+   "slug": "la-boum",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "FRA"
+   ],
+   "title": "初吻",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1340517/",
+   "writers": [
+    "达妮埃尔·汤普森",
+    "Claude Pinoteau（克洛德·皮诺托）"
+   ],
+   "year": 1980
+  },
+  {
+   "casts": [
+    "Sigourney Weaver（西格妮·韦弗）",
+    "Tom Skerritt（汤姆·斯凯里特）",
+    "Veronica Cartwright（维罗尼卡·卡维特）",
+    "Harry Dean Stanton（哈利·迪恩·斯坦顿）",
+    "John Hurt（约翰·赫特）",
+    "Ian Holm（伊安·霍姆）",
+    "亚非特·科托",
+    "博拉吉·巴迪乔",
+    "海伦·霍顿"
+   ],
+   "category": "feature",
+   "cover": "covers/1300868/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1300868/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "Ridley Scott（雷德利·斯科特）"
+   ],
+   "douban_score": 8.3,
+   "genres": [
+    "科幻",
+    "惊悚",
+    "恐怖"
+   ],
+   "id": "1300868",
+   "missing": false,
+   "original_title": "Alien",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "英国",
+    "美国"
+   ],
+   "runtime": 117,
+   "slug": "alien",
+   "status": "collect",
+   "tags": [
+    "Sci-Fi",
+    "Movie",
+    "ENU"
+   ],
+   "title": "异形",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1300868/",
+   "writers": [
+    "丹·欧班农",
+    "罗纳德·舒塞特"
+   ],
+   "year": 1979
+  },
+  {
+   "casts": [
+    "Peter Weller（彼得·威勒）",
+    "Nancy Allen（南茜·艾伦）",
+    "Dan O'Herlihy（丹·奥赫里奇）",
+    "Tom Noonan（汤姆·诺南）",
+    "Gabriel Damon（加布里埃尔·达蒙）",
+    "加琳·格罗",
+    "Frank Miller（弗兰克·米勒）",
+    "菲尔顿·派瑞",
+    "威拉德·E·普",
+    "菲尔·鲁本斯坦"
+   ],
+   "category": "feature",
+   "cover": "covers/1298574/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1298574/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "Irvin Kershner（厄文·克什纳）"
+   ],
+   "douban_score": 7.1,
+   "genres": [
+    "动作",
+    "科幻",
+    "惊悚",
+    "犯罪"
+   ],
+   "id": "1298574",
+   "missing": false,
+   "original_title": "Robocop 2",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 117,
+   "slug": "robocop-2",
+   "status": "collect",
+   "tags": [
+    "Sci-Fi",
+    "Movie",
+    "ENU"
+   ],
+   "title": "机器战警2",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1298574/",
+   "writers": [
+    "Frank Miller（弗兰克·米勒）",
+    "沃伦·格林"
+   ],
+   "year": 1990
+  },
+  {
+   "casts": [
     "Roy Scheider（罗伊·谢德）",
     "Robert Shaw（罗伯特·肖）",
     "Richard Dreyfuss（理查德·德莱福斯）",
@@ -9420,303 +9701,7 @@
     "查侃"
    ],
    "year": 1990
-  },
-  {
-   "casts": [
-    "胡歌",
-    "霍建华",
-    "杨幂",
-    "唐嫣",
-    "刘诗诗",
-    "林子聪",
-    "黄志玮",
-    "郭晓婷",
-    "袁弘",
-    "韩晓"
-   ],
-   "category": "series",
-   "cover": "covers/3227335/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3227335/01.webp",
-   "date": "2009-05-17",
-   "directors": [
-    "李国立"
-   ],
-   "douban_score": 9.1,
-   "episodes": 37,
-   "genres": [
-    "爱情",
-    "奇幻",
-    "武侠",
-    "古装"
-   ],
-   "id": "3227335",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 45,
-   "slug": "chinese-paladin-3",
-   "status": "collect",
-   "tags": [
-    "Teleplay",
-    "Adventure",
-    "Animation",
-    "CHS"
-   ],
-   "title": "仙剑奇侠传三",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/3227335/",
-   "writers": [
-    "邓紫珊"
-   ],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "Anne Hathaway（安妮·海瑟薇）",
-    "James McAvoy（詹姆斯·麦卡沃伊）",
-    "Julie Walters（朱丽·沃特斯）",
-    "James Cromwell（詹姆斯·克伦威尔）",
-    "Maggie Smith（玛吉·史密斯）",
-    "安娜·麦克西维尔·马丁",
-    "露西·科乎",
-    "Laurence Fox（劳伦斯·福克斯）",
-    "伊恩·理查森",
-    "乔·安德森"
-   ],
-   "category": "feature",
-   "comment": "看来有实力的作家的生活都很辛苦...",
-   "cover": "covers/1920805/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1920805/01.webp",
-   "date": "2009-05-17",
-   "directors": [
-    "Julian Jarrold（朱里安·杰拉德）"
-   ],
-   "douban_score": 8.3,
-   "genres": [
-    "剧情",
-    "爱情",
-    "传记"
-   ],
-   "id": "1920805",
-   "missing": false,
-   "original_title": "Becoming Jane",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "英国",
-    "爱尔兰"
-   ],
-   "runtime": 120,
-   "slug": "becoming-jane",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU",
-    "History",
-    "Romance"
-   ],
-   "title": "成为简·奥斯汀",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1920805/",
-   "writers": [
-    "简·奥斯汀"
-   ],
-   "year": 2007
-  },
-  {
-   "casts": [
-    "丁建华"
-   ],
-   "category": "anime",
-   "cover": "covers/1431947/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431947/01.webp",
-   "date": "2009-05-17",
-   "directors": [
-    "林文肖"
-   ],
-   "douban_score": 9.0,
-   "genres": [
-    "动画",
-    "短片"
-   ],
-   "id": "1431947",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "douban-1431947",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Animation",
-    "CHS"
-   ],
-   "title": "雪孩子",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1431947/",
-   "writers": [
-    "嵇鸿"
-   ],
-   "year": 1980
-  },
-  {
-   "casts": [
-    "Will Smith（威尔·史密斯）",
-    "Jeff Goldblum（杰夫·高布伦）",
-    "Bill Pullman（比尔·普尔曼）",
-    "Mary McDonnell（玛丽·麦克唐纳）",
-    "Judd Hirsch（贾德·赫希）",
-    "罗伯特·劳吉亚",
-    "兰迪·奎德",
-    "Margaret Colin（玛格丽特·柯林）",
-    "Vivica A. Fox（薇薇卡·福克斯）",
-    "James Rebhorn（詹姆斯·瑞布霍恩）"
-   ],
-   "category": "feature",
-   "cover": "covers/1293013/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1293013/01.webp",
-   "date": "2009-05-17",
-   "directors": [
-    "Roland Emmerich（罗兰·艾默里奇）"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "动作",
-    "科幻",
-    "冒险",
-    "灾难"
-   ],
-   "id": "1293013",
-   "missing": false,
-   "original_title": "Independence Day",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 145,
-   "slug": "independence-day",
-   "status": "collect",
-   "tags": [
-    "Sci-Fi",
-    "Movie",
-    "ENU"
-   ],
-   "title": "独立日",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1293013/",
-   "writers": [
-    "Roland Emmerich（罗兰·艾默里奇）",
-    "Dean Devlin（迪安·德夫林）"
-   ],
-   "year": 1996
-  },
-  {
-   "casts": [
-    "Nicolas Cage（尼古拉斯·凯奇）",
-    "Meg Ryan（梅格·瑞恩）",
-    "Andre Braugher（安德鲁·布劳尔）",
-    "Dennis Franz（丹尼斯·弗兰茨）",
-    "Colm Feore（科鲁姆·费奥瑞）",
-    "罗宾·巴特利特",
-    "乔安娜·梅林",
-    "莎拉·丹普夫",
-    "朗达·多森",
-    "奈杰尔·吉布斯"
-   ],
-   "category": "feature",
-   "cover": "covers/1292212/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1292212/01.webp",
-   "date": "2009-05-17",
-   "directors": [
-    "Brad Silberling（布拉德·塞伯宁）"
-   ],
-   "douban_score": 7.9,
-   "genres": [
-    "剧情",
-    "爱情",
-    "奇幻"
-   ],
-   "id": "1292212",
-   "missing": false,
-   "original_title": "City of Angels",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "德国"
-   ],
-   "runtime": 114,
-   "slug": "city-of-angels",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Romance",
-    "ENU"
-   ],
-   "title": "天使之城",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1292212/",
-   "writers": [
-    "Wim Wenders（维姆·文德斯）",
-    "彼得·汉德克",
-    "里卡德·赖廷格",
-    "达娜·史蒂文斯"
-   ],
-   "year": 1998
-  },
-  {
-   "casts": [
-    "冈本茉莉",
-    "水岛裕",
-    "白石冬美",
-    "神山卓三",
-    "喜多道枝",
-    "长谷山治"
-   ],
-   "category": "anime",
-   "cover": "covers/1498604/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1498604/01.webp",
-   "date": "2009-05-15",
-   "directors": [
-    "设乐博"
-   ],
-   "douban_score": 8.1,
-   "episodes": 50,
-   "genres": [
-    "动画",
-    "家庭",
-    "奇幻"
-   ],
-   "id": "1498604",
-   "missing": false,
-   "original_title": "花の子ルンルン",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 23,
-   "slug": "douban-1498604",
-   "status": "collect",
-   "tags": [
-    "Animation",
-    "JPN"
-   ],
-   "title": "花仙子",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/1498604/",
-   "writers": [
-    "城山升"
-   ],
-   "year": 1979
   }
  ],
- "last_date": "2009-05-15"
+ "last_date": "2009-05-18"
 }

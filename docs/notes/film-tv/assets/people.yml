@@ -2493,6 +2493,36 @@ people:
   - director
   - writer
   works: 20
+- avg_rating: 3.1
+  douban_id: '27215727'
+  douban_url: https://www.douban.com/personage/27215727/
+  first_year: 2009
+  last_year: 2026
+  name: 吉高由里子
+  ratings:
+  - 3
+  - 5
+  - 2
+  - 4
+  - 3
+  - 3
+  - 4
+  - 2
+  - 3
+  - 3
+  - 2
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 4
+  - 2
+  - 4
+  roles:
+  - actor
+  works: 20
 - avg_rating: 2.78
   douban_id: '27253787'
   douban_url: https://www.douban.com/personage/27253787/
@@ -2570,6 +2600,40 @@ people:
   - 3
   roles:
   - actor
+  works: 20
+- avg_rating: 3.95
+  douban_id: '27212880'
+  douban_url: https://www.douban.com/personage/27212880/
+  first_year: 2008
+  last_year: 2026
+  name: 小田切让
+  ratings:
+  - 3
+  - 4
+  - 5
+  - 5
+  - 5
+  - 5
+  - 3
+  - 3
+  - 3
+  - 5
+  - 3
+  - 5
+  - 3
+  - 4
+  - 5
+  - 3
+  - 4
+  - 5
+  - 4
+  - 2
+  - 4
+  - 4
+  roles:
+  - actor
+  - director
+  - writer
   works: 20
 - avg_rating: 3.1
   douban_id: '27209387'
@@ -2959,35 +3023,6 @@ people:
   roles:
   - actor
   works: 19
-- avg_rating: 3.11
-  douban_id: '27215727'
-  douban_url: https://www.douban.com/personage/27215727/
-  first_year: 2009
-  last_year: 2019
-  name: 吉高由里子
-  ratings:
-  - 5
-  - 2
-  - 4
-  - 3
-  - 3
-  - 4
-  - 2
-  - 3
-  - 3
-  - 2
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 4
-  - 2
-  - 4
-  roles:
-  - actor
-  works: 19
 - avg_rating: 3.05
   douban_id: '27222494'
   douban_url: https://www.douban.com/personage/27222494/
@@ -3045,39 +3080,6 @@ people:
   - 2
   roles:
   - actor
-  works: 19
-- avg_rating: 4.0
-  douban_id: '27212880'
-  douban_url: https://www.douban.com/personage/27212880/
-  first_year: 2008
-  last_year: 2024
-  name: 小田切让
-  ratings:
-  - 4
-  - 5
-  - 5
-  - 5
-  - 5
-  - 3
-  - 3
-  - 3
-  - 5
-  - 3
-  - 5
-  - 3
-  - 4
-  - 5
-  - 3
-  - 4
-  - 5
-  - 4
-  - 2
-  - 4
-  - 4
-  roles:
-  - actor
-  - director
-  - writer
   works: 19
 - avg_rating: 3.42
   douban_id: '27231313'
@@ -3221,6 +3223,35 @@ people:
   - 3
   - 4
   - 3
+  roles:
+  - actor
+  works: 19
+- avg_rating: 3.47
+  douban_id: '27493567'
+  douban_url: https://www.douban.com/personage/27493567/
+  first_year: 2011
+  last_year: 2026
+  name: 菅田将晖
+  ratings:
+  - 3
+  - 3
+  - 3
+  - 4
+  - 3
+  - 5
+  - 3
+  - 4
+  - 5
+  - 3
+  - 4
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 5
   roles:
   - actor
   works: 19
@@ -3786,34 +3817,6 @@ people:
   roles:
   - actor
   works: 18
-- avg_rating: 3.5
-  douban_id: '27493567'
-  douban_url: https://www.douban.com/personage/27493567/
-  first_year: 2011
-  last_year: 2024
-  name: 菅田将晖
-  ratings:
-  - 3
-  - 3
-  - 4
-  - 3
-  - 5
-  - 3
-  - 4
-  - 5
-  - 3
-  - 4
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 5
-  roles:
-  - actor
-  works: 18
 - avg_rating: 3.0
   douban_id: '27206732'
   douban_url: https://www.douban.com/personage/27206732/
@@ -3894,6 +3897,33 @@ people:
   - 3
   - 5
   - 4
+  roles:
+  - actor
+  works: 17
+- avg_rating: 3.47
+  douban_id: '27223609'
+  douban_url: https://www.douban.com/personage/27223609/
+  first_year: 2011
+  last_year: 2026
+  name: Chris Evans（克里斯·埃文斯）
+  ratings:
+  - 4
+  - 2
+  - 4
+  - 3
+  - 4
+  - 4
+  - 4
+  - 5
+  - 3
+  - 5
+  - 2
+  - 3
+  - 4
+  - 4
+  - 3
+  - 3
+  - 2
   roles:
   - actor
   works: 17
@@ -4751,32 +4781,6 @@ people:
   - actor
   works: 16
 - avg_rating: 3.44
-  douban_id: '27223609'
-  douban_url: https://www.douban.com/personage/27223609/
-  first_year: 2011
-  last_year: 2024
-  name: Chris Evans（克里斯·埃文斯）
-  ratings:
-  - 2
-  - 4
-  - 3
-  - 4
-  - 4
-  - 4
-  - 5
-  - 3
-  - 5
-  - 2
-  - 3
-  - 4
-  - 4
-  - 3
-  - 3
-  - 2
-  roles:
-  - actor
-  works: 16
-- avg_rating: 3.44
   douban_id: '27222403'
   douban_url: https://www.douban.com/personage/27222403/
   first_year: 2008
@@ -4825,6 +4829,32 @@ people:
   - 3
   - 3
   - 3
+  roles:
+  - actor
+  works: 16
+- avg_rating: 3.94
+  douban_id: '27260178'
+  douban_url: https://www.douban.com/personage/27260178/
+  first_year: 2008
+  last_year: 2026
+  name: Ian McKellen（伊恩·麦克莱恩）
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 5
+  - 4
+  - 5
+  - 5
+  - 3
+  - 3
+  - 3
+  - 3
+  - 4
+  - 5
+  - 5
+  - 5
+  - 2
   roles:
   - actor
   works: 16
@@ -5607,6 +5637,31 @@ people:
   roles:
   - actor
   works: 15
+- avg_rating: 3.27
+  douban_id: '27227686'
+  douban_url: https://www.douban.com/personage/27227686/
+  first_year: 2012
+  last_year: 2026
+  name: Chris Hemsworth（克里斯·海姆斯沃斯）
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 3
+  - 3
+  - 5
+  - 5
+  - 2
+  - 2
+  - 2
+  - 4
+  - 3
+  - 3
+  - 3
+  - 3
+  roles:
+  - actor
+  works: 15
 - avg_rating: 3.5
   douban_id: '27242286'
   douban_url: https://www.douban.com/personage/27242286/
@@ -5635,31 +5690,6 @@ people:
   roles:
   - director
   - writer
-  works: 15
-- avg_rating: 3.93
-  douban_id: '27260178'
-  douban_url: https://www.douban.com/personage/27260178/
-  first_year: 2008
-  last_year: 2017
-  name: Ian McKellen（伊恩·麦克莱恩）
-  ratings:
-  - 4
-  - 3
-  - 5
-  - 4
-  - 5
-  - 5
-  - 3
-  - 3
-  - 3
-  - 3
-  - 4
-  - 5
-  - 5
-  - 5
-  - 2
-  roles:
-  - actor
   works: 15
 - avg_rating: 3.47
   douban_id: '27213761'
@@ -5708,6 +5738,31 @@ people:
   - 4
   - 4
   - 5
+  roles:
+  - actor
+  works: 15
+- avg_rating: 3.33
+  douban_id: '27222404'
+  douban_url: https://www.douban.com/personage/27222404/
+  first_year: 2010
+  last_year: 2026
+  name: Robert Downey Jr.（小罗伯特·唐尼）
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 5
+  - 5
+  - 2
+  - 2
+  - 4
+  - 5
+  - 3
+  - 2
+  - 2
+  - 3
+  - 3
+  - 3
   roles:
   - actor
   works: 15
@@ -6292,6 +6347,31 @@ people:
   roles:
   - actor
   works: 15
+- avg_rating: 2.6
+  douban_id: '27551706'
+  douban_url: https://www.douban.com/personage/27551706/
+  first_year: 2015
+  last_year: 2026
+  name: 沈腾
+  ratings:
+  - 3
+  - 3
+  - 3
+  - 1
+  - 1
+  - 2
+  - 3
+  - 3
+  - 3
+  - 3
+  - 1
+  - 2
+  - 4
+  - 3
+  - 4
+  roles:
+  - actor
+  works: 15
 - avg_rating: 3.13
   douban_id: '27499850'
   douban_url: https://www.douban.com/personage/27499850/
@@ -6746,30 +6826,6 @@ people:
   roles:
   - actor
   works: 14
-- avg_rating: 3.21
-  douban_id: '27227686'
-  douban_url: https://www.douban.com/personage/27227686/
-  first_year: 2012
-  last_year: 2024
-  name: Chris Hemsworth（克里斯·海姆斯沃斯）
-  ratings:
-  - 4
-  - 3
-  - 3
-  - 3
-  - 5
-  - 5
-  - 2
-  - 2
-  - 2
-  - 4
-  - 3
-  - 3
-  - 3
-  - 3
-  roles:
-  - actor
-  works: 14
 - avg_rating: 3.07
   douban_id: '27250636'
   douban_url: https://www.douban.com/personage/27250636/
@@ -6978,30 +7034,6 @@ people:
   - 3
   roles:
   - director
-  works: 14
-- avg_rating: 3.29
-  douban_id: '27222404'
-  douban_url: https://www.douban.com/personage/27222404/
-  first_year: 2010
-  last_year: 2023
-  name: Robert Downey Jr.（小罗伯特·唐尼）
-  ratings:
-  - 4
-  - 3
-  - 5
-  - 5
-  - 2
-  - 2
-  - 4
-  - 5
-  - 3
-  - 2
-  - 2
-  - 3
-  - 3
-  - 3
-  roles:
-  - actor
   works: 14
 - avg_rating: 3.14
   douban_id: '27260203'
@@ -7636,30 +7668,6 @@ people:
   roles:
   - writer
   works: 14
-- avg_rating: 2.57
-  douban_id: '27551706'
-  douban_url: https://www.douban.com/personage/27551706/
-  first_year: 2015
-  last_year: 2024
-  name: 沈腾
-  ratings:
-  - 3
-  - 3
-  - 1
-  - 1
-  - 2
-  - 3
-  - 3
-  - 3
-  - 3
-  - 1
-  - 2
-  - 4
-  - 3
-  - 4
-  roles:
-  - actor
-  works: 14
 - avg_rating: 3.5
   douban_id: '27484092'
   douban_url: https://www.douban.com/personage/27484092/
@@ -8285,6 +8293,29 @@ people:
   roles:
   - actor
   works: 13
+- avg_rating: 3.46
+  douban_id: '27495810'
+  douban_url: https://www.douban.com/personage/27495810/
+  first_year: 2017
+  last_year: 2026
+  name: Pedro Pascal（佩德罗·帕斯卡）
+  ratings:
+  - 4
+  - 3
+  - 4
+  - 3
+  - 4
+  - 3
+  - 4
+  - 5
+  - 5
+  - 2
+  - 5
+  - 2
+  - 1
+  roles:
+  - actor
+  works: 13
 - avg_rating: 3.15
   douban_id: '27246271'
   douban_url: https://www.douban.com/personage/27246271/
@@ -8350,6 +8381,29 @@ people:
   - 3
   - 3
   - 4
+  - 4
+  roles:
+  - actor
+  works: 13
+- avg_rating: 3.38
+  douban_id: '27239329'
+  douban_url: https://www.douban.com/personage/27239329/
+  first_year: 2010
+  last_year: 2026
+  name: 中山裕介
+  ratings:
+  - 3
+  - 4
+  - 3
+  - 4
+  - 3
+  - 4
+  - 4
+  - 3
+  - 3
+  - 5
+  - 3
+  - 1
   - 4
   roles:
   - actor
@@ -10036,28 +10090,6 @@ people:
   roles:
   - actor
   works: 12
-- avg_rating: 3.42
-  douban_id: '27495810'
-  douban_url: https://www.douban.com/personage/27495810/
-  first_year: 2017
-  last_year: 2026
-  name: Pedro Pascal（佩德罗·帕斯卡）
-  ratings:
-  - 3
-  - 4
-  - 3
-  - 4
-  - 3
-  - 4
-  - 5
-  - 5
-  - 2
-  - 5
-  - 2
-  - 1
-  roles:
-  - actor
-  works: 12
 - avg_rating: 3.08
   douban_id: '27294076'
   douban_url: https://www.douban.com/personage/27294076/
@@ -10261,28 +10293,6 @@ people:
   - 2
   - 2
   - 3
-  roles:
-  - actor
-  works: 12
-- avg_rating: 3.42
-  douban_id: '27239329'
-  douban_url: https://www.douban.com/personage/27239329/
-  first_year: 2010
-  last_year: 2025
-  name: 中山裕介
-  ratings:
-  - 4
-  - 3
-  - 4
-  - 3
-  - 4
-  - 4
-  - 3
-  - 3
-  - 5
-  - 3
-  - 1
-  - 4
   roles:
   - actor
   works: 12
@@ -10903,6 +10913,28 @@ people:
   - 4
   roles:
   - director
+  works: 12
+- avg_rating: 3.17
+  douban_id: '27504433'
+  douban_url: https://www.douban.com/personage/27504433/
+  first_year: 2011
+  last_year: 2026
+  name: 斯蒂芬·麦克菲利
+  ratings:
+  - 4
+  - 2
+  - 3
+  - 5
+  - 5
+  - 2
+  - 3
+  - 3
+  - 2
+  - 3
+  - 3
+  - 3
+  roles:
+  - writer
   works: 12
 - avg_rating: 3.0
   douban_id: '27573135'
@@ -12076,6 +12108,27 @@ people:
   roles:
   - actor
   works: 11
+- avg_rating: 3.55
+  douban_id: '27216231'
+  douban_url: https://www.douban.com/personage/27216231/
+  first_year: 2011
+  last_year: 2026
+  name: Patrick Stewart（帕特里克·斯图尔特）
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
+  - 4
+  - 3
+  - 4
+  - 3
+  - 3
+  - 3
+  roles:
+  - actor
+  works: 11
 - avg_rating: 4.63
   douban_id: '27246278'
   douban_url: https://www.douban.com/personage/27246278/
@@ -13003,27 +13056,6 @@ people:
   - 4
   roles:
   - actor
-  works: 11
-- avg_rating: 3.09
-  douban_id: '27504433'
-  douban_url: https://www.douban.com/personage/27504433/
-  first_year: 2011
-  last_year: 2025
-  name: 斯蒂芬·麦克菲利
-  ratings:
-  - 2
-  - 3
-  - 5
-  - 5
-  - 2
-  - 3
-  - 3
-  - 2
-  - 3
-  - 3
-  - 3
-  roles:
-  - writer
   works: 11
 - avg_rating: 3.45
   douban_id: '27531298'
@@ -14464,26 +14496,6 @@ people:
   - 3
   - 2
   - 5
-  roles:
-  - actor
-  works: 10
-- avg_rating: 3.5
-  douban_id: '27216231'
-  douban_url: https://www.douban.com/personage/27216231/
-  first_year: 2011
-  last_year: 2022
-  name: Patrick Stewart（帕特里克·斯图尔特）
-  ratings:
-  - 4
-  - 3
-  - 4
-  - 4
-  - 4
-  - 3
-  - 4
-  - 3
-  - 3
-  - 3
   roles:
   - actor
   works: 10
@@ -17130,6 +17142,28 @@ people:
   roles:
   - actor
   works: 9
+- avg_rating: 3.45
+  douban_id: '27208357'
+  douban_url: https://www.douban.com/personage/27208357/
+  first_year: 2012
+  last_year: 2026
+  name: Paul Rudd（保罗·路德）
+  ratings:
+  - 4
+  - 3
+  - 3
+  - 5
+  - 3
+  - 3
+  - 3
+  - 4
+  - 4
+  - 3
+  - 3
+  roles:
+  - actor
+  - writer
+  works: 9
 - avg_rating: 3.22
   douban_id: '27259355'
   douban_url: https://www.douban.com/personage/27259355/
@@ -17203,6 +17237,25 @@ people:
   - 4
   - 3
   - 2
+  roles:
+  - actor
+  works: 9
+- avg_rating: 3.89
+  douban_id: '27227731'
+  douban_url: https://www.douban.com/personage/27227731/
+  first_year: 2013
+  last_year: 2026
+  name: Saoirse Ronan（西尔莎·罗南）
+  ratings:
+  - 4
+  - 3
+  - 4
+  - 5
+  - 4
+  - 4
+  - 3
+  - 5
+  - 3
   roles:
   - actor
   works: 9
@@ -18591,6 +18644,25 @@ people:
   roles:
   - actor
   works: 9
+- avg_rating: 3.44
+  douban_id: '27535522'
+  douban_url: https://www.douban.com/personage/27535522/
+  first_year: 2012
+  last_year: 2026
+  name: 柄本佑
+  ratings:
+  - 3
+  - 3
+  - 3
+  - 5
+  - 3
+  - 5
+  - 4
+  - 3
+  - 2
+  roles:
+  - actor
+  works: 9
 - avg_rating: 3.56
   douban_id: '27493092'
   douban_url: https://www.douban.com/personage/27493092/
@@ -19696,6 +19768,24 @@ people:
   roles:
   - actor
   works: 8
+- avg_rating: 2.75
+  douban_id: '27232953'
+  douban_url: https://www.douban.com/personage/27232953/
+  first_year: 2010
+  last_year: 2026
+  name: Anthony Mackie（安东尼·麦凯）
+  ratings:
+  - 4
+  - 2
+  - 2
+  - 2
+  - 2
+  - 3
+  - 4
+  - 3
+  roles:
+  - actor
+  works: 8
 - avg_rating: 3.38
   douban_id: '27259348'
   douban_url: https://www.douban.com/personage/27259348/
@@ -19824,6 +19914,24 @@ people:
   - 3
   - 3
   - 3
+  roles:
+  - actor
+  works: 8
+- avg_rating: 3.75
+  douban_id: '27569183'
+  douban_url: https://www.douban.com/personage/27569183/
+  first_year: 2021
+  last_year: 2026
+  name: Florence Pugh（弗洛伦丝·皮尤）
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
   roles:
   - actor
   works: 8
@@ -20307,27 +20415,6 @@ people:
   roles:
   - actor
   works: 8
-- avg_rating: 3.4
-  douban_id: '27208357'
-  douban_url: https://www.douban.com/personage/27208357/
-  first_year: 2012
-  last_year: 2023
-  name: Paul Rudd（保罗·路德）
-  ratings:
-  - 3
-  - 3
-  - 5
-  - 3
-  - 3
-  - 3
-  - 4
-  - 4
-  - 3
-  - 3
-  roles:
-  - actor
-  - writer
-  works: 8
 - avg_rating: 3.0
   douban_id: '27236980'
   douban_url: https://www.douban.com/personage/27236980/
@@ -20495,24 +20582,6 @@ people:
   - 3
   - 4
   - 2
-  - 3
-  roles:
-  - actor
-  works: 8
-- avg_rating: 3.88
-  douban_id: '27227731'
-  douban_url: https://www.douban.com/personage/27227731/
-  first_year: 2013
-  last_year: 2018
-  name: Saoirse Ronan（西尔莎·罗南）
-  ratings:
-  - 3
-  - 4
-  - 5
-  - 4
-  - 4
-  - 3
-  - 5
   - 3
   roles:
   - actor
@@ -22001,6 +22070,24 @@ people:
   roles:
   - actor
   works: 8
+- avg_rating: 2.38
+  douban_id: '27480241'
+  douban_url: https://www.douban.com/personage/27480241/
+  first_year: 2011
+  last_year: 2026
+  name: 李治廷
+  ratings:
+  - 3
+  - 3
+  - 3
+  - 1
+  - 2
+  - 1
+  - 3
+  - 3
+  roles:
+  - actor
+  works: 8
 - avg_rating: 3.0
   douban_id: '27366073'
   douban_url: https://www.douban.com/personage/27366073/
@@ -22070,24 +22157,6 @@ people:
   - 2
   - 2
   - 1
-  roles:
-  - actor
-  works: 8
-- avg_rating: 3.5
-  douban_id: '27535522'
-  douban_url: https://www.douban.com/personage/27535522/
-  first_year: 2012
-  last_year: 2023
-  name: 柄本佑
-  ratings:
-  - 3
-  - 3
-  - 5
-  - 3
-  - 5
-  - 4
-  - 3
-  - 2
   roles:
   - actor
   works: 8
@@ -23202,6 +23271,24 @@ people:
   roles:
   - actor
   works: 8
+- avg_rating: 3.5
+  douban_id: '27483367'
+  douban_url: https://www.douban.com/personage/27483367/
+  first_year: 2009
+  last_year: 2026
+  name: 青木崇高
+  ratings:
+  - 3
+  - 3
+  - 4
+  - 3
+  - 4
+  - 3
+  - 5
+  - 3
+  roles:
+  - actor
+  works: 8
 - avg_rating: 4.12
   douban_id: '27225385'
   douban_url: https://www.douban.com/personage/27225385/
@@ -23468,22 +23555,22 @@ people:
   roles:
   - actor
   works: 7
-- avg_rating: 2.57
-  douban_id: '27232953'
-  douban_url: https://www.douban.com/personage/27232953/
-  first_year: 2010
-  last_year: 2025
-  name: Anthony Mackie（安东尼·麦凯）
+- avg_rating: 3.43
+  douban_id: '27566856'
+  douban_url: https://www.douban.com/personage/27566856/
+  first_year: 2016
+  last_year: 2026
+  name: Anthony Russo（安东尼·罗素）
   ratings:
-  - 2
-  - 2
-  - 2
+  - 4
   - 2
   - 3
-  - 4
+  - 5
+  - 5
+  - 2
   - 3
   roles:
-  - actor
+  - director
   works: 7
 - avg_rating: 3.91
   douban_id: '27522661'
@@ -23855,23 +23942,6 @@ people:
   roles:
   - actor
   works: 7
-- avg_rating: 3.71
-  douban_id: '27569183'
-  douban_url: https://www.douban.com/personage/27569183/
-  first_year: 2021
-  last_year: 2026
-  name: Florence Pugh（弗洛伦丝·皮尤）
-  ratings:
-  - 4
-  - 3
-  - 4
-  - 4
-  - 3
-  - 4
-  - 4
-  roles:
-  - actor
-  works: 7
 - avg_rating: 3.29
   douban_id: '27237566'
   douban_url: https://www.douban.com/personage/27237566/
@@ -24088,6 +24158,25 @@ people:
   - 5
   roles:
   - actor
+  works: 7
+- avg_rating: 3.38
+  douban_id: '27566253'
+  douban_url: https://www.douban.com/personage/27566253/
+  first_year: 2016
+  last_year: 2026
+  name: Joe Russo（乔·罗素）
+  ratings:
+  - 4
+  - 2
+  - 3
+  - 3
+  - 5
+  - 5
+  - 2
+  - 3
+  roles:
+  - director
+  - writer
   works: 7
 - avg_rating: 3.57
   douban_id: '27571323'
@@ -24847,6 +24936,23 @@ people:
   roles:
   - director
   - writer
+  works: 7
+- avg_rating: 3.43
+  douban_id: '27488642'
+  douban_url: https://www.douban.com/personage/27488642/
+  first_year: 2016
+  last_year: 2026
+  name: Vanessa Kirby（凡妮莎·柯比）
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 3
+  - 3
+  - 4
+  - 3
+  roles:
+  - actor
   works: 7
 - avg_rating: 4.43
   douban_id: '27260287'
@@ -26716,23 +26822,6 @@ people:
   roles:
   - actor
   works: 7
-- avg_rating: 2.29
-  douban_id: '27480241'
-  douban_url: https://www.douban.com/personage/27480241/
-  first_year: 2011
-  last_year: 2018
-  name: 李治廷
-  ratings:
-  - 3
-  - 3
-  - 1
-  - 2
-  - 1
-  - 3
-  - 3
-  roles:
-  - actor
-  works: 7
 - avg_rating: 3.71
   douban_id: '27245244'
   douban_url: https://www.douban.com/personage/27245244/
@@ -28457,23 +28546,6 @@ people:
   roles:
   - writer
   works: 7
-- avg_rating: 3.57
-  douban_id: '27483367'
-  douban_url: https://www.douban.com/personage/27483367/
-  first_year: 2009
-  last_year: 2024
-  name: 青木崇高
-  ratings:
-  - 3
-  - 4
-  - 3
-  - 4
-  - 3
-  - 5
-  - 3
-  roles:
-  - actor
-  works: 7
 - avg_rating: 4.38
   douban_id: '27550661'
   douban_url: https://www.douban.com/personage/27550661/
@@ -28899,22 +28971,6 @@ people:
   - 5
   roles:
   - actor
-  works: 6
-- avg_rating: 3.33
-  douban_id: '27566856'
-  douban_url: https://www.douban.com/personage/27566856/
-  first_year: 2016
-  last_year: 2025
-  name: Anthony Russo（安东尼·罗素）
-  ratings:
-  - 2
-  - 3
-  - 5
-  - 5
-  - 2
-  - 3
-  roles:
-  - director
   works: 6
 - avg_rating: 3.5
   douban_id: '27255760'
@@ -29819,24 +29875,6 @@ people:
   roles:
   - actor
   works: 6
-- avg_rating: 3.29
-  douban_id: '27566253'
-  douban_url: https://www.douban.com/personage/27566253/
-  first_year: 2016
-  last_year: 2025
-  name: Joe Russo（乔·罗素）
-  ratings:
-  - 2
-  - 3
-  - 3
-  - 5
-  - 5
-  - 2
-  - 3
-  roles:
-  - director
-  - writer
-  works: 6
 - avg_rating: 4.0
   douban_id: '27504133'
   douban_url: https://www.douban.com/personage/27504133/
@@ -30639,22 +30677,6 @@ people:
   roles:
   - actor
   - writer
-  works: 6
-- avg_rating: 3.33
-  douban_id: '27488642'
-  douban_url: https://www.douban.com/personage/27488642/
-  first_year: 2016
-  last_year: 2025
-  name: Vanessa Kirby（凡妮莎·柯比）
-  ratings:
-  - 4
-  - 3
-  - 3
-  - 3
-  - 4
-  - 3
-  roles:
-  - actor
   works: 6
 - avg_rating: 3.5
   douban_id: '27228403'

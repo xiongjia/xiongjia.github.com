@@ -1,6 +1,246 @@
 # Film & TV archive — top-level fields are machine-owned and rewritten from
 # Douban on every sync; edit the `user:` block freely, it is never touched.
 # generated_at: 2026-09-27T16:21+08:00
+- id: "36899714"
+  title: 罗摩衍那：传奇崛起
+  original_title: रामायणम्
+  year: 2026
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 3
+  douban_score: 8.5
+  douban_score_count: 2516
+  marked_at: "2026-12-19"
+  douban_comment: null
+  tags: []
+  genres: [剧情, 动作, 奇幻, 冒险]
+  regions: [印度]
+  languages: [印地语]
+  runtime: 193
+  credits:
+    directors: [Nitesh Tiwari（涅提·蒂瓦里）]
+    casts: [Ranbir Kapoor（兰比尔·卡普尔）, 亚什, Sai Pallavi（赛·帕拉维）, Ravi Dubey（拉维·杜贝）, Sunny Deol（桑尼·戴尔）, 卡加·艾嘉, 阿伦·戈维尔, 英迪拉·克里希南, 拉腊·杜塔, 拉库尔·普雷特·辛格]
+    writers: [什里达·拉加万, Nitesh Tiwari（涅提·蒂瓦里）, 蚁垤]
+  slug: ramayana-our-truth-our-history
+  covers:
+  - covers/36899714/01.webp
+  douban_url: https://movie.douban.com/subject/36899714/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-20"
+    taxonomy_version: 2
+    fingerprint: af64afbc
+    machine_hash: 4ca1566f
+    missing_since: null
+    missing_reason: null
+- id: "36011202"
+  title: 复仇者联盟5
+  original_title: 'Avengers: Doomsday'
+  year: 2026
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 4
+  douban_score: 5.8
+  douban_score_count: 169753
+  marked_at: "2026-12-16"
+  douban_comment: null
+  tags: []
+  genres: [动作, 科幻, 冒险]
+  regions: [美国]
+  languages: [英语]
+  runtime: 151
+  credits:
+    directors: [Anthony Russo（安东尼·罗素）, Joe Russo（乔·罗素）]
+    casts: [Robert Downey Jr.（小罗伯特·唐尼）, Chris Evans（克里斯·埃文斯）, Chris Hemsworth（克里斯·海姆斯沃斯）, Pedro Pascal（佩德罗·帕斯卡）, 保罗·路德, 安东尼·麦凯, 弗洛伦丝·皮尤, 凡妮莎·柯比, 伊恩·麦克莱恩, 帕特里克·斯图尔特]
+    writers: [斯蒂芬·麦克菲利, 迈克尔·沃尔德伦]
+  slug: avengers-doomsday
+  covers:
+  - covers/36011202/01.webp
+  douban_url: https://movie.douban.com/subject/36011202/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-20"
+    taxonomy_version: 2
+    fingerprint: 773f014c
+    machine_hash: d155e4b2
+    missing_since: null
+    missing_reason: null
+- id: "36847425"
+  title: 可能的爱
+  original_title: 가능한 사랑
+  year: 2026
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 4
+  douban_score: 8.6
+  douban_score_count: 123612
+  marked_at: "2026-12-15"
+  douban_comment: null
+  tags: []
+  genres: [剧情, 爱情]
+  regions: [韩国]
+  languages: [韩语]
+  runtime: 164
+  credits:
+    directors: [李沧东]
+    casts: [全度妍, 薛景求, 赵寅成, 赵汝贞, 郑燮, 曺柔理, 崔珉]
+    writers: [李沧东, 吴政美]
+  slug: possible-love
+  covers:
+  - covers/36847425/01.webp
+  douban_url: https://movie.douban.com/subject/36847425/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-20"
+    taxonomy_version: 2
+    fingerprint: 71e42230
+    machine_hash: 56a4e244
+    missing_since: null
+    missing_reason: null
+- id: "38112572"
+  title: 黑牢城
+  original_title: 黒牢城
+  year: 2026
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 3
+  douban_score: 6.4
+  douban_score_count: 2693
+  marked_at: "2026-12-12"
+  douban_comment: null
+  tags: []
+  genres: [悬疑, 历史]
+  regions: [日本]
+  languages: [日语]
+  runtime: 147
+  credits:
+    directors: [黑泽清]
+    casts: [本木雅弘, 菅田将晖, 吉高由里子, 青木崇高, 柄本佑, 小田切让, 宫馆凉太, 中山裕介, 吉原光夫, 坂东龙汰]
+    writers: [黑泽清]
+  slug: kokurojo-the-samurai-and-the-prisoner
+  covers:
+  - covers/38112572/01.webp
+  douban_url: https://movie.douban.com/subject/38112572/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-20"
+    taxonomy_version: 2
+    fingerprint: 630b4355
+    machine_hash: 7507fb3b
+    missing_since: null
+    missing_reason: null
+- id: "35811064"
+  title: 欢迎来龙餐馆
+  original_title: null
+  year: 2026
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 3
+  douban_score: 8.7
+  douban_score_count: 918031
+  marked_at: "2026-11-28"
+  douban_comment: null
+  tags: []
+  genres: [剧情, 战争]
+  regions: [中国]
+  languages: [汉语普通话, 阿拉伯语, 英语]
+  runtime: 140
+  credits:
+    directors: [文牧野]
+    casts: [沈腾, 蒋奇明, Omar Sherif（奥马尔·谢里夫）, 李治廷, Sherif Sobhy（谢里夫·萨比）, 艾哈迈德·塞利姆, 法鲁克·穆罕穆德, 拉塞尔·希利, 奈拉·阿克西姆, 卡尔玛·哈齐姆]
+    writers: [文牧野, 郎群力, 钟伟]
+  slug: once-upon-a-time-in-the-middle-east
+  covers:
+  - covers/35811064/01.webp
+  douban_url: https://movie.douban.com/subject/35811064/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-20"
+    taxonomy_version: 2
+    fingerprint: 1330239e
+    machine_hash: cb609978
+    missing_since: null
+    missing_reason: null
+- id: "36623663"
+  title: 害群之马
+  original_title: Bad Apples
+  year: 2025
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 4
+  douban_score: 7.5
+  douban_score_count: 15320
+  marked_at: "2026-11-15"
+  douban_comment: null
+  tags: []
+  genres: [喜剧, 悬疑, 惊悚, 犯罪]
+  regions: [英国]
+  languages: [英语]
+  runtime: 100
+  credits:
+    directors: [Jonatan Etzler（乔纳坦·埃茨勒）]
+    casts: [Saoirse Ronan（西尔莎·罗南）, Eddie Waller（埃迪·沃勒）, Nia Brown（尼亚·布朗）, Jacob Anderson（雅各布·安德森）, Rakie Ayola（芮姬·阿约拉）, 罗伯特·埃姆斯, 肖恩·吉尔德, 杰克·阿什顿, 凯莉·霍华德, 杰伊·雅各布斯]
+    writers: [杰西·奥卡恩, Jonatan Etzler（乔纳坦·埃茨勒）]
+  slug: bad-apples
+  covers:
+  - covers/36623663/01.webp
+  douban_url: https://movie.douban.com/subject/36623663/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-20"
+    taxonomy_version: 2
+    fingerprint: 247f23b5
+    machine_hash: e73c1ad9
+    missing_since: null
+    missing_reason: null
 - id: "36944373"
   title: 实习生
   original_title: 인턴

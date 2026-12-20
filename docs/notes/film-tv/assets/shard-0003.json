@@ -1,7 +1,294 @@
 {
  "count": 200,
- "first_date": "2023-04-19",
+ "first_date": "2023-05-02",
  "items": [
+  {
+   "casts": [
+    "Pedro Pascal（佩德罗·帕斯卡）",
+    "Katee Sackhoff（凯缇·萨克霍夫）",
+    "Emily Swallow（艾米莉·斯沃洛）",
+    "Carl Weathers（卡尔·韦瑟斯）",
+    "Giancarlo Esposito（吉安卡罗·埃斯波西托）",
+    "Taika Waititi（塔伊加·维迪提）",
+    "Amy Sedaris（艾米·塞德丽丝）",
+    "凯蒂·M·奥布莱恩",
+    "奥米德·阿布塔西",
+    "Temuera Morrison（特穆拉·莫里森）"
+   ],
+   "category": "series",
+   "cover": "covers/35048728/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35048728/01.webp",
+   "date": "2023-05-02",
+   "directors": [
+    "Rick Famuyiwa（瑞克·法穆易瓦）",
+    "Rachel Morrison（瑞秋·莫里森）",
+    "李·以萨克·郑",
+    "Carl Weathers（卡尔·韦瑟斯）",
+    "Peter Ramsey（彼得·拉姆齐）",
+    "Bryce Dallas Howard（布莱丝·达拉斯·霍华德）"
+   ],
+   "douban_score": 9.0,
+   "episodes": 8,
+   "genres": [
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "35048728",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 40,
+   "slug": "the-mandalorian-season-3",
+   "status": "collect",
+   "tags": [],
+   "title": "曼达洛人 第三季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/35048728/",
+   "writers": [
+    "Jon Favreau（乔恩·费儒）",
+    "诺亚·克鲁尔",
+    "Dave Filoni（戴夫·菲洛尼）"
+   ],
+   "year": 2023
+  },
+  {
+   "casts": [
+    "大黄",
+    "冯小刚",
+    "陈冲",
+    "白举纲",
+    "黄楚桐",
+    "钱波",
+    "阳博",
+    "薛旭春",
+    "刘军",
+    "张磊"
+   ],
+   "category": "feature",
+   "cover": "covers/26999802/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26999802/01.webp",
+   "date": "2023-05-02",
+   "directors": [
+    "徐昂"
+   ],
+   "douban_score": 7.5,
+   "genres": [
+    "剧情"
+   ],
+   "id": "26999802",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 124,
+   "slug": "hachiko",
+   "status": "collect",
+   "tags": [],
+   "title": "忠犬八公",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26999802/",
+   "writers": [
+    "张寒寺",
+    "徐昂",
+    "李亮文",
+    "李林"
+   ],
+   "year": 2023
+  },
+  {
+   "casts": [
+    "张晓晨",
+    "刘雅瑟",
+    "刘晓庆",
+    "蒋列",
+    "王洪千",
+    "徐绍航",
+    "孙文雪",
+    "吴豪",
+    "王滋润",
+    "丁博"
+   ],
+   "category": "feature",
+   "cover": "covers/35617081/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35617081/01.webp",
+   "date": "2023-04-29",
+   "directors": [
+    "项秋良",
+    "项河生"
+   ],
+   "douban_score": 5.7,
+   "genres": [
+    "剧情",
+    "动作",
+    "恐怖"
+   ],
+   "id": "35617081",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 91,
+   "slug": "douban-35617081",
+   "status": "collect",
+   "tags": [],
+   "title": "奇门遁甲2",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35617081/",
+   "writers": [
+    "于奥"
+   ],
+   "year": 2023
+  },
+  {
+   "casts": [
+    "Christian Convery（克里斯蒂安·康佛瑞）",
+    "Amie Donald（艾米·唐纳德）",
+    "Will Forte（威尔·福特）",
+    "Nonso Anozie（侬索·阿诺斯）",
+    "Dania Ramirez（丹妮亚·拉米雷兹）",
+    "James Brolin（詹姆斯·布洛林）",
+    "阿迪勒·阿赫塔尔",
+    "Stefania Owen（斯蒂芬妮娅·欧文）",
+    "尼尔·桑迪兰兹",
+    "约纳斯·基布雷亚布"
+   ],
+   "category": "series",
+   "cover": "covers/35561694/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35561694/01.webp",
+   "date": "2023-04-29",
+   "directors": [
+    "Jim Mickle（吉姆·米可）"
+   ],
+   "douban_score": 7.3,
+   "episodes": 8,
+   "genres": [
+    "剧情",
+    "动作",
+    "科幻",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "35561694",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 40,
+   "slug": "sweet-tooth-season-2",
+   "status": "collect",
+   "tags": [],
+   "title": "鹿角男孩 第二季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/35561694/",
+   "writers": [
+    "杰夫·勒米尔",
+    "Jim Mickle（吉姆·米可）"
+   ],
+   "year": 2023
+  },
+  {
+   "casts": [
+    "Julianne Moore（朱丽安·摩尔）",
+    "Sebastian Stan（塞巴斯蒂安·斯坦）",
+    "Justice Smith（贾斯蒂斯·史密斯）",
+    "Briana Middleton（布莉安娜·米德尔顿）",
+    "Darren Goldstein（达伦·戈德斯坦）",
+    "John Lithgow（约翰·利思戈）",
+    "菲利普·约翰逊·理查森",
+    "凯瑞·弗拉纳根",
+    "大卫·皮图",
+    "昆西·杜恩-巴克"
+   ],
+   "category": "feature",
+   "cover": "covers/35116322/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35116322/01.webp",
+   "date": "2023-04-29",
+   "directors": [
+    "Ben Caron（本·卡隆）"
+   ],
+   "douban_score": 6.7,
+   "genres": [
+    "剧情",
+    "惊悚",
+    "犯罪"
+   ],
+   "id": "35116322",
+   "missing": false,
+   "original_title": "Sharper",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 116,
+   "slug": "sharper",
+   "status": "collect",
+   "tags": [],
+   "title": "行骗高手",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35116322/",
+   "writers": [
+    "布莱恩·盖特伍德",
+    "亚历桑德罗·田中"
+   ],
+   "year": 2023
+  },
+  {
+   "casts": [
+    "仲村宗悟",
+    "笠间淳",
+    "木村昴",
+    "神尾晋一郎",
+    "三宅健太",
+    "岩崎谅太",
+    "坂本真绫",
+    "濑户麻沙美",
+    "宝龟克寿",
+    "小林亲弘"
+   ],
+   "category": "anime",
+   "cover": "covers/35315950/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35315950/01.webp",
+   "date": "2023-04-20",
+   "directors": [
+    "井上雄彦"
+   ],
+   "douban_score": 8.9,
+   "genres": [
+    "动画",
+    "运动"
+   ],
+   "id": "35315950",
+   "missing": false,
+   "original_title": "The First Slam Dunk",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 124,
+   "slug": "the-first-slam-dunk",
+   "status": "collect",
+   "tags": [],
+   "title": "灌篮高手",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35315950/",
+   "writers": [
+    "井上雄彦"
+   ],
+   "year": 2022
+  },
   {
    "casts": [
     "徐佳琦",
@@ -9016,287 +9303,7 @@
     "Akiva Goldsman（阿齐瓦·高斯曼）"
    ],
    "year": 2022
-  },
-  {
-   "casts": [
-    "张博恒",
-    "张杰",
-    "杨婧",
-    "魏超"
-   ],
-   "category": "anime",
-   "cover": "covers/34925305/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34925305/01.webp",
-   "date": "2022-05-04",
-   "directors": [
-    "陈升垚"
-   ],
-   "douban_score": 7.9,
-   "episodes": 32,
-   "genres": [
-    "剧情",
-    "动画",
-    "武侠"
-   ],
-   "id": "34925305",
-   "missing": false,
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "youths-and-golden-coffin",
-   "status": "collect",
-   "tags": [],
-   "title": "少年歌行 风花雪月篇",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/34925305/",
-   "writers": [
-    "陈升垚"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "Sam Rockwell（山姆·洛克威尔）",
-    "Marc Maron（马克·马龙）",
-    "奥卡菲娜",
-    "Craig Robinson（克雷格·罗宾森）",
-    "Anthony Ramos（安东尼·拉莫斯）",
-    "Richard Ayoade（理查德·艾欧阿德）",
-    "Zazie Beetz（莎姬·贝兹）",
-    "艾利克斯·布斯汀",
-    "莉莉·辛格",
-    "芭芭拉·古德森"
-   ],
-   "category": "anime",
-   "cover": "covers/30165311/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30165311/01.webp",
-   "date": "2022-05-04",
-   "directors": [
-    "Pierre Perifel（皮埃尔·佩里费尔）"
-   ],
-   "douban_score": 7.4,
-   "genres": [
-    "喜剧",
-    "动画",
-    "冒险"
-   ],
-   "id": "30165311",
-   "missing": false,
-   "original_title": "The Bad Guys",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 100,
-   "slug": "the-bad-guys",
-   "status": "collect",
-   "tags": [],
-   "title": "坏蛋联盟",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30165311/",
-   "writers": [
-    "伊坦·柯亨",
-    "尤尼·布伦纳",
-    "希拉里·温斯顿",
-    "艾伦·布拉培"
-   ],
-   "year": 2022
-  },
-  {
-   "casts": [
-    "何瑞贤",
-    "王星越",
-    "潘斌龙",
-    "臧洪娜",
-    "刘敏",
-    "嵇嘉禾",
-    "向夏",
-    "管乐",
-    "嗯呐朱莉",
-    "冯满"
-   ],
-   "category": "series",
-   "cover": "covers/35390375/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35390375/01.webp",
-   "date": "2022-05-03",
-   "directors": [
-    "国浩"
-   ],
-   "douban_score": 6.8,
-   "episodes": 16,
-   "genres": [
-    "喜剧",
-    "爱情",
-    "古装"
-   ],
-   "id": "35390375",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 40,
-   "slug": "delicacies-destiny",
-   "status": "collect",
-   "tags": [],
-   "title": "珍馐记",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/35390375/",
-   "writers": [
-    "七月荔"
-   ],
-   "year": 2022
-  },
-  {
-   "casts": [
-    "志尊淳",
-    "广濑爱丽丝",
-    "宫野真守",
-    "梶裕贵",
-    "畠中祐",
-    "千本木彩花",
-    "逢坂良太",
-    "羽多野涉",
-    "井上麻里奈",
-    "三木真一郎"
-   ],
-   "category": "anime",
-   "cover": "covers/35688370/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35688370/01.webp",
-   "date": "2022-04-30",
-   "directors": [
-    "荒木哲郎"
-   ],
-   "douban_score": 5.7,
-   "genres": [
-    "剧情",
-    "动作",
-    "爱情",
-    "动画",
-    "惊悚",
-    "奇幻",
-    "冒险",
-    "运动"
-   ],
-   "id": "35688370",
-   "missing": false,
-   "original_title": "バブル",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 101,
-   "slug": "bubble",
-   "status": "collect",
-   "tags": [],
-   "title": "泡泡",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35688370/",
-   "writers": [
-    "虚渊玄",
-    "佐藤直子"
-   ],
-   "year": 2022
-  },
-  {
-   "casts": [
-    "莳田彩珠",
-    "坂本真绫",
-    "入野自由",
-    "柴崎幸",
-    "井浦新",
-    "新津知世",
-    "高木涉",
-    "茶风林",
-    "永濑莉子",
-    "神谷明"
-   ],
-   "category": "anime",
-   "cover": "covers/35062244/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35062244/01.webp",
-   "date": "2022-04-30",
-   "directors": [
-    "白井孝奈"
-   ],
-   "douban_score": 5.7,
-   "genres": [
-    "动画"
-   ],
-   "id": "35062244",
-   "missing": false,
-   "original_title": "神在月のこども",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 99,
-   "slug": "child-of-kamiari-month",
-   "status": "collect",
-   "tags": [],
-   "title": "神在月的孩子",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35062244/",
-   "writers": [
-    "三宅隆太"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "沈达威",
-    "黑石稔",
-    "柯暮卿",
-    "许棕哲",
-    "谢添天",
-    "沐霏",
-    "张沛",
-    "鹏小胖",
-    "赵洋",
-    "王玮"
-   ],
-   "category": "anime",
-   "cover": "covers/35713091/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35713091/01.webp",
-   "date": "2022-04-24",
-   "directors": [
-    "汪成果"
-   ],
-   "douban_score": 7.3,
-   "episodes": 16,
-   "genres": [
-    "动作",
-    "动画",
-    "奇幻",
-    "冒险",
-    "武侠",
-    "古装"
-   ],
-   "id": "35713091",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 26,
-   "slug": "stellar-transformation-iv",
-   "status": "collect",
-   "tags": [],
-   "title": "星辰变 第四季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/35713091/",
-   "writers": [
-    "陈肯"
-   ],
-   "year": 2022
   }
  ],
- "last_date": "2022-04-24"
+ "last_date": "2022-05-09"
 }

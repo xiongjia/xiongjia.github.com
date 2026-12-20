@@ -1,7 +1,287 @@
 {
  "count": 200,
- "first_date": "2022-04-23",
+ "first_date": "2022-05-04",
  "items": [
+  {
+   "casts": [
+    "张博恒",
+    "张杰",
+    "杨婧",
+    "魏超"
+   ],
+   "category": "anime",
+   "cover": "covers/34925305/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34925305/01.webp",
+   "date": "2022-05-04",
+   "directors": [
+    "陈升垚"
+   ],
+   "douban_score": 7.9,
+   "episodes": 32,
+   "genres": [
+    "剧情",
+    "动画",
+    "武侠"
+   ],
+   "id": "34925305",
+   "missing": false,
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "youths-and-golden-coffin",
+   "status": "collect",
+   "tags": [],
+   "title": "少年歌行 风花雪月篇",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/34925305/",
+   "writers": [
+    "陈升垚"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "Sam Rockwell（山姆·洛克威尔）",
+    "Marc Maron（马克·马龙）",
+    "奥卡菲娜",
+    "Craig Robinson（克雷格·罗宾森）",
+    "Anthony Ramos（安东尼·拉莫斯）",
+    "Richard Ayoade（理查德·艾欧阿德）",
+    "Zazie Beetz（莎姬·贝兹）",
+    "艾利克斯·布斯汀",
+    "莉莉·辛格",
+    "芭芭拉·古德森"
+   ],
+   "category": "anime",
+   "cover": "covers/30165311/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30165311/01.webp",
+   "date": "2022-05-04",
+   "directors": [
+    "Pierre Perifel（皮埃尔·佩里费尔）"
+   ],
+   "douban_score": 7.4,
+   "genres": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "id": "30165311",
+   "missing": false,
+   "original_title": "The Bad Guys",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 100,
+   "slug": "the-bad-guys",
+   "status": "collect",
+   "tags": [],
+   "title": "坏蛋联盟",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30165311/",
+   "writers": [
+    "伊坦·柯亨",
+    "尤尼·布伦纳",
+    "希拉里·温斯顿",
+    "艾伦·布拉培"
+   ],
+   "year": 2022
+  },
+  {
+   "casts": [
+    "何瑞贤",
+    "王星越",
+    "潘斌龙",
+    "臧洪娜",
+    "刘敏",
+    "嵇嘉禾",
+    "向夏",
+    "管乐",
+    "嗯呐朱莉",
+    "冯满"
+   ],
+   "category": "series",
+   "cover": "covers/35390375/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35390375/01.webp",
+   "date": "2022-05-03",
+   "directors": [
+    "国浩"
+   ],
+   "douban_score": 6.8,
+   "episodes": 16,
+   "genres": [
+    "喜剧",
+    "爱情",
+    "古装"
+   ],
+   "id": "35390375",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 40,
+   "slug": "delicacies-destiny",
+   "status": "collect",
+   "tags": [],
+   "title": "珍馐记",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/35390375/",
+   "writers": [
+    "七月荔"
+   ],
+   "year": 2022
+  },
+  {
+   "casts": [
+    "志尊淳",
+    "广濑爱丽丝",
+    "宫野真守",
+    "梶裕贵",
+    "畠中祐",
+    "千本木彩花",
+    "逢坂良太",
+    "羽多野涉",
+    "井上麻里奈",
+    "三木真一郎"
+   ],
+   "category": "anime",
+   "cover": "covers/35688370/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35688370/01.webp",
+   "date": "2022-04-30",
+   "directors": [
+    "荒木哲郎"
+   ],
+   "douban_score": 5.7,
+   "genres": [
+    "剧情",
+    "动作",
+    "爱情",
+    "动画",
+    "惊悚",
+    "奇幻",
+    "冒险",
+    "运动"
+   ],
+   "id": "35688370",
+   "missing": false,
+   "original_title": "バブル",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 101,
+   "slug": "bubble",
+   "status": "collect",
+   "tags": [],
+   "title": "泡泡",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35688370/",
+   "writers": [
+    "虚渊玄",
+    "佐藤直子"
+   ],
+   "year": 2022
+  },
+  {
+   "casts": [
+    "莳田彩珠",
+    "坂本真绫",
+    "入野自由",
+    "柴崎幸",
+    "井浦新",
+    "新津知世",
+    "高木涉",
+    "茶风林",
+    "永濑莉子",
+    "神谷明"
+   ],
+   "category": "anime",
+   "cover": "covers/35062244/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35062244/01.webp",
+   "date": "2022-04-30",
+   "directors": [
+    "白井孝奈"
+   ],
+   "douban_score": 5.7,
+   "genres": [
+    "动画"
+   ],
+   "id": "35062244",
+   "missing": false,
+   "original_title": "神在月のこども",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 99,
+   "slug": "child-of-kamiari-month",
+   "status": "collect",
+   "tags": [],
+   "title": "神在月的孩子",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35062244/",
+   "writers": [
+    "三宅隆太"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "沈达威",
+    "黑石稔",
+    "柯暮卿",
+    "许棕哲",
+    "谢添天",
+    "沐霏",
+    "张沛",
+    "鹏小胖",
+    "赵洋",
+    "王玮"
+   ],
+   "category": "anime",
+   "cover": "covers/35713091/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35713091/01.webp",
+   "date": "2022-04-24",
+   "directors": [
+    "汪成果"
+   ],
+   "douban_score": 7.3,
+   "episodes": 16,
+   "genres": [
+    "动作",
+    "动画",
+    "奇幻",
+    "冒险",
+    "武侠",
+    "古装"
+   ],
+   "id": "35713091",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 26,
+   "slug": "stellar-transformation-iv",
+   "status": "collect",
+   "tags": [],
+   "title": "星辰变 第四季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/35713091/",
+   "writers": [
+    "陈肯"
+   ],
+   "year": 2022
+  },
   {
    "casts": [
     "Tom Holland（汤姆·霍兰德）",
@@ -8976,262 +9256,7 @@
     "李晗"
    ],
    "year": 2020
-  },
-  {
-   "casts": [],
-   "category": "documentary",
-   "cover": "covers/34909062/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34909062/01.webp",
-   "date": "2021-05-09",
-   "directors": [
-    "Anabel Rodriguez Rios（安娜贝尔·罗德里格斯·里奥斯）"
-   ],
-   "douban_score": 7.6,
-   "genres": [
-    "纪录片"
-   ],
-   "id": "34909062",
-   "missing": false,
-   "original_title": "Once Upon a Time in Venezuela",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "委内瑞拉",
-    "英国",
-    "巴西",
-    "奥地利"
-   ],
-   "runtime": 99,
-   "slug": "once-upon-a-time-in-venezuela",
-   "status": "collect",
-   "tags": [],
-   "title": "委内瑞拉往事",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/34909062/",
-   "writers": [
-    "Ricardo Acosta（里卡多·阿科斯塔）",
-    "Sepp R. Brudermann",
-    "玛丽安内拉·马尔多纳多",
-    "Anabel Rodriguez Rios（安娜贝尔·罗德里格斯·里奥斯）"
-   ],
-   "year": 2020
-  },
-  {
-   "casts": [
-    "Mads Mikkelsen（麦斯·米科尔森）",
-    "Thomas Bo Larsen（托玛斯·博·拉森）",
-    "Magnus Millang（马格努斯·米兰）",
-    "Lars Ranthe（拉斯·兰特）",
-    "Maria Bonnevie（玛丽亚·邦妮薇）",
-    "海伦娜·赖因科德·纳曼",
-    "苏西·沃德",
-    "艾伯特·鲁德贝克·林哈特",
-    "弗莱德瑞克·温瑟·拉斯穆森",
-    "多尔特·回斯特德"
-   ],
-   "category": "feature",
-   "cover": "covers/30323120/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30323120/01.webp",
-   "date": "2021-05-09",
-   "directors": [
-    "Thomas Vinterberg（托马斯·温特伯格）"
-   ],
-   "douban_score": 7.9,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "30323120",
-   "missing": false,
-   "original_title": "Druk",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "丹麦",
-    "瑞典",
-    "荷兰"
-   ],
-   "runtime": 117,
-   "slug": "druk",
-   "status": "collect",
-   "tags": [],
-   "title": "酒精计划",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30323120/",
-   "writers": [
-    "Thomas Vinterberg（托马斯·温特伯格）",
-    "Tobias Lindholm（托比亚斯·林道赫姆）"
-   ],
-   "year": 2020
-  },
-  {
-   "casts": [
-    "古天乐",
-    "王凯",
-    "杨祐宁",
-    "韩庚",
-    "古力娜扎",
-    "刘嘉玲",
-    "吕良伟",
-    "林雪",
-    "姜皓文",
-    "张建声"
-   ],
-   "category": "feature",
-   "cover": "covers/26747869/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26747869/01.webp",
-   "date": "2021-05-07",
-   "directors": [
-    "周显扬"
-   ],
-   "douban_score": 3.8,
-   "genres": [
-    "动作",
-    "奇幻",
-    "古装"
-   ],
-   "id": "26747869",
-   "missing": false,
-   "pending": false,
-   "rating": 1,
-   "regions": [
-    "中国",
-    "香港"
-   ],
-   "runtime": 117,
-   "slug": "dynasty-warriors",
-   "status": "collect",
-   "tags": [],
-   "title": "真·三国无双",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26747869/",
-   "writers": [
-    "杜致朗"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "Bob Odenkirk（鲍勃·奥登科克）",
-    "Aleksey Serebryakov（阿列克谢·谢列布里亚科夫）",
-    "Connie Nielsen（康妮·尼尔森）",
-    "Christopher Lloyd（克里斯托弗·洛伊德）",
-    "Michael Ironside（迈克尔·艾恩塞德）",
-    "Colin Salmon（科林·萨尔蒙）",
-    "罗伯特·菲茨杰拉德·迪格斯",
-    "比利·麦克莱伦",
-    "阿拉亚·门格沙",
-    "盖奇·芒罗"
-   ],
-   "category": "feature",
-   "cover": "covers/34865507/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34865507/01.webp",
-   "date": "2021-05-05",
-   "directors": [
-    "Ilya Naishuller（伊利亚·奈舒勒）"
-   ],
-   "douban_score": 7.8,
-   "genres": [
-    "动作",
-    "犯罪"
-   ],
-   "id": "34865507",
-   "missing": false,
-   "original_title": "Nobody",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "日本"
-   ],
-   "runtime": 92,
-   "slug": "nobody-2021",
-   "status": "collect",
-   "tags": [],
-   "title": "小人物",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/34865507/",
-   "writers": [
-    "德里克·科尔斯塔德"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "吴彦姝",
-    "英泽",
-    "国村隼",
-    "永濑正敏",
-    "鹏飞",
-    "张巍",
-    "秋山真太郎"
-   ],
-   "category": "feature",
-   "cover": "covers/30437716/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30437716/01.webp",
-   "date": "2021-05-04",
-   "directors": [
-    "鹏飞"
-   ],
-   "douban_score": 7.3,
-   "genres": [
-    "剧情"
-   ],
-   "id": "30437716",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国",
-    "日本"
-   ],
-   "runtime": 100,
-   "slug": "tracing-her-shadow",
-   "status": "collect",
-   "tags": [],
-   "title": "又见奈良",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30437716/",
-   "writers": [
-    "鹏飞"
-   ],
-   "year": 2020
-  },
-  {
-   "casts": [
-    "津端修一",
-    "津端英子",
-    "树木希林"
-   ],
-   "category": "documentary",
-   "cover": "covers/26874505/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26874505/01.webp",
-   "date": "2021-05-03",
-   "directors": [
-    "伏原健之"
-   ],
-   "douban_score": 8.5,
-   "genres": [
-    "纪录片"
-   ],
-   "id": "26874505",
-   "missing": false,
-   "original_title": "人生フルーツ",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 91,
-   "slug": "life-is-fruity",
-   "status": "collect",
-   "tags": [],
-   "title": "人生果实",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26874505/",
-   "writers": [],
-   "year": 2017
   }
  ],
- "last_date": "2021-05-03"
+ "last_date": "2021-05-09"
 }

@@ -1,7 +1,305 @@
 {
  "count": 200,
- "first_date": "2017-01-15",
+ "first_date": "2017-01-27",
  "items": [
+  {
+   "casts": [
+    "堺雅人",
+    "大泉洋",
+    "长泽雅美",
+    "草刈正雄",
+    "高畑淳子",
+    "木村佳乃",
+    "草笛光子",
+    "黑木华",
+    "藤本隆宏",
+    "中原丈雄"
+   ],
+   "category": "series",
+   "comment": "太阁绿帽传...",
+   "cover": "covers/25884841/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25884841/01.webp",
+   "date": "2017-01-27",
+   "directors": [
+    "木村隆文"
+   ],
+   "douban_score": 8.7,
+   "episodes": 50,
+   "genres": [
+    "剧情",
+    "历史",
+    "古装"
+   ],
+   "id": "25884841",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 44,
+   "slug": "sanadamaru",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay"
+   ],
+   "title": "真田丸",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/25884841/",
+   "writers": [
+    "三谷幸喜"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Clayne Crawford（克莱恩·克劳福德）",
+    "Emily Mortimer（艾米莉·莫迪默）",
+    "James Badge Dale（詹姆斯·贝吉·戴尔）",
+    "Max Martini（马克斯·马蒂尼）",
+    "Bruce Greenwood（布鲁斯·格林伍德）",
+    "瑞安·罗宾斯",
+    "乌苏拉·帕克",
+    "科里·哈德里克",
+    "冈萨洛·门内德斯",
+    "吉米·耶肯博拉"
+   ],
+   "category": "feature",
+   "cover": "covers/20514871/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/20514871/01.webp",
+   "date": "2017-01-27",
+   "directors": [
+    "Nic Mathieu（尼克·马蒂厄）"
+   ],
+   "douban_score": 7.3,
+   "genres": [
+    "动作",
+    "科幻",
+    "战争"
+   ],
+   "id": "20514871",
+   "missing": false,
+   "original_title": "Spectral",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 107,
+   "slug": "spectral",
+   "status": "collect",
+   "tags": [
+    "Sci-Fi",
+    "Movie",
+    "ENU"
+   ],
+   "title": "幽冥",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/20514871/",
+   "writers": [
+    "伊恩·弗里德",
+    "Nic Mathieu（尼克·马蒂厄）",
+    "乔治·诺非"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Amy Adams（艾米·亚当斯）",
+    "Jeremy Renner（杰瑞米·雷纳）",
+    "Forest Whitaker（福里斯特·惠特克）",
+    "Michael Stuhlbarg（迈克尔·斯图巴）",
+    "马泰",
+    "马克·奥布莱恩",
+    "乔·柯布登",
+    "派特·凯利",
+    "娜塔莉·希波蒂",
+    "阮朴生"
+   ],
+   "category": "feature",
+   "comment": "就说 “未来视” 都很痛苦(;_;",
+   "cover": "covers/21324900/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/21324900/01.webp",
+   "date": "2017-01-26",
+   "directors": [
+    "Denis Villeneuve（丹尼斯·维伦纽瓦）"
+   ],
+   "douban_score": 7.8,
+   "genres": [
+    "剧情",
+    "科幻"
+   ],
+   "id": "21324900",
+   "missing": false,
+   "original_title": "Arrival",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国",
+    "加拿大"
+   ],
+   "runtime": 116,
+   "slug": "arrival",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "降临",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/21324900/",
+   "writers": [
+    "埃里克·海瑟尔",
+    "姜峯楠"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "范冰冰",
+    "郭涛",
+    "大鹏",
+    "张嘉益",
+    "于和伟",
+    "张译",
+    "李宗翰",
+    "赵立新",
+    "田小洁",
+    "范伟"
+   ],
+   "category": "feature",
+   "comment": "屏幕比较有特色...村、县里的镜头用了圆形幕，北京的镜头用了正方幕...最后一段用了正常的宽幕...不多见...",
+   "cover": "covers/26630781/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26630781/01.webp",
+   "date": "2017-01-24",
+   "directors": [
+    "冯小刚"
+   ],
+   "douban_score": 6.7,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "id": "26630781",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 140,
+   "slug": "i-am-not-madame-bovary",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "我不是潘金莲",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26630781/",
+   "writers": [
+    "刘震云"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Jennifer Lawrence（詹妮弗·劳伦斯）",
+    "Chris Pratt（克里斯·帕拉特）",
+    "Michael Sheen（麦克·辛）",
+    "Laurence Fishburne（劳伦斯·菲什伯恩）",
+    "Andy Garcia（安迪·加西亚）",
+    "因德尔·库马尔",
+    "奥罗拉·佩里诺"
+   ],
+   "category": "feature",
+   "comment": "容错系统太重要了！",
+   "cover": "covers/3434070/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3434070/01.webp",
+   "date": "2017-01-21",
+   "directors": [
+    "Morten Tyldum（莫滕·泰杜姆）"
+   ],
+   "douban_score": 6.9,
+   "genres": [
+    "科幻",
+    "冒险"
+   ],
+   "id": "3434070",
+   "missing": false,
+   "original_title": "Passengers",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 116,
+   "slug": "passengers",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Sci-Fi",
+    "ENU"
+   ],
+   "title": "太空旅客",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3434070/",
+   "writers": [
+    "乔·斯派茨"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Emily Blunt（艾米莉·布朗特）",
+    "Luke Evans（路克·伊凡斯）",
+    "Haley Bennett（海莉·贝内特）",
+    "Rebecca Ferguson（丽贝卡·弗格森）",
+    "Justin Theroux（贾斯汀·塞洛克斯）",
+    "埃德加·拉米雷兹",
+    "Allison Janney（艾莉森·珍妮）",
+    "Lisa Kudrow（丽莎·库卓）",
+    "Darren Goldstein（达伦·戈德斯坦）",
+    "罗斯·吉比"
+   ],
+   "category": "feature",
+   "comment": "歪果仁把老酒当水喝，不晕才怪...",
+   "cover": "covers/26413089/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26413089/01.webp",
+   "date": "2017-01-15",
+   "directors": [
+    "Tate Taylor（泰特·泰勒）"
+   ],
+   "douban_score": 6.5,
+   "genres": [
+    "剧情",
+    "悬疑",
+    "惊悚"
+   ],
+   "id": "26413089",
+   "missing": false,
+   "original_title": "The Girl on the Train",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 112,
+   "slug": "the-girl-on-the-train",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "火车上的女孩",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26413089/",
+   "writers": [
+    "艾琳·克雷斯达·威尔森",
+    "宝拉·霍金斯"
+   ],
+   "year": 2016
+  },
   {
    "casts": [
     "李铭顺",
@@ -9529,302 +9827,7 @@
     "丽兹·塔琪萝"
    ],
    "year": 2016
-  },
-  {
-   "casts": [
-    "Vin Diesel（范·迪塞尔）",
-    "Paul Walker（保罗·沃克）",
-    "Jason Statham（杰森·斯坦森）",
-    "Michelle Rodriguez（米歇尔·罗德里格兹）",
-    "Jordana Brewster（乔丹娜·布鲁斯特）",
-    "Tyrese Gibson（泰瑞斯·吉布森）",
-    "卢达克里斯",
-    "Dwayne Johnson（道恩·强森）",
-    "Lucas Black（卢卡斯·布莱克）",
-    "Kurt Russell（库尔特·拉塞尔）"
-   ],
-   "category": "feature",
-   "cover": "covers/23761370/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/23761370/01.webp",
-   "date": "2016-05-28",
-   "directors": [
-    "温子仁"
-   ],
-   "douban_score": 8.4,
-   "genres": [
-    "动作",
-    "犯罪"
-   ],
-   "id": "23761370",
-   "missing": false,
-   "original_title": "Furious 7",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "中国",
-    "日本"
-   ],
-   "runtime": 137,
-   "slug": "furious-7",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "速度与激情7",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/23761370/",
-   "writers": [
-    "克里斯·摩根",
-    "盖瑞·斯科特·汤普森"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "Vin Diesel（范·迪塞尔）",
-    "Paul Walker（保罗·沃克）",
-    "Michelle Rodriguez（米歇尔·罗德里格兹）",
-    "Jordana Brewster（乔丹娜·布鲁斯特）",
-    "Gal Gadot（盖尔·加朵）",
-    "John Ortiz（约翰·奥提兹）",
-    "拉兹·阿隆索",
-    "Shea Whigham（谢伊·惠格姆）",
-    "Liza Lapira（莉萨·拉皮拉）",
-    "姜成镐"
-   ],
-   "category": "feature",
-   "cover": "covers/2132930/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2132930/01.webp",
-   "date": "2016-05-28",
-   "directors": [
-    "林诣彬"
-   ],
-   "douban_score": 7.9,
-   "genres": [
-    "动作",
-    "犯罪"
-   ],
-   "id": "2132930",
-   "missing": false,
-   "original_title": "Fast & Furious",
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 107,
-   "slug": "fast-furious",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "速度与激情4",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/2132930/",
-   "writers": [
-    "克里斯·摩根",
-    "盖瑞·斯科特·汤普森"
-   ],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "Lucas Black（卢卡斯·布莱克）",
-    "Nathalie Kelley（纳塔莉·凯利）",
-    "姜成镐",
-    "Brian Tee（布莱恩·泰）",
-    "鲍沃",
-    "莱昂纳多·南",
-    "布莱恩·古德曼",
-    "千叶真一",
-    "扎切里·泰·布莱恩",
-    "北川景子"
-   ],
-   "category": "feature",
-   "cover": "covers/1652618/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1652618/01.webp",
-   "date": "2016-05-28",
-   "directors": [
-    "林诣彬"
-   ],
-   "douban_score": 7.1,
-   "genres": [
-    "动作",
-    "犯罪"
-   ],
-   "id": "1652618",
-   "missing": false,
-   "original_title": "The Fast and the Furious: Tokyo Drift",
-   "pending": false,
-   "rating": 1,
-   "regions": [
-    "美国",
-    "德国",
-    "日本"
-   ],
-   "runtime": 104,
-   "slug": "the-fast-and-the-furious-tokyo-drift",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "ENU"
-   ],
-   "title": "速度与激情3：东京漂移",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1652618/",
-   "writers": [
-    "克里斯·摩根"
-   ],
-   "year": 2006
-  },
-  {
-   "casts": [
-    "Alan Cumming（艾伦·卡明）",
-    "Garret Dillahunt（加瑞特·迪拉胡特）",
-    "Frances Fisher（弗兰西丝·费舍）",
-    "Gregg Henry（格雷格·亨利）",
-    "Jamie Anne Allman（杰米·安妮·奥尔曼）"
-   ],
-   "category": "feature",
-   "cover": "covers/6873747/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6873747/01.webp",
-   "date": "2016-05-22",
-   "directors": [
-    "Travis Fine（特拉维斯·费恩）"
-   ],
-   "douban_score": 8.0,
-   "genres": [
-    "剧情",
-    "同性"
-   ],
-   "id": "6873747",
-   "missing": false,
-   "original_title": "Any Day Now",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 97,
-   "slug": "any-day-now",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "爱若此时",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/6873747/",
-   "writers": [
-    "Travis Fine（特拉维斯·费恩）",
-    "乔治·阿瑟·布鲁姆"
-   ],
-   "year": 2012
-  },
-  {
-   "casts": [
-    "铃木亮平",
-    "永野芽郁",
-    "坂口健太郎",
-    "森高爱",
-    "高桥春织",
-    "恒松祐里",
-    "伊藤健太郎",
-    "小松直树",
-    "中尾明庆",
-    "高田里穗"
-   ],
-   "category": "feature",
-   "cover": "covers/26386691/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26386691/01.webp",
-   "date": "2016-05-22",
-   "directors": [
-    "河合勇人"
-   ],
-   "douban_score": 7.4,
-   "genres": [
-    "喜剧"
-   ],
-   "id": "26386691",
-   "missing": false,
-   "original_title": "俺物語!!",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 105,
-   "slug": "ore-monogatari",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "Animation"
-   ],
-   "title": "俺物语",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26386691/",
-   "writers": [
-    "野木亚纪子"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "Nikolaj Coster-Waldau（尼古拉·科斯特-瓦尔道）",
-    "Brenton Thwaites（布伦顿·思韦茨）",
-    "Gerard Butler（杰拉德·巴特勒）",
-    "Chadwick Boseman（查德维克·博斯曼）",
-    "Elodie Yung（艾洛蒂·袁）",
-    "考特尼·伊顿",
-    "Rufus Sewell（卢夫斯·塞维尔）",
-    "Geoffrey Rush（杰弗里·拉什）",
-    "布莱恩·布朗",
-    "Rachael Blake（瑞切尔·布莱克）"
-   ],
-   "category": "feature",
-   "comment": "大魔王多死於不補刀...",
-   "cover": "covers/26662345/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26662345/01.webp",
-   "date": "2016-05-21",
-   "directors": [
-    "Alex Proyas（亚历克斯·普罗亚斯）"
-   ],
-   "douban_score": 6.6,
-   "genres": [
-    "动作",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "26662345",
-   "missing": false,
-   "original_title": "Gods of Egypt",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "澳大利亚"
-   ],
-   "runtime": 127,
-   "slug": "gods-of-egypt",
-   "status": "collect",
-   "tags": [
-    "ENU",
-    "Movie"
-   ],
-   "title": "神战：权力之眼",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26662345/",
-   "writers": [
-    "马特·萨兹马",
-    "伯克·沙普利斯"
-   ],
-   "year": 2016
   }
  ],
- "last_date": "2016-05-21"
+ "last_date": "2016-05-28"
 }

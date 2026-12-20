@@ -1,7 +1,282 @@
 {
  "count": 200,
- "first_date": "2015-10-04",
+ "first_date": "2015-10-06",
  "items": [
+  {
+   "casts": [
+    "北野武",
+    "关口雄介",
+    "岸本加世子",
+    "吉行和子",
+    "细川典江",
+    "大家由祐子",
+    "磨赤儿",
+    "铃木忠幸",
+    "井手博士",
+    "今村鼠"
+   ],
+   "category": "feature",
+   "comment": "配乐好棒...看了结尾的字幕，久石让！",
+   "cover": "covers/1293359/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1293359/01.webp",
+   "date": "2015-10-06",
+   "directors": [
+    "北野武"
+   ],
+   "douban_score": 8.9,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "id": "1293359",
+   "missing": false,
+   "original_title": "菊次郎の夏",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 121,
+   "slug": "kikujiro-no-natsu",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "菊次郎的夏天",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1293359/",
+   "writers": [
+    "北野武"
+   ],
+   "year": 1999
+  },
+  {
+   "casts": [
+    "Antonio Banderas（安东尼奥·班德拉斯）",
+    "Eric Bauza（艾瑞克·鲍扎）",
+    "Tim Conway（蒂姆·康威）",
+    "Eddie Deezen（埃迪·狄森）",
+    "罗伯·鲍森",
+    "凯文·迈克尔·理查德森",
+    "艾普尔·斯图瓦特",
+    "克里·萨莫",
+    "Billy West（比利·维斯特）",
+    "卡洛斯·阿拉斯拉奇"
+   ],
+   "category": "anime",
+   "cover": "covers/11808948/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/11808948/01.webp",
+   "date": "2015-10-06",
+   "directors": [
+    "Paul Tibbitt（保罗·提比特）",
+    "Mike Mitchell（迈克·米切尔）"
+   ],
+   "douban_score": 7.7,
+   "genres": [
+    "喜剧",
+    "动画",
+    "冒险"
+   ],
+   "id": "11808948",
+   "missing": false,
+   "original_title": "The SpongeBob Movie: Sponge Out of Water",
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 93,
+   "slug": "the-spongebob-movie-sponge-out-of-water",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "海绵宝宝",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/11808948/",
+   "writers": [
+    "格伦·伯杰",
+    "乔纳森·阿里斯",
+    "史蒂芬·海伦伯格"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "郑拓疆",
+    "戴安娜",
+    "张宇"
+   ],
+   "category": "feature",
+   "cover": "covers/26582799/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26582799/01.webp",
+   "date": "2015-10-05",
+   "directors": [
+    "带路"
+   ],
+   "douban_score": 5.4,
+   "genres": [
+    "爱情"
+   ],
+   "id": "26582799",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 80,
+   "slug": "my-wife-is-not-an-adult",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS"
+   ],
+   "title": "我的老婆未成年",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26582799/",
+   "writers": [
+    "带路"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "Sandra Bullock（桑德拉·布洛克）",
+    "Jon Hamm（乔恩·哈姆）",
+    "Michael Keaton（迈克尔·基顿）",
+    "Allison Janney（艾莉森·珍妮）",
+    "Steve Coogan（史蒂夫·库根）",
+    "Jennifer Saunders（珍妮弗·桑德斯）",
+    "Geoffrey Rush（杰弗里·拉什）",
+    "Steve Carell（史蒂夫·卡瑞尔）",
+    "Pierre Coffin（皮埃尔·柯芬）",
+    "凯蒂·米克松"
+   ],
+   "category": "anime",
+   "cover": "covers/11624706/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/11624706/01.webp",
+   "date": "2015-10-05",
+   "directors": [
+    "Kyle Balda（凯尔·巴尔达）",
+    "Pierre Coffin（皮埃尔·柯芬）"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "喜剧",
+    "动画"
+   ],
+   "id": "11624706",
+   "missing": false,
+   "original_title": "Minions",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 91,
+   "slug": "minions",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "小黄人大眼萌",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/11624706/",
+   "writers": [
+    "布莱恩·林奇"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "新垣结衣"
+   ],
+   "category": "documentary",
+   "cover": "covers/26387746/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26387746/01.webp",
+   "date": "2015-10-04",
+   "directors": [
+    "NHK"
+   ],
+   "douban_score": 8.7,
+   "episodes": 3,
+   "genres": [
+    "纪录片"
+   ],
+   "id": "26387746",
+   "missing": false,
+   "original_title": "生命大躍進",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 54,
+   "slug": "seimeidaiyakushin",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "生命大跃进",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/26387746/",
+   "writers": [
+    "NHK"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "梁洛施",
+    "黄秋生",
+    "田朴珺",
+    "贾晓晨",
+    "曾国祥",
+    "何超仪",
+    "詹瑞文",
+    "余文乐"
+   ],
+   "category": "feature",
+   "cover": "covers/1468155/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1468155/01.webp",
+   "date": "2015-10-04",
+   "directors": [
+    "彭浩翔"
+   ],
+   "douban_score": 7.6,
+   "genres": [
+    "剧情"
+   ],
+   "id": "1468155",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "香港"
+   ],
+   "runtime": 91,
+   "slug": "isabella",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS"
+   ],
+   "title": "伊莎贝拉",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1468155/",
+   "writers": [
+    "彭浩翔",
+    "彭秀慧",
+    "曾国祥",
+    "尹志文"
+   ],
+   "year": 2006
+  },
   {
    "casts": [
     "周润发",
@@ -9429,325 +9704,7 @@
     "户田山雅司"
    ],
    "year": 2006
-  },
-  {
-   "casts": [
-    "中井贵一",
-    "山本耕史",
-    "柏原崇",
-    "稻森泉",
-    "奥菜惠",
-    "冈元夕纪子",
-    "武田真治",
-    "森田一义",
-    "矢田亚希子",
-    "铃木一真"
-   ],
-   "category": "feature",
-   "cover": "covers/1305388/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1305388/01.webp",
-   "date": "2015-04-19",
-   "directors": [
-    "星护",
-    "铃木雅之",
-    "落合正幸"
-   ],
-   "douban_score": 8.3,
-   "genres": [
-    "喜剧",
-    "爱情",
-    "恐怖",
-    "奇幻"
-   ],
-   "id": "1305388",
-   "missing": false,
-   "original_title": "世にも奇妙な物語 映画の特別編",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 126,
-   "slug": "douban-1305388",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "世界奇妙物语 电影特别篇",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1305388/",
-   "writers": [
-    "相泽友子",
-    "君塚良一"
-   ],
-   "year": 2000
-  },
-  {
-   "casts": [
-    "Aamir Khan（阿米尔·汗）",
-    "Anushka Sharma（安努舒卡·莎玛）",
-    "Sanjay Dutt（桑杰·达特）",
-    "Boman Irani（博曼·伊拉尼）",
-    "Saurabh Shukla（沙鲁巴·舒克拉）",
-    "苏尚特·辛格·拉吉普特",
-    "帕里卡沙特.萨赫尼",
-    "阿马尔迪普·杰哈",
-    "瑞玛·德纳斯",
-    "迪伦德拉·德维韦迪"
-   ],
-   "category": "feature",
-   "comment": "来自星星的云备胎...",
-   "cover": "covers/10741643/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10741643/01.webp",
-   "date": "2015-04-17",
-   "directors": [
-    "Rajkumar Hirani（拉吉库马尔·希拉尼）"
-   ],
-   "douban_score": 8.4,
-   "genres": [
-    "喜剧",
-    "奇幻"
-   ],
-   "id": "10741643",
-   "missing": false,
-   "original_title": "PK",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "印度"
-   ],
-   "runtime": 139,
-   "slug": "peekay",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "other_lang"
-   ],
-   "title": "我的个神啊",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/10741643/",
-   "writers": [
-    "Rajkumar Hirani（拉吉库马尔·希拉尼）",
-    "阿希贾特·乔希"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "大东骏介",
-    "小林凉子",
-    "稻川实代子",
-    "高桥爱",
-    "古馆宽治",
-    "落合扶树",
-    "清野菜名",
-    "中村友理",
-    "前野朋哉",
-    "市川由衣"
-   ],
-   "category": "series",
-   "comment": "好搞笑...",
-   "cover": "covers/26287879/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26287879/01.webp",
-   "date": "2015-04-16",
-   "directors": [
-    "藤村享平",
-    "森义隆",
-    "大九明子"
-   ],
-   "douban_score": 7.4,
-   "episodes": 5,
-   "genres": [
-    "喜剧",
-    "爱情"
-   ],
-   "id": "26287879",
-   "missing": false,
-   "original_title": "ああ、ラブホテル",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 25,
-   "slug": "oh-love-hotel",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "情侣酒店",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/26287879/",
-   "writers": [
-    "藤村享平",
-    "一雫ライオン",
-    "大九明子"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "吉永小百合",
-    "阿部宽",
-    "竹内结子",
-    "笑福亭鹤瓶",
-    "笹野高史",
-    "小池荣子",
-    "井浦新",
-    "中原丈雄",
-    "石桥莲司",
-    "米仓齐加年"
-   ],
-   "category": "feature",
-   "cover": "covers/25795311/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25795311/01.webp",
-   "date": "2015-04-14",
-   "directors": [
-    "成岛出"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "剧情"
-   ],
-   "id": "25795311",
-   "missing": false,
-   "original_title": "ふしぎな岬の物語",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 117,
-   "slug": "fushigi-na-misaki-no-monogatari",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "不可思议的海岸物语",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/25795311/",
-   "writers": [
-    "森沢明夫"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "阿部宽",
-    "北村有起哉",
-    "稻垣吾郎",
-    "手塚通",
-    "前田敦子",
-    "田中圭",
-    "渡边真起子",
-    "铃木梨央",
-    "袴田吉彦",
-    "雾岛丽香"
-   ],
-   "category": "feature",
-   "cover": "covers/26340323/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26340323/01.webp",
-   "date": "2015-04-13",
-   "directors": [
-    "木下高男",
-    "城宝秀则",
-    "植田泰史",
-    "松木创",
-    "河野圭太"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "悬疑",
-    "恐怖"
-   ],
-   "id": "26340323",
-   "missing": false,
-   "original_title": "世にも奇妙な物語 25周年スペシャル・春～人気マンガ家競演編～",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 100,
-   "slug": "2015sp",
-   "status": "collect",
-   "tags": [
-    "SP",
-    "Movie",
-    "JPN"
-   ],
-   "title": "世界奇妙物语 25周年春季特别篇 人气漫画家竞演篇",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26340323/",
-   "writers": [
-    "神森万里江",
-    "ふじきみつ彦",
-    "高山直也",
-    "田边满"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "姜文",
-    "葛优",
-    "周韵",
-    "舒淇",
-    "文章",
-    "王志文",
-    "洪晃",
-    "刘利年",
-    "那英",
-    "刘索拉"
-   ],
-   "category": "feature",
-   "cover": "covers/6126442/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6126442/01.webp",
-   "date": "2015-04-12",
-   "directors": [
-    "姜文"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "动作"
-   ],
-   "id": "6126442",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国",
-    "美国",
-    "香港"
-   ],
-   "runtime": 140,
-   "slug": "gone-with-the-bullets",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "一步之遥",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/6126442/",
-   "writers": [
-    "姜文",
-    "郭俊立",
-    "王朔",
-    "廖一梅",
-    "述平",
-    "云飞",
-    "孙悦",
-    "孙睿",
-    "于勇敢"
-   ],
-   "year": 2014
   }
  ],
- "last_date": "2015-04-12"
+ "last_date": "2015-04-21"
 }

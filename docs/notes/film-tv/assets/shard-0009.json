@@ -1,7 +1,289 @@
 {
  "count": 200,
- "first_date": "2017-12-02",
+ "first_date": "2017-12-09",
  "items": [
+  {
+   "casts": [
+    "Ben Whishaw（本·卫肖）",
+    "Hugh Grant（休·格兰特）",
+    "Hugh Bonneville（休·博纳维尔）",
+    "Sally Hawkins（莎莉·霍金斯）",
+    "Samuel Joslin（萨缪尔·乔斯林）",
+    "马德琳·哈里斯",
+    "Julie Walters（朱丽·沃特斯）",
+    "Brendan Gleeson（布莱丹·格里森）",
+    "Jim Broadbent（吉姆·布劳德本特）",
+    "Imelda Staunton（艾美达·斯丹顿）"
+   ],
+   "category": "anime",
+   "comment": "英国监狱管理这么人性化",
+   "cover": "covers/26340419/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26340419/01.webp",
+   "date": "2017-12-09",
+   "directors": [
+    "Paul King（保罗·金）"
+   ],
+   "douban_score": 8.0,
+   "genres": [
+    "喜剧",
+    "动画",
+    "家庭"
+   ],
+   "id": "26340419",
+   "missing": false,
+   "original_title": "Paddington 2",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "英国",
+    "法国",
+    "美国"
+   ],
+   "runtime": 103,
+   "slug": "paddington-2",
+   "status": "collect",
+   "tags": [],
+   "title": "帕丁顿熊2",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26340419/",
+   "writers": [
+    "Paul King（保罗·金）",
+    "西蒙·法纳比",
+    "迈克尔·邦德"
+   ],
+   "year": 2017
+  },
+  {
+   "casts": [
+    "高斗心",
+    "金成畇",
+    "柳善",
+    "朴哲民",
+    "金姬贞",
+    "申世景"
+   ],
+   "category": "feature",
+   "cover": "covers/27054071/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27054071/01.webp",
+   "date": "2017-12-07",
+   "directors": [
+    "曹英俊"
+   ],
+   "douban_score": 7.7,
+   "genres": [
+    "剧情"
+   ],
+   "id": "27054071",
+   "missing": false,
+   "original_title": "채비",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 114,
+   "slug": "the-preparation",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "KOR"
+   ],
+   "title": "准备",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/27054071/",
+   "writers": [
+    "曹英俊"
+   ],
+   "year": 2017
+  },
+  {
+   "casts": [
+    "桥本爱",
+    "永野芽郁",
+    "染谷将太",
+    "石桥静河",
+    "森冈龙",
+    "佐野史郎",
+    "柾木玲弥",
+    "长尾宁音",
+    "黑田大辅",
+    "齐藤阳一郎"
+   ],
+   "category": "feature",
+   "cover": "covers/26765233/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26765233/01.webp",
+   "date": "2017-12-07",
+   "directors": [
+    "濑田夏希"
+   ],
+   "douban_score": 6.8,
+   "genres": [
+    "剧情",
+    "音乐"
+   ],
+   "id": "26765233",
+   "missing": false,
+   "original_title": "PARKS パークス",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 118,
+   "slug": "parks",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "井之头恩赐公园",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26765233/",
+   "writers": [
+    "濑田夏希"
+   ],
+   "year": 2017
+  },
+  {
+   "casts": [
+    "Winona Ryder（薇诺娜·瑞德）",
+    "Ellen Burstyn（艾伦·伯斯汀）",
+    "Anne Bancroft（安妮·班克罗夫特）",
+    "Jean Simmons（简·西蒙斯）"
+   ],
+   "category": "feature",
+   "comment": "95 年时的 Winona Ryder ...",
+   "cover": "covers/1293549/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1293549/01.webp",
+   "date": "2017-12-07",
+   "directors": [
+    "Jocelyn Moorhouse（乔瑟琳·穆尔豪斯）"
+   ],
+   "douban_score": 7.7,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "爱情"
+   ],
+   "id": "1293549",
+   "missing": false,
+   "original_title": "How to Make an American Quilt",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 109,
+   "slug": "how-to-make-an-american-quilt",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "恋爱编织梦",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1293549/",
+   "writers": [
+    "简·安德森"
+   ],
+   "year": 1995
+  },
+  {
+   "casts": [
+    "张艾嘉",
+    "田壮壮",
+    "郎月婷",
+    "宋宁峰",
+    "吴彦姝",
+    "耿乐",
+    "谭维维",
+    "刘若英",
+    "王志文",
+    "李雪健"
+   ],
+   "category": "feature",
+   "cover": "covers/26773744/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26773744/01.webp",
+   "date": "2017-12-06",
+   "directors": [
+    "张艾嘉"
+   ],
+   "douban_score": 8.3,
+   "genres": [
+    "剧情",
+    "爱情",
+    "家庭"
+   ],
+   "id": "26773744",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国",
+    "台湾"
+   ],
+   "runtime": 120,
+   "slug": "love-education",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "相爱相亲",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26773744/",
+   "writers": [
+    "张艾嘉",
+    "游晓颖"
+   ],
+   "year": 2017
+  },
+  {
+   "casts": [
+    "Jennifer Lawrence（詹妮弗·劳伦斯）",
+    "Javier Bardem（哈维尔·巴登）",
+    "Ed Harris（艾德·哈里斯）",
+    "Michelle Pfeiffer（米歇尔·菲佛）",
+    "Brian Gleeson（布莱恩·格里森）",
+    "Domhnall Gleeson（多姆纳尔·格里森）",
+    "Jovan Adepo（约万·艾德坡）",
+    "阿曼达·赵",
+    "帕特丽夏·萨默塞特",
+    "埃里克·戴维斯"
+   ],
+   "category": "feature",
+   "cover": "covers/26648284/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26648284/01.webp",
+   "date": "2017-12-06",
+   "directors": [
+    "Darren Aronofsky（达伦·阿伦诺夫斯基）"
+   ],
+   "douban_score": 6.6,
+   "genres": [
+    "剧情",
+    "悬疑",
+    "恐怖"
+   ],
+   "id": "26648284",
+   "missing": false,
+   "original_title": "Mother!",
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 121,
+   "slug": "mother",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "母亲！",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26648284/",
+   "writers": [
+    "Darren Aronofsky（达伦·阿伦诺夫斯基）"
+   ],
+   "year": 2017
+  },
   {
    "casts": [
     "千眼美子",
@@ -9553,305 +9835,7 @@
     "毛弘镇"
    ],
    "year": 2016
-  },
-  {
-   "casts": [
-    "堺雅人",
-    "大泉洋",
-    "长泽雅美",
-    "草刈正雄",
-    "高畑淳子",
-    "木村佳乃",
-    "草笛光子",
-    "黑木华",
-    "藤本隆宏",
-    "中原丈雄"
-   ],
-   "category": "series",
-   "comment": "太阁绿帽传...",
-   "cover": "covers/25884841/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25884841/01.webp",
-   "date": "2017-01-27",
-   "directors": [
-    "木村隆文"
-   ],
-   "douban_score": 8.7,
-   "episodes": 50,
-   "genres": [
-    "剧情",
-    "历史",
-    "古装"
-   ],
-   "id": "25884841",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 44,
-   "slug": "sanadamaru",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "真田丸",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/25884841/",
-   "writers": [
-    "三谷幸喜"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Clayne Crawford（克莱恩·克劳福德）",
-    "Emily Mortimer（艾米莉·莫迪默）",
-    "James Badge Dale（詹姆斯·贝吉·戴尔）",
-    "Max Martini（马克斯·马蒂尼）",
-    "Bruce Greenwood（布鲁斯·格林伍德）",
-    "瑞安·罗宾斯",
-    "乌苏拉·帕克",
-    "科里·哈德里克",
-    "冈萨洛·门内德斯",
-    "吉米·耶肯博拉"
-   ],
-   "category": "feature",
-   "cover": "covers/20514871/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/20514871/01.webp",
-   "date": "2017-01-27",
-   "directors": [
-    "Nic Mathieu（尼克·马蒂厄）"
-   ],
-   "douban_score": 7.3,
-   "genres": [
-    "动作",
-    "科幻",
-    "战争"
-   ],
-   "id": "20514871",
-   "missing": false,
-   "original_title": "Spectral",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 107,
-   "slug": "spectral",
-   "status": "collect",
-   "tags": [
-    "Sci-Fi",
-    "Movie",
-    "ENU"
-   ],
-   "title": "幽冥",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/20514871/",
-   "writers": [
-    "伊恩·弗里德",
-    "Nic Mathieu（尼克·马蒂厄）",
-    "乔治·诺非"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Amy Adams（艾米·亚当斯）",
-    "Jeremy Renner（杰瑞米·雷纳）",
-    "Forest Whitaker（福里斯特·惠特克）",
-    "Michael Stuhlbarg（迈克尔·斯图巴）",
-    "马泰",
-    "马克·奥布莱恩",
-    "乔·柯布登",
-    "派特·凯利",
-    "娜塔莉·希波蒂",
-    "阮朴生"
-   ],
-   "category": "feature",
-   "comment": "就说 “未来视” 都很痛苦(;_;",
-   "cover": "covers/21324900/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/21324900/01.webp",
-   "date": "2017-01-26",
-   "directors": [
-    "Denis Villeneuve（丹尼斯·维伦纽瓦）"
-   ],
-   "douban_score": 7.8,
-   "genres": [
-    "剧情",
-    "科幻"
-   ],
-   "id": "21324900",
-   "missing": false,
-   "original_title": "Arrival",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国",
-    "加拿大"
-   ],
-   "runtime": 116,
-   "slug": "arrival",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "降临",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/21324900/",
-   "writers": [
-    "埃里克·海瑟尔",
-    "姜峯楠"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "范冰冰",
-    "郭涛",
-    "大鹏",
-    "张嘉益",
-    "于和伟",
-    "张译",
-    "李宗翰",
-    "赵立新",
-    "田小洁",
-    "范伟"
-   ],
-   "category": "feature",
-   "comment": "屏幕比较有特色...村、县里的镜头用了圆形幕，北京的镜头用了正方幕...最后一段用了正常的宽幕...不多见...",
-   "cover": "covers/26630781/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26630781/01.webp",
-   "date": "2017-01-24",
-   "directors": [
-    "冯小刚"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "26630781",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 140,
-   "slug": "i-am-not-madame-bovary",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "我不是潘金莲",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26630781/",
-   "writers": [
-    "刘震云"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Jennifer Lawrence（詹妮弗·劳伦斯）",
-    "Chris Pratt（克里斯·帕拉特）",
-    "Michael Sheen（麦克·辛）",
-    "Laurence Fishburne（劳伦斯·菲什伯恩）",
-    "Andy Garcia（安迪·加西亚）",
-    "因德尔·库马尔",
-    "奥罗拉·佩里诺"
-   ],
-   "category": "feature",
-   "comment": "容错系统太重要了！",
-   "cover": "covers/3434070/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3434070/01.webp",
-   "date": "2017-01-21",
-   "directors": [
-    "Morten Tyldum（莫滕·泰杜姆）"
-   ],
-   "douban_score": 6.9,
-   "genres": [
-    "科幻",
-    "冒险"
-   ],
-   "id": "3434070",
-   "missing": false,
-   "original_title": "Passengers",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 116,
-   "slug": "passengers",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Sci-Fi",
-    "ENU"
-   ],
-   "title": "太空旅客",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3434070/",
-   "writers": [
-    "乔·斯派茨"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Emily Blunt（艾米莉·布朗特）",
-    "Luke Evans（路克·伊凡斯）",
-    "Haley Bennett（海莉·贝内特）",
-    "Rebecca Ferguson（丽贝卡·弗格森）",
-    "Justin Theroux（贾斯汀·塞洛克斯）",
-    "埃德加·拉米雷兹",
-    "Allison Janney（艾莉森·珍妮）",
-    "Lisa Kudrow（丽莎·库卓）",
-    "Darren Goldstein（达伦·戈德斯坦）",
-    "罗斯·吉比"
-   ],
-   "category": "feature",
-   "comment": "歪果仁把老酒当水喝，不晕才怪...",
-   "cover": "covers/26413089/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26413089/01.webp",
-   "date": "2017-01-15",
-   "directors": [
-    "Tate Taylor（泰特·泰勒）"
-   ],
-   "douban_score": 6.5,
-   "genres": [
-    "剧情",
-    "悬疑",
-    "惊悚"
-   ],
-   "id": "26413089",
-   "missing": false,
-   "original_title": "The Girl on the Train",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 112,
-   "slug": "the-girl-on-the-train",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "火车上的女孩",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26413089/",
-   "writers": [
-    "艾琳·克雷斯达·威尔森",
-    "宝拉·霍金斯"
-   ],
-   "year": 2016
   }
  ],
- "last_date": "2017-01-15"
+ "last_date": "2017-01-27"
 }

@@ -1,7 +1,282 @@
 {
  "count": 200,
- "first_date": "2019-03-02",
+ "first_date": "2019-03-03",
  "items": [
+  {
+   "casts": [
+    "Mashama Bailey（马什马·贝利）",
+    "Asma Khan（阿斯玛·坎）"
+   ],
+   "category": "documentary",
+   "comment": "一个 Chef 就是一个架构，一桌菜多少磨练。",
+   "cover": "covers/30459044/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30459044/01.webp",
+   "date": "2019-03-03",
+   "directors": [
+    "Abigail Fuller（阿比盖尔·福勒）",
+    "Clay Jeter（克雷·杰特）"
+   ],
+   "douban_score": 8.5,
+   "episodes": 4,
+   "genres": [
+    "纪录片"
+   ],
+   "id": "30459044",
+   "missing": false,
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 50,
+   "slug": "chef-s-table-season-6",
+   "status": "collect",
+   "tags": [],
+   "title": "主厨的餐桌 第六季 Chef's Table Season 6",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/30459044/",
+   "writers": [],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "小野大辅",
+    "市道真央",
+    "西村和泉",
+    "早见沙织",
+    "池田秀一",
+    "津嘉山正种",
+    "小野坂昌也",
+    "津田健次郎",
+    "小川辉晃",
+    "吉田尚令"
+   ],
+   "category": "anime",
+   "comment": "滑头鬼。陆生少主?",
+   "cover": "covers/26666177/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26666177/01.webp",
+   "date": "2019-03-03",
+   "directors": [
+    "佐藤敬一",
+    "川村泰"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "动作",
+    "科幻",
+    "动画"
+   ],
+   "id": "26666177",
+   "missing": false,
+   "original_title": "GANTZ:O",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 96,
+   "slug": "gantz-o",
+   "status": "collect",
+   "tags": [],
+   "title": "杀戮都市：O",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26666177/",
+   "writers": [
+    "黑岩勉"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Keanu Reeves（基努·里维斯）",
+    "Alice Eve（爱丽丝·伊芙）",
+    "Emily Alyn Lind（艾米丽·阿琳·林德）",
+    "Thomas Middleditch（托马斯·米德蒂奇）",
+    "Emjay Anthony（恩杰伊·安东尼）",
+    "John Ortiz（约翰·奥提兹）",
+    "尼亚切·海邓迪",
+    "艾莉亚·莱蕊克·勒布",
+    "艾梅柏·里维拉",
+    "艾梅柏·汤森"
+   ],
+   "category": "feature",
+   "cover": "covers/26219713/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26219713/01.webp",
+   "date": "2019-03-03",
+   "directors": [
+    "Jeffrey Nachmanoff（杰弗里·纳赫马诺夫）"
+   ],
+   "douban_score": 6.0,
+   "genres": [
+    "科幻",
+    "悬疑",
+    "犯罪"
+   ],
+   "id": "26219713",
+   "missing": false,
+   "original_title": "Replicas",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "英国",
+    "中国",
+    "波多黎各",
+    "美国"
+   ],
+   "runtime": 107,
+   "slug": "replicas",
+   "status": "collect",
+   "tags": [],
+   "title": "克隆人",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26219713/",
+   "writers": [
+    "查德·圣·约翰",
+    "史蒂芬·哈梅尔"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "Brie Larson（布丽·拉尔森）",
+    "Emilia Clarke（艾米莉亚·克拉克）",
+    "Bradley Cooper（布莱德利·库珀）",
+    "Jason Momoa（杰森·莫玛）",
+    "Lady Gaga",
+    "Tessa Thompson（泰莎·汤普森）",
+    "James McAvoy（詹姆斯·麦卡沃伊）",
+    "Michael B. Jordan（迈克尔·B·乔丹）",
+    "Danai Gurira（丹娜·奎里拉）",
+    "Charlize Theron（查理兹·塞隆）"
+   ],
+   "category": "variety",
+   "cover": "covers/30395844/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30395844/01.webp",
+   "date": "2019-03-02",
+   "directors": [
+    "Glenn Weiss（格伦·维斯）"
+   ],
+   "douban_score": 5.5,
+   "genres": [
+    "真人秀"
+   ],
+   "id": "30395844",
+   "missing": false,
+   "original_title": "The 91st Annual Academy Awards",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 156,
+   "slug": "the-91st-annual-academy-awards",
+   "status": "collect",
+   "tags": [],
+   "title": "第91届奥斯卡颁奖典礼",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30395844/",
+   "writers": [
+    "迈克·里斯",
+    "马特·罗伯茨",
+    "贝丝·谢尔曼"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "潘粤明",
+    "高伟光",
+    "辛芷蕾",
+    "曹卫宇",
+    "盛少",
+    "阿丽亚",
+    "张承",
+    "姜宝成",
+    "桑茗胜",
+    "莫涂弘哲"
+   ],
+   "category": "series",
+   "cover": "covers/27202985/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27202985/01.webp",
+   "date": "2019-03-02",
+   "directors": [
+    "费振翔"
+   ],
+   "douban_score": 7.1,
+   "episodes": 21,
+   "genres": [
+    "剧情",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "27202985",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 35,
+   "slug": "candle-in-the-tomb-the-wrath-of-time",
+   "status": "collect",
+   "tags": [],
+   "title": "怒晴湘西",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/27202985/",
+   "writers": [
+    "刘安琪",
+    "沈娟",
+    "葛瑞",
+    "天下霸唱"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "Mark Wahlberg（马克·沃尔伯格）",
+    "Rose Byrne（萝丝·拜恩）",
+    "Isabela Merced（伊莎贝拉·莫塞德）",
+    "Gustavo Quiroz（古斯塔夫·奇洛兹）",
+    "Julianna Gamiz（朱莉安娜·甘米兹）",
+    "Octavia Spencer（奥克塔维亚·斯宾瑟）",
+    "泰格·诺塔洛",
+    "汤姆·赛格拉",
+    "艾琳·瑞秋",
+    "布瑞特·伦茨勒"
+   ],
+   "category": "feature",
+   "cover": "covers/27150284/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27150284/01.webp",
+   "date": "2019-03-02",
+   "directors": [
+    "Sean Anders（西恩·安德斯）"
+   ],
+   "douban_score": 7.5,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "id": "27150284",
+   "missing": false,
+   "original_title": "Instant Family",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 118,
+   "slug": "instant-family",
+   "status": "collect",
+   "tags": [],
+   "title": "速成家庭",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/27150284/",
+   "writers": [
+    "Sean Anders（西恩·安德斯）",
+    "John Morris（约翰·莫里斯）"
+   ],
+   "year": 2018
+  },
   {
    "casts": [
     "Viggo Mortensen（维果·莫腾森）",
@@ -8925,273 +9200,7 @@
     "阿相久美子"
    ],
    "year": 2018
-  },
-  {
-   "casts": [
-    "松下奈绪",
-    "古田新太",
-    "田中哲司",
-    "要润",
-    "藤井美菜",
-    "野间口彻",
-    "池田铁洋",
-    "柳原晴郎",
-    "石丸谦二郎",
-    "真野响子"
-   ],
-   "category": "series",
-   "cover": "covers/26309935/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26309935/01.webp",
-   "date": "2018-05-19",
-   "directors": [
-    "三木孝浩"
-   ],
-   "douban_score": 8.4,
-   "episodes": 5,
-   "genres": [
-    "剧情",
-    "悬疑"
-   ],
-   "id": "26309935",
-   "missing": false,
-   "original_title": "闇の伴走者",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 52,
-   "slug": "yami-no-bansosha",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "暗之伴走者",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/26309935/",
-   "writers": [
-    "阿相久美子"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "Emily Blunt（艾米莉·布朗特）",
-    "John Krasinski（约翰·卡拉辛斯基）",
-    "Millicent Simmonds（米利森特·西蒙兹）",
-    "Noah Jupe（诺亚·尤佩）",
-    "Cade Woodward（凯德·伍德沃德）",
-    "里昂·拉瑟姆",
-    "桃乐丝·麦卡锡"
-   ],
-   "category": "feature",
-   "comment": "为啥还有空生小孩啊...还有个没看懂的，为啥荒了这么久，也没交电费，还一直有电啊...这片音效很关键，建议去影院看",
-   "cover": "covers/26997663/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26997663/01.webp",
-   "date": "2018-05-18",
-   "directors": [
-    "John Krasinski（约翰·卡拉辛斯基）"
-   ],
-   "douban_score": 6.3,
-   "genres": [
-    "惊悚",
-    "恐怖"
-   ],
-   "id": "26997663",
-   "missing": false,
-   "original_title": "A Quiet Place",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 90,
-   "slug": "a-quiet-place",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "寂静之地",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26997663/",
-   "writers": [
-    "Bryan Woods（布莱恩·伍兹）",
-    "Scott Beck（斯科特·贝克）",
-    "John Krasinski（约翰·卡拉辛斯基）"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "伊藤节生",
-    "樱井孝宏",
-    "大塚明夫",
-    "入野自由"
-   ],
-   "category": "anime",
-   "comment": "听师匠出了一集牛皮...第二季和真人版将会陆续出现",
-   "cover": "covers/27186354/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27186354/01.webp",
-   "date": "2018-05-17",
-   "directors": [
-    "立川让"
-   ],
-   "douban_score": 8.9,
-   "genres": [
-    "动画",
-    "奇幻"
-   ],
-   "id": "27186354",
-   "missing": false,
-   "original_title": "モブサイコ100 REIGEN ～知られざる奇跡の霊能力者～",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 60,
-   "slug": "100-reigen",
-   "status": "collect",
-   "tags": [
-    "OVA"
-   ],
-   "title": "灵能百分百 REIGEN",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/27186354/",
-   "writers": [
-    "濑古浩司"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [],
-   "category": "documentary",
-   "cover": "covers/4275559/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4275559/01.webp",
-   "date": "2018-05-16",
-   "directors": [
-    "蓝冰"
-   ],
-   "douban_score": 8.2,
-   "episodes": 9,
-   "genres": [
-    "纪录片"
-   ],
-   "id": "4275559",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 37,
-   "slug": "taoism-and-wudang-mountains",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "问道武当",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/4275559/",
-   "writers": [],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "三浦春马",
-    "白石麻衣"
-   ],
-   "category": "feature",
-   "comment": "仓科那个故事不行，其他不错",
-   "cover": "covers/30196755/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30196755/01.webp",
-   "date": "2018-05-13",
-   "directors": [
-    "植田泰史"
-   ],
-   "douban_score": 7.5,
-   "genres": [
-    "科幻",
-    "悬疑",
-    "惊悚",
-    "恐怖"
-   ],
-   "id": "30196755",
-   "missing": false,
-   "original_title": "世にも奇妙な物語 ’18春の特別編",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 106,
-   "slug": "douban-30196755",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "世界奇妙物语 2018年春季特别篇",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30196755/",
-   "writers": [
-    "安江 渡"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "Robert Downey Jr.（小罗伯特·唐尼）",
-    "Chris Evans（克里斯·埃文斯）",
-    "Chris Hemsworth（克里斯·海姆斯沃斯）",
-    "Scarlett Johansson（斯嘉丽·约翰逊）",
-    "Mark Ruffalo（马克·鲁法洛）",
-    "Josh Brolin（乔什·布洛林）",
-    "Benedict Cumberbatch（本尼迪克特·康伯巴奇）",
-    "Tom Holland（汤姆·霍兰德）",
-    "Chris Pratt（克里斯·帕拉特）",
-    "Zoe Saldana（佐伊·索尔达娜）"
-   ],
-   "category": "feature",
-   "comment": "真是热闹...说个有趣的：上字幕后，工作的阿姨说字幕很长，可以帮我们快进到彩蛋，半数人同意后，啪一个响指，快进到彩蛋附近了...还是第一次遇到这种操作",
-   "cover": "covers/24773958/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/24773958/01.webp",
-   "date": "2018-05-11",
-   "directors": [
-    "Anthony Russo（安东尼·罗素）",
-    "Joe Russo（乔·罗素）"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "动作",
-    "科幻",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "24773958",
-   "missing": false,
-   "original_title": "Avengers: Infinity War",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 149,
-   "slug": "avengers-infinity-war",
-   "status": "collect",
-   "tags": [],
-   "title": "复仇者联盟3：无限战争",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/24773958/",
-   "writers": [
-    "杰克·科比",
-    "克里斯托弗·马库斯",
-    "斯蒂芬·麦克菲利",
-    "吉姆·斯特林"
-   ],
-   "year": 2018
   }
  ],
- "last_date": "2018-05-11"
+ "last_date": "2018-05-19"
 }
