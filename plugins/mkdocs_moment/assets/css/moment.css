@@ -252,6 +252,7 @@ a.moment-calendar__month-cell:hover .moment-calendar__month-count {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1em;
     margin-top: 2em;
     padding-top: 1em;
     border-top: 1px solid var(--md-default-fg-color--lightest, #e0e0e0);
@@ -259,6 +260,13 @@ a.moment-calendar__month-cell:hover .moment-calendar__month-count {
 .moment-pagination__info {
     color: var(--md-default-fg-color--light, #757575);
     font-size: 0.9em;
+}
+/* prev/next grouped together on the right */
+.moment-pagination__links {
+    display: inline-flex;
+    align-items: center;
+    gap: 1em;
+    margin-left: auto;
 }
 .moment-pagination__link {
     text-decoration: none;
@@ -486,6 +494,7 @@ a.moment-calendar__month-cell:hover .moment-calendar__month-count {
     width: min(100%, 165px);
 }
 .moment-video-wrap .plyr {
+    min-width: 0; /* Plyr defaults to 200px, which overflows narrow portrait wraps */
     border-radius: 8px;
 }
 .moment-video-wrap .plyr__control--overlaid {
