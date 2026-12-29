@@ -3,6 +3,7 @@
 import json
 import logging
 import os
+import posixpath
 import re
 import sys
 from datetime import timedelta, timezone
@@ -47,7 +48,11 @@ _TAG_UNSAFE = re.compile(r"[/?#%]")
 # label is resolved in _map_categories)
 _OTHER_CATEGORY = "_other"
 _IMG_SRC = re.compile(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']')
+_VIDEO_TAG = re.compile(r"<(?:video|source)\b[^>]*>", re.IGNORECASE)
+_MEDIA_ATTR = re.compile(r'(?<![\w-])(src|poster)=(["\'])([^"\']*)\2', re.IGNORECASE)
 _MD_IMG = re.compile(r"!\[([^\]]*)\]\([^)]*\)")
+# attr_list block-level attribute line: ``{: .class }`` (not a caption)
+_ATTR_LIST_LINE = re.compile(r"^\{:.*\}$")
 _MD_IMG_LINE = re.compile(r"^!\[[^\]]*\]\([^)]*\)\s*$")
 _MD_LINK = re.compile(r"\[([^\]]*)\]\([^)]*\)")
 _MD_HTML_TAG = re.compile(r"<[^>]+>")
@@ -62,6 +67,30 @@ _IMAGE_MIME = {
     ".svg": "image/svg+xml",
     ".webp": "image/webp",
 }
+
+
+def _fix_video_paths(html: str, src_dir: str) -> str:
+    """Resolve relative ``src``/``poster`` on raw <video>/<source> tags.
+
+    Mirrors ``_fix_img_path`` in ``_render_content``: relative paths become
+    site-root paths (``/assets/bucket/...``), which work in dev preview and
+    are rewritten to the bucket URL by ``bucket_rewrite_html`` at build time.
+    External/absolute/data URLs are left untouched.
+    """
+
+    def _fix_tag(match: re.Match) -> str:
+        def _fix_attr(attr_match: re.Match) -> str:
+            attr, quote, value = attr_match.group(1), attr_match.group(2), attr_match.group(3)
+            if not value or value.startswith(("http://", "https://", "/", "data:", "#")):
+                return attr_match.group(0)
+            clean = value.split("?", 1)[0].split("#", 1)[0]
+            suffix = value[len(clean) :]
+            resolved = posixpath.normpath(posixpath.join(src_dir, clean))
+            return f"{attr}={quote}/{resolved}{suffix}{quote}"
+
+        return _MEDIA_ATTR.sub(_fix_attr, match.group(0))
+
+    return _VIDEO_TAG.sub(_fix_tag, html)
 
 
 def _heat_level(count: int) -> int:
@@ -208,12 +237,21 @@ class _FigureCaptionTreeprocessor(Treeprocessor):
                 el = children[i]
                 if el.tag == "p" and len(el) == 1 and el[0].tag == "img":
                     tail = el[0].tail or ""
-                    if tail.startswith("\n") and tail.strip():
+                    tail_text = tail.strip()
+                    # an attr_list line (``{: .moment-media-block }``) is not a
+                    # caption; when attr_list is disabled keep it as text
+                    if tail.startswith("\n") and tail_text and not _ATTR_LIST_LINE.match(tail_text):
                         figure = ET.Element("figure")
+                        # attr_list ran before this treeprocessor and put the
+                        # paragraph's attributes (e.g. moment-media-block /
+                        # moment-media-gap-2) on the <p>; the <p> is replaced
+                        # by <figure>, so carry them over
+                        for key, value in el.attrib.items():
+                            figure.set(key, value)
                         img = el[0]
                         img.tail = None  # caption text moves into <figcaption>
                         figure.append(img)
-                        ET.SubElement(figure, "figcaption").text = tail.strip()
+                        ET.SubElement(figure, "figcaption").text = tail_text
                         parent.remove(el)
                         parent.insert(i, figure)
                         children[i] = figure  # keep the snapshot in sync
@@ -227,7 +265,10 @@ class _MomentFigureExtension(Extension):
     is untouched; moment pages always render through the plugin)."""
 
     def extendMarkdown(self, md):  # noqa: N802 (markdown library API)
-        md.treeprocessors.register(_FigureCaptionTreeprocessor(md), "moment_figure", 20)
+        # priority 7: after prettify (10) and attr_list (8), so a block-level
+        # ``{: .class }`` line is already consumed and attached to the <p>
+        # before the caption treeprocessor turns the paragraph into a <figure>
+        md.treeprocessors.register(_FigureCaptionTreeprocessor(md), "moment_figure", 7)
 
 
 class _Page:
@@ -1823,6 +1864,12 @@ class MomentPlugin(BasePlugin):
         exts = list(config.get("markdown_extensions", [])) + [_MomentFigureExtension()]
         ext_configs = config.get("mdx_configs", {})
         html = md_lib.markdown(content, extensions=exts, extension_configs=ext_configs)
+        # raw HTML <video>/<source> tags bypass the markdown image path fix
+        # above — resolve their relative src/poster against the moment's
+        # source dir so detail pages (`/moments/YYYY-MM/DD-HHMM/`) do not
+        # resolve `../../assets/...` relative to the page URL; the bucket
+        # rewrite then sees the same /assets/bucket/... form as images
+        html = _fix_video_paths(html, src_dir)
         # group key = the moment's source path (unique per moment) so GLightbox
         # prev/next only cycles this moment's images, never unrelated ones
         group = Path(source_path).with_suffix("").as_posix()

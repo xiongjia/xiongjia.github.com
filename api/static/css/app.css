@@ -332,3 +332,47 @@ td.running { color: var(--accent); }
 #cron .warn { color: var(--warn); }
 #cron a { color: var(--accent); text-decoration: none; }
 #cron a:hover { text-decoration: underline; }
+
+/* uploaded video rows (moment Video tab): [path | ×] per video — mirrors the
+   paired image rows styling above */
+form .videos-wrap { margin: 6px 0 12px; }
+form .videos-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+form .video-row { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
+form .video-row .video-path { flex: 1 1 320px; }
+form .video-row .repeat-del { margin: 0; }
+form .videos-bar .upload-btn {
+  margin: 0;
+  padding: 8px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+}
+form .videos-bar .upload-btn:hover {
+  border-color: var(--accent);
+  color: #fff;
+  filter: brightness(1.15);
+}
+form .videos-bar .video-saveas {
+  margin: 0;
+  flex: 1 1 160px;
+  max-width: 220px;
+}
+form .videos-add {
+  margin: 8px 0 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+form .videos-add:hover { color: var(--accent); text-decoration: underline; }

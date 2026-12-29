@@ -17,10 +17,11 @@ router = APIRouter(prefix="/api", tags=["system"])
 
 @router.post("/upload")
 async def upload(payload: UploadRequest) -> dict:
-    """Stage browser-uploaded images (base64 JSON) into ``.bot-api/uploads/``.
+    """Stage browser-uploaded images/videos (base64 JSON) into ``.bot-api/uploads/``.
 
-    Returns absolute host paths for the console to use as ``--image`` values;
-    create_moment reads them via absolute paths, worktree-agnostic.
+    Returns absolute host paths for the console to use as ``--image`` /
+    ``--video`` values; create_moment reads them via absolute paths,
+    worktree-agnostic.
     """
     try:
         paths = await asyncio.to_thread(save_uploads, [f.model_dump() for f in payload.files])

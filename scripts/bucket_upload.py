@@ -1,11 +1,12 @@
-"""Upload images to the bucket as WebP with a configured rename rule.
+"""Upload images/videos to the bucket with a configured rename rule.
 
 The write-side counterpart of ``bucket-sync`` (which stays read-only):
-converts PNG/JPG/JPEG to WebP (reusing ``optimize_images.convert_to_webp``),
-renders an object key from a mkdocs.yml rule, stages the converted file in a
-temp dir, uploads it through ``rclone copyto``, copies it into
-``docs/assets/bucket/`` (git-ignored local copy for VSCode preview) and
-deletes the temp file.
+converts PNG/JPG/JPEG to WebP (reusing ``optimize_images.convert_to_webp``)
+or transcodes video inputs to H.264 MP4 (``optimize_video.transcode_video``;
+the video size limit applies to the transcoded output), renders an object key
+from a mkdocs.yml rule, stages the converted file in a temp dir, uploads it
+through ``rclone copyto``, copies it into ``docs/assets/bucket/`` (git-ignored
+local copy for VSCode preview) and deletes the temp file.
 
 **Requires a read-write R2 token** in .env (Admin Read & Write, or Object
 Read + Object Write + List Bucket) — the pull path only needs read. Update
@@ -82,6 +83,7 @@ from scripts.optimize_images import (
     resolve_max_dimension,
     resolve_quality,
 )
+from scripts.optimize_video import VIDEO_EXTENSIONS, transcode_video, video_config
 from shared.bucket import pick_mapping
 from shared.env import load_env_files
 from shared.mkdocs_yaml import load_extra
@@ -217,7 +219,10 @@ def main() -> int:
         "upload to the bucket via rclone (needs a read-write R2 token in .env).",
     )
     parser.add_argument(
-        "paths", nargs="+", metavar="IMAGE", help="one or more PNG/JPG/JPEG files to upload"
+        "paths",
+        nargs="+",
+        metavar="MEDIA",
+        help="one or more image (PNG/JPG/JPEG) or video files to upload",
     )
     parser.add_argument(
         "--quality",
@@ -329,14 +334,22 @@ def main() -> int:
     max_dimension = resolve_max_dimension(args.max_dimension, config_max_dimension())
     max_size_mb = _resolve_max_size_mb(args.max_size_mb, str(upload_cfg.get("max_size_mb") or ""))
     max_bytes = int(max_size_mb * 1024 * 1024)
+    vcfg = video_config()
+    max_video_bytes = int(vcfg["max_size_mb"] * 1024 * 1024)
     dry_run = not args.confirm
     local_dir = REPO_ROOT / "docs" / prefix.strip("/")
     now = datetime.now()
 
     mode = " (dry-run)" if dry_run else ""
+    n_videos = sum(1 for p in args.paths if Path(p).expanduser().suffix.lower() in VIDEO_EXTENSIONS)
+    n_images = len(args.paths) - n_videos
     print(
-        f"bucket-upload: {len(args.paths)} image(s), rule={rule!r}, WebP quality={quality}, "
-        f"max_dimension={max_dimension or 'off'}, max size={max_size_mb:g}MB{mode}"
+        f"bucket-upload: {len(args.paths)} file(s)"
+        + (f" ({n_images} image, {n_videos} video)" if n_videos else "")
+        + f", rule={rule!r}, WebP quality={quality}, "
+        f"max_dimension={max_dimension or 'off'}, max size={max_size_mb:g}MB"
+        + (f", video max size={vcfg['max_size_mb']:g}MB" if n_videos else "")
+        + mode
     )
 
     failed = 0
@@ -346,11 +359,12 @@ def main() -> int:
             print(f"  [WARN]  path not found: {raw}", file=sys.stderr)
             failed += 1
             continue
-        if src.suffix.lower() not in IMAGE_EXTENSIONS:
-            print(f"  [WARN]  unsupported image type: {src.suffix} ({raw})", file=sys.stderr)
+        is_video = src.suffix.lower() in VIDEO_EXTENSIONS
+        if not is_video and src.suffix.lower() not in IMAGE_EXTENSIONS:
+            print(f"  [WARN]  unsupported media type: {src.suffix} ({raw})", file=sys.stderr)
             failed += 1
             continue
-        if src.stat().st_size > max_bytes:
+        if not is_video and src.stat().st_size > max_bytes:
             print(
                 f"  [WARN]  {raw}: {src.stat().st_size / 1e6:.1f}MB exceeds the "
                 f"{max_size_mb:g}MB upload limit — skipped",
@@ -361,23 +375,61 @@ def main() -> int:
 
         stem = sanitize_filename(src.stem, fallback)
         rendered = render_rule(rule, now, stem)
-        if not rendered.lower().endswith(".webp"):
+        if is_video:
+            if rendered.lower().endswith(".mp4"):
+                rendered = rendered[: -len(".mp4")]
+            rendered += ".mp4"
+        elif not rendered.lower().endswith(".webp"):
             rendered += ".webp"
         rel = _unique_relative_path(rendered, local_dir)
         key = f"{remote_prefix}/{rel}" if remote_prefix else rel
         link = f"{prefix.strip('/')}/{rel}" if prefix.strip("/") else rel
 
         tmp = tmp_dir / rel
-        if not dry_run:
-            tmp.parent.mkdir(parents=True, exist_ok=True)
-            tmp.unlink(missing_ok=True)  # stale temp from a failed upload — re-convert
-        dst = convert_to_webp(
-            src, dry_run=dry_run, quality=quality, dst=tmp, max_dimension=max_dimension
-        )
-        if dst is None:
-            print(f"  [SKIP]  {src}: conversion failed", file=sys.stderr)
-            failed += 1
-            continue
+        if is_video:
+            # videos are transcoded (H.264 MP4) instead of converted to WebP;
+            # the size limit applies to the transcoded output, not the phone
+            # source (which is routinely larger than the upload cap)
+            if not dry_run:
+                tmp.parent.mkdir(parents=True, exist_ok=True)
+                tmp.unlink(missing_ok=True)
+            dst = transcode_video(
+                src,
+                tmp,
+                max_dimension=vcfg["max_dimension"],
+                crf=vcfg["crf"],
+                fps=vcfg["fps"],
+                audio_bitrate=vcfg["audio_bitrate"],
+                preset=vcfg["preset"],
+            )
+            if dst is None:
+                print(f"  [SKIP]  {src}: video transcode failed", file=sys.stderr)
+                failed += 1
+                continue
+            size = dst.stat().st_size
+            if size > max_video_bytes:
+                print(
+                    f"  [WARN]  {raw}: transcoded {size / 1e6:.1f}MB exceeds the "
+                    f"{vcfg['max_size_mb']:g}MB video limit — skipped",
+                    file=sys.stderr,
+                )
+                _cleanup_tmp(dst)
+                failed += 1
+                continue
+            if dry_run:
+                # nothing to keep — remove the preview transcode
+                _cleanup_tmp(dst)
+        else:
+            if not dry_run:
+                tmp.parent.mkdir(parents=True, exist_ok=True)
+                tmp.unlink(missing_ok=True)  # stale temp from a failed upload — re-convert
+            dst = convert_to_webp(
+                src, dry_run=dry_run, quality=quality, dst=tmp, max_dimension=max_dimension
+            )
+            if dst is None:
+                print(f"  [SKIP]  {src}: conversion failed", file=sys.stderr)
+                failed += 1
+                continue
 
         rpath = f"{remote}:{bucket}/{key}"
         if dry_run:
@@ -402,7 +454,7 @@ def main() -> int:
         print(f"  link:  {link}   (prefix ../ to your page depth in md)")
 
     if failed:
-        print(f"\nDone — {failed} image(s) failed", file=sys.stderr)
+        print(f"\nDone — {failed} file(s) failed", file=sys.stderr)
         return 1
     if dry_run:
         print("\nDone. Dry-run — nothing uploaded; re-run with --confirm to upload.")

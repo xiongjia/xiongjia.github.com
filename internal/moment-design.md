@@ -150,6 +150,69 @@ moment/2026-07/
 └── 30-2130-photo.jpg
 ```
 
+### Video placement
+
+Videos go through the same bucket pipeline as images (`--video`, repeatable):
+
+1. **Transcode** with `scripts/optimize_video.py` (`poe optimize-video`,
+   also imported by `bucket-upload` / `create-moment`) — H.264 + yuv420p
+   MP4, `extra.optimize_video.max_dimension` long-edge cap (default 1280), CRF/fps/preset
+   from `extra.optimize_video`, `-map_metadata -1` (strips phone GPS/device
+   tags) and `+faststart`. 30s of phone video typically lands at 3-8MB.
+   ffmpeg is required only for video runs (`bucket-upload` images stay
+   ffmpeg-free).
+1. **Poster**: a frame at ~1s is extracted to WebP
+   (`<stem>.poster.webp`), using the image WebP quality.
+1. **Upload**: key = `extra.bucket.upload.rule` + `.mp4` (poster shares the
+   stem + `.poster.webp`), same generic mapping as images. The upload size
+   limit for video applies to the **transcoded** output
+   (`extra.optimize_video.max_size_mb`, default 20MB), not the phone
+   source. `bucket-upload` accepts `.mp4/.mov/.m4v/.webm/.mkv/.avi` and
+   transcodes them the same way (`.webm`/`.mov` sources are converted to
+   `.mp4`).
+1. **Markdown**: raw `<div class="moment-video-wrap"><video class="moment-video" controls playsinline preload="metadata" poster="..."><source src="..." type="video/mp4"></video></div>`.
+   The plugin resolves relative `src`/`poster` attributes against the
+   moment's source dir (`_fix_video_paths`, mirroring `_fix_img_path`) and
+   `shared/bucket.py` rewrites `src|href|poster` to the bucket URL.
+1. **Player**: moment pages enhance `video.moment-video` with Plyr
+   (`docs/assets/javascripts/moment-video.js`, self-hosted
+   `plyr.min.js/css` + `plyr.svg`; loaded globally via `extra_css` /
+   `extra_javascript`, including generated timeline/archive/map pages).
+   Without JS the native `controls` fallback still plays. Video clips are
+   not wrapped in a glightbox link (only `<img>` is).
+
+Image/video uploads are also exposed in the API console (`POST /api/upload`
+accepts video files up to 300MB; the `text-moment` schema has a `Video` tab
+whose rows assemble into `--video=<path>`).
+
+**Mixed media layout**: image tiles and the video wrapper are both
+`inline-block` (`vertical-align: top`), so they flow on one row and wrap when
+they run out of width (images: timeline max-height 150px, detail/archive
+200px; video: 420px wide timeline/archive, 520px detail). Generated moments
+emit images first and the video last. To change the flow by hand, edit the
+moment markdown:
+
+- video on its own line (new line before and after):
+  `class="moment-video-wrap moment-video-block"` (CSS `display: block`)
+- portrait clip in a mixed-orientation row:
+  `class="moment-video-wrap moment-video-portrait"` (shrinks a 9:16 clip
+  so its height matches the 16:9 clip beside it — 133px / 165px wide vs the
+  standard 420px / 520px landscape width)
+- video between image rows: move the whole `<div class="moment-video-wrap ...">...</div>` line between the image lines (keep blank lines around it),
+  using `moment-video-block` to make it occupy its own row
+- force a new line between image tiles without a video (markdown-idiomatic,
+  using the site-wide `attr_list` extension — the class lands on the image
+  paragraph): `![alt](src)` followed on the next line by
+  `{: .moment-media-block }`; inline `![alt](src){: .moment-media-block }`
+  is matched too
+- add visible blank space (one or more blank lines) below an image row:
+  `{: .moment-media-gap-2 }` (`--1`/`--2`/`--3` = 1.6em/3.2em/4.8em, one
+  content line each) — combine freely with `moment-media-block`
+- raw-HTML equivalents still work for video/other blocks:
+  `<div class="moment-media-break"></div>` (line break only) or
+  `<div class="moment-media-break moment-media-break--2"></div>` /
+  `style="height: 4em"` (blank space)
+
 ## Architecture
 
 ### Component layout

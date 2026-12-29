@@ -31,11 +31,11 @@ def test_sanitize_name():
     assert up.sanitize_name("IMG_2024.png") == "img_2024.png"
     assert up.sanitize_name("照片 café.jpg") == "caf_.jpg"  # non-ascii runs → _
     assert up.sanitize_name("../../evil.webp") == "evil.webp"  # path traversal
-    with pytest.raises(ValueError, match="unsupported image type"):
+    with pytest.raises(ValueError, match="unsupported media type"):
         up.sanitize_name("")  # no name and no extension
-    with pytest.raises(ValueError, match="unsupported image type"):
+    with pytest.raises(ValueError, match="unsupported media type"):
         up.sanitize_name("notes.txt")
-    with pytest.raises(ValueError, match="unsupported image type"):
+    with pytest.raises(ValueError, match="unsupported media type"):
         up.sanitize_name("noext")
 
 
@@ -95,7 +95,7 @@ def test_save_as_full_name_and_batch_dedupe(upload_dir):
 
 
 def test_save_as_bad_extension_rejected(upload_dir):
-    with pytest.raises(ValueError, match="unsupported image type"):
+    with pytest.raises(ValueError, match="unsupported media type"):
         up.save_uploads([{"name": "a.png", "data": _b64(b"x"), "save_as": "123.txt"}])
 
 
@@ -161,3 +161,27 @@ def test_save_uploads_atomic_on_bad_batch(upload_dir):
     with pytest.raises(ValueError, match="invalid base64"):
         up.save_uploads([{"name": "ok.png", "data": _b64(b"ok")}, {"name": "bad.png", "data": "!"}])
     assert list(upload_dir.iterdir()) == []
+
+
+def test_sanitize_video_name():
+    assert up.sanitize_name("Clip.MOV") == "clip.mov"
+    assert up.sanitize_name("trip.mp4") == "trip.mp4"
+    assert up.sanitize_name("My Video.M4V") == "my_video.m4v"
+    assert up.sanitize_name("old.avi") == "old.avi"
+
+
+def test_save_uploads_video(upload_dir):
+    paths = up.save_uploads([{"name": "clip.mov", "data": _b64(b"VIDEO")}])
+    assert paths == [str(upload_dir / "clip.mov")]
+    assert upload_dir.joinpath("clip.mov").read_bytes() == b"VIDEO"
+
+
+def test_video_uses_larger_size_limit(upload_dir, monkeypatch):
+    # images keep the 25MB-style cap; videos get MAX_VIDEO_UPLOAD_BYTES
+    monkeypatch.setattr(up, "MAX_UPLOAD_BYTES", 4)
+    monkeypatch.setattr(up, "MAX_VIDEO_UPLOAD_BYTES", 100)
+    with pytest.raises(ValueError, match=r"exceeds the .*MB upload limit"):
+        up.save_uploads([{"name": "a.png", "data": _b64(b"12345")}])
+    assert up.save_uploads([{"name": "clip.mp4", "data": _b64(b"12345")}]) == [
+        str(upload_dir / "clip.mp4")
+    ]

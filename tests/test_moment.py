@@ -3036,3 +3036,332 @@ def test_moment_meta_items_rating_float_hidden(tmp_path, caplog):
     m.meta = {"rating": 4.5}  # direct float in the dict (not the frontmatter path)
     assert plugin._moment_meta_items(m) == []
     assert any("is not an integer" in r.message for r in caplog.records)
+
+
+# ---------------------------------------------------------------------------
+# Video moments (create_moment --video + raw <video> rendering)
+# ---------------------------------------------------------------------------
+
+
+def _mock_video_pipeline(monkeypatch, *, transcode_ok=True, poster_ok=True):
+    """Patch transcode/poster/config (ffmpeg + mkdocs.yml reads) for tests."""
+    from scripts import create_moment
+
+    def _fake_transcode(src, dst, **kwargs):
+        if not transcode_ok:
+            return None
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_bytes(b"MP4DATA")
+        return dst
+
+    def _fake_poster(src, dst, **kwargs):
+        if not poster_ok:
+            return None
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        dst.write_bytes(b"WEBP")
+        return dst
+
+    monkeypatch.setattr(
+        create_moment,
+        "video_config",
+        lambda: {
+            "max_dimension": 1280,
+            "crf": 27,
+            "fps": 30,
+            "audio_bitrate": "128k",
+            "preset": "medium",
+            "max_size_mb": 20.0,
+        },
+    )
+    monkeypatch.setattr(create_moment, "transcode_video", _fake_transcode)
+    monkeypatch.setattr(create_moment, "extract_poster", _fake_poster)
+
+
+def test_create_moment_video_bucket_upload(tmp_path, monkeypatch, capsys, clear_bucket_env):
+    """--video transcodes, extracts a poster, uploads both and embeds <video>."""
+    src = tmp_path / "clip.mov"
+    src.write_bytes(b"SRC")
+    calls = _moment_bucket_run(monkeypatch)
+    _mock_video_pipeline(monkeypatch)
+    _run_create_moment(
+        monkeypatch, ["hello", "--video", str(src), "--time", "2026-08-09 14:30"], tmp_path
+    )
+    capsys.readouterr()
+
+    md = list((tmp_path / "docs" / "moments").rglob("*.md"))[0].read_text(encoding="utf-8")
+    assert 'class="moment-video-wrap"' in md
+    assert '<video class="moment-video" controls playsinline preload="metadata"' in md
+    assert 'poster="../../assets/bucket/2026/08/09_143000_clip.poster.webp"' in md
+    assert '<source src="../../assets/bucket/2026/08/09_143000_clip.mp4" type="video/mp4">' in md
+
+    video = tmp_path / "docs" / "assets" / "bucket" / "2026" / "08" / "09_143000_clip.mp4"
+    poster = tmp_path / "docs" / "assets" / "bucket" / "2026" / "08" / "09_143000_clip.poster.webp"
+    assert video.read_bytes() == b"MP4DATA"
+    assert poster.read_bytes() == b"WEBP"
+
+    assert len(calls) == 2
+    assert "r2:web-assets/data/img/2026/08/09_143000_clip.mp4" in calls[0]
+    assert "r2:web-assets/data/img/2026/08/09_143000_clip.poster.webp" in calls[1]
+
+
+def test_create_moment_video_no_upload(tmp_path, monkeypatch, capsys, clear_bucket_env):
+    """--video --no-upload stages the MP4 + poster locally without rclone."""
+    src = tmp_path / "clip.mov"
+    src.write_bytes(b"SRC")
+    calls = _moment_bucket_run(monkeypatch)
+    _mock_video_pipeline(monkeypatch)
+    _run_create_moment(
+        monkeypatch,
+        ["hello", "--video", str(src), "--no-upload", "--time", "2026-08-09 14:30"],
+        tmp_path,
+    )
+    capsys.readouterr()
+    assert calls == []
+    assert (
+        tmp_path / "docs" / "assets" / "bucket" / "2026" / "08" / "09_143000_clip.mp4"
+    ).is_file()
+    assert (
+        tmp_path / "docs" / "assets" / "bucket" / "2026" / "08" / "09_143000_clip.poster.webp"
+    ).is_file()
+
+
+def test_create_moment_video_without_poster_still_embeds(
+    tmp_path, monkeypatch, capsys, clear_bucket_env
+):
+    src = tmp_path / "clip.mov"
+    src.write_bytes(b"SRC")
+    calls = _moment_bucket_run(monkeypatch)
+    _mock_video_pipeline(monkeypatch, poster_ok=False)
+    _run_create_moment(
+        monkeypatch, ["hello", "--video", str(src), "--time", "2026-08-09 14:30"], tmp_path
+    )
+    out = capsys.readouterr()
+    assert "no poster extracted" in out.err
+    md = list((tmp_path / "docs" / "moments").rglob("*.md"))[0].read_text(encoding="utf-8")
+    assert "poster=" not in md
+    assert '<source src="../../assets/bucket/2026/08/09_143000_clip.mp4"' in md
+    assert len(calls) == 1  # video only
+
+
+def test_create_moment_returns_1_when_all_videos_fail(
+    tmp_path, monkeypatch, capsys, clear_bucket_env
+):
+    src = tmp_path / "clip.mov"
+    src.write_bytes(b"SRC")
+    _moment_bucket_run(monkeypatch)
+    _mock_video_pipeline(monkeypatch, transcode_ok=False)
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("sys.argv", ["create_moment", "x", "--video", str(src)])
+    from scripts import create_moment
+
+    rc = create_moment.main()
+    out = capsys.readouterr()
+    assert rc == 1
+    assert "all videos failed" in out.err
+    md = list((tmp_path / "docs" / "moments").rglob("*.md"))
+    assert len(md) == 1 and "moment-video-wrap" not in md[0].read_text(encoding="utf-8")
+
+
+def test_render_content_video_paths_resolved():
+    """Raw <video>/<source> relative src/poster become site-root paths (same
+    as markdown images) and are NOT wrapped in a glightbox link."""
+    plugin = MomentPlugin()
+    plugin._load_config({"path": "moments"})
+    md = (
+        '<div class="moment-video-wrap"><video class="moment-video" controls '
+        'poster="../../assets/bucket/2026/08/clip.poster.webp">'
+        '<source src="../../assets/bucket/2026/08/clip.mp4" type="video/mp4">'
+        "</video></div>"
+    )
+    html = plugin._render_content(md, _render_config(), "moments/2026-08/09-1430.md")
+    assert 'poster="/assets/bucket/2026/08/clip.poster.webp"' in html
+    assert 'src="/assets/bucket/2026/08/clip.mp4"' in html
+    assert "moment-video-wrap" in html
+    assert "glightbox" not in html
+
+
+def test_render_content_video_absolute_urls_untouched():
+    plugin = MomentPlugin()
+    plugin._load_config({"path": "moments"})
+    md = (
+        '<video class="moment-video" poster="https://cdn.example/p.webp">'
+        '<source src="https://cdn.example/v.mp4" type="video/mp4"></video>'
+    )
+    html = plugin._render_content(md, _render_config(), "moments/2026-08/09-1430.md")
+    assert 'poster="https://cdn.example/p.webp"' in html
+    assert 'src="https://cdn.example/v.mp4"' in html
+
+
+def test_render_content_video_paths_normalized():
+    """A relative path handed via a subdirectory moment normalizes `..`."""
+    from mkdocs_moment.plugin import _fix_video_paths
+
+    html = _fix_video_paths('<source src="../../assets/bucket/x.mp4">', "moments/2026-08")
+    assert html == '<source src="/assets/bucket/x.mp4">'
+
+
+def test_create_moment_images_and_video_together(tmp_path, monkeypatch, capsys, clear_bucket_env):
+    """A moment can mix several images + a video: three images emit first
+    (each as a markdown tile) then the video wrapper, and rclone uploads all
+    three WebPs plus the MP4 + poster."""
+    a, b, c = tmp_path / "a.png", tmp_path / "b.png", tmp_path / "c.png"
+    for p in (a, b, c):
+        p.write_bytes(_PNG)
+    clip = tmp_path / "clip.mov"
+    clip.write_bytes(b"SRC")
+    calls = _moment_bucket_run(monkeypatch)
+    _mock_video_pipeline(monkeypatch)
+    _run_create_moment(
+        monkeypatch,
+        [
+            "hello",
+            "--image",
+            str(a),
+            "--image",
+            f"{b}|第二张",
+            "--image",
+            str(c),
+            "--video",
+            str(clip),
+            "--time",
+            "2026-08-09 14:30",
+        ],
+        tmp_path,
+    )
+    capsys.readouterr()
+    md = list((tmp_path / "docs" / "moments").rglob("*.md"))[0].read_text(encoding="utf-8")
+    img_a = md.index("![Image](../../assets/bucket/2026/08/09_143000_a.webp)")
+    img_b = md.index("![第二张](../../assets/bucket/2026/08/09_143000_b.webp)")
+    img_c = md.index("![Image](../../assets/bucket/2026/08/09_143000_c.webp)")
+    video = md.index('<div class="moment-video-wrap">')
+    assert img_a < img_b < img_c < video
+    assert '<source src="../../assets/bucket/2026/08/09_143000_clip.mp4"' in md
+    assert 'poster="../../assets/bucket/2026/08/09_143000_clip.poster.webp"' in md
+    assert len(calls) == 5  # 3 WebP + MP4 + poster
+    keys = [cmd[cmd.index("copyto") + 2] for cmd in calls]
+    assert "r2:web-assets/data/img/2026/08/09_143000_a.webp" in keys
+    assert "r2:web-assets/data/img/2026/08/09_143000_b.webp" in keys
+    assert "r2:web-assets/data/img/2026/08/09_143000_c.webp" in keys
+    assert "r2:web-assets/data/img/2026/08/09_143000_clip.mp4" in keys
+    assert "r2:web-assets/data/img/2026/08/09_143000_clip.poster.webp" in keys
+
+
+def test_render_content_mixed_images_and_video():
+    """Three markdown images + raw video: images are glightbox-wrapped in
+    one gallery, video stays a separate Plyr-enhanced tile after them."""
+    plugin = MomentPlugin()
+    plugin._load_config({"path": "moments"})
+    md = (
+        "![Image](../../assets/bucket/2026/08/a.webp)\n\n"
+        "![第二张](../../assets/bucket/2026/08/b.webp)\n\n"
+        "![Image](../../assets/bucket/2026/08/c.webp)\n\n"
+        '<div class="moment-video-wrap"><video class="moment-video" controls '
+        'poster="../../assets/bucket/2026/08/clip.poster.webp">'
+        '<source src="../../assets/bucket/2026/08/clip.mp4" type="video/mp4">'
+        "</video></div>"
+    )
+    html = plugin._render_content(md, _render_config(), "moments/2026-08/09-1430.md")
+    assert html.count('class="glightbox"') == 3
+    assert html.count('data-gallery="moments/2026-08/09-1430"') == 3
+    assert html.count("moment-video-wrap") == 1
+    assert html.index("moment-video-wrap") > html.rindex("glightbox")
+    assert 'src="/assets/bucket/2026/08/clip.mp4"' in html
+    assert 'poster="/assets/bucket/2026/08/clip.poster.webp"' in html
+
+
+def test_moment_css_has_video_layout_overrides():
+    """Hand-edited mixed-media layout hooks stay in moment.css."""
+    css_path = (
+        Path(__file__).resolve().parent.parent
+        / "plugins"
+        / "mkdocs_moment"
+        / "assets"
+        / "css"
+        / "moment.css"
+    )
+    css = css_path.read_text(encoding="utf-8")
+    assert ".moment-video-wrap.moment-video-block" in css
+    assert "display: block;" in css
+    assert ".moment-media-break" in css
+    assert ".moment-media-break--1" in css
+    assert ".moment-media-break--2" in css
+    assert ".moment-media-break--3" in css
+    assert "p.moment-media-block" in css
+    assert "moment-media-gap-2" in css
+
+
+def test_render_content_attr_list_media_block():
+    """attr_list block syntax below an image lands on the <p> (not a caption)
+    so markdown can force rows/gaps without raw HTML divs."""
+    plugin = MomentPlugin()
+    plugin._load_config({"path": "moments"})
+    cfg = {"markdown_extensions": ["attr_list"], "mdx_configs": {}}
+    md = (
+        "![a](../../assets/bucket/a.webp)\n\n"
+        "![b](../../assets/bucket/b.webp)\n"
+        "{: .moment-media-block .moment-media-gap-2 }\n\n"
+        "![c](../../assets/bucket/c.webp)\n"
+        "caption line"
+    )
+    html = plugin._render_content(md, cfg, "moments/2026-12/24-0111-video-demo.md")
+    assert '<p class="moment-media-block moment-media-gap-2">' in html
+    assert "{:" not in html  # the attr line was consumed, not rendered as text
+    assert "<figcaption>caption line</figcaption>" in html  # captions still work
+    assert html.count('class="glightbox"') == 3
+
+
+def test_render_content_attr_list_inline_media_class():
+    plugin = MomentPlugin()
+    plugin._load_config({"path": "moments"})
+    cfg = {"markdown_extensions": ["attr_list"], "mdx_configs": {}}
+    html = plugin._render_content(
+        "![a](../../assets/bucket/a.webp){: .moment-media-block }",
+        cfg,
+        "moments/2026-12/24-0111-video-demo.md",
+    )
+    assert 'class="moment-media-block"' in html
+
+
+def test_render_content_caption_with_attr_list():
+    """A captioned image can also carry attr_list row/gap classes: the class
+    lands on the generated <figure> (attr_list runs before the caption ext)."""
+    plugin = MomentPlugin()
+    plugin._load_config({"path": "moments"})
+    cfg = {"markdown_extensions": ["attr_list"], "mdx_configs": {}}
+    md = (
+        "![a](../../assets/bucket/a.webp)\n"
+        "caption text\n"
+        "{: .moment-media-block .moment-media-gap-2 }"
+    )
+    html = plugin._render_content(md, cfg, "moments/2026-12/24-0111-video-demo.md")
+    assert "<figure" in html
+    assert "moment-media-block" in html and "moment-media-gap-2" in html
+    assert "<figcaption>caption text</figcaption>" in html
+    assert "{:" not in html
+
+
+def test_fix_video_paths_ignores_data_attributes():
+    from mkdocs_moment.plugin import _fix_video_paths
+
+    html = _fix_video_paths(
+        '<source src="../../assets/bucket/x.mp4" data-src="../../assets/bucket/y.mp4">',
+        "moments/2026-12",
+    )
+    assert 'src="/assets/bucket/x.mp4"' in html
+    assert 'data-src="../../assets/bucket/y.mp4"' in html
+
+
+def test_create_moment_cli_exit_code_on_all_images_failed(tmp_path):
+    """main() returns 1 for a broken moment and __main__ must propagate it so
+    `poe bot` refuses to publish it."""
+    import subprocess
+
+    script = Path(__file__).resolve().parent.parent / "scripts" / "create_moment.py"
+    proc = subprocess.run(
+        [sys.executable, str(script), "x", "--image", "/nope/missing.png"],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+    )
+    assert proc.returncode == 1
+    assert "all images failed" in proc.stderr

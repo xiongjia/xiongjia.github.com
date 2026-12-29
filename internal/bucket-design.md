@@ -256,6 +256,14 @@ sideways photos stay upright in every viewer) → render the object key → stag
 copy into `docs/assets/bucket/` (VSCode preview copy, git-ignored) → delete
 the temp file (kept on failure, path printed for retry).
 
+**Video inputs** (`.mp4/.mov/.m4v/.webm/.mkv/.avi`) skip the WebP path:
+they are transcoded to H.264 MP4 by `scripts/optimize_video.py` (settings
+from `extra.optimize_video`), key gets `.mp4` instead of `.webp`, and the
+size limit is `extra.optimize_video.max_size_mb` (default 20MB) applied to
+the transcoded output rather than the oversized phone source.
+`create-moment --video` additionally extracts a `<stem>.poster.webp` and
+uploads both.
+
 Uploads target the **generic** mapping — the one with the shortest local
 prefix (`_generic_mapping` in scripts/bucket_sync.py), i.e. `assets/bucket/`
 → `data/img`, not the specific `assets/bucket/running/` entry listed first

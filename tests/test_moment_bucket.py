@@ -67,3 +67,45 @@ class TestFirstImageBucket:
 class TestLazyBucketDefault:
     def test_class_default_before_on_config(self):
         assert MomentPlugin()._bucket == {"enabled": False, "mappings": []}
+
+
+class TestMixedMediaBucketPaths:
+    """Raw <video>/<source> paths follow the same local→bucket rewrite as
+    markdown images (poster included)."""
+
+    def _render(self, md):
+        plugin = MomentPlugin()
+        plugin._load_config({"path": "moments"})
+        return plugin._render_content(
+            md, {"markdown_extensions": [], "mdx_configs": {}}, "moments/2026-12/24-0111.md"
+        )
+
+    def test_local_paths_are_site_root(self):
+        html = self._render(
+            "![a](../../assets/bucket/2026/12/a.webp)\n\n"
+            '<div class="moment-video-wrap"><video class="moment-video" controls '
+            'poster="../../assets/bucket/2026/12/clip.poster.webp">'
+            '<source src="../../assets/bucket/2026/12/clip.mp4" type="video/mp4">'
+            "</video></div>"
+        )
+        # video src/poster normalize to /assets/... (served locally when the
+        # bucket rewrite is off); markdown image keeps its /moments/... root form
+        assert 'src="/assets/bucket/2026/12/clip.mp4"' in html
+        assert 'poster="/assets/bucket/2026/12/clip.poster.webp"' in html
+        assert 'src="/moments/2026-12/../../assets/bucket/2026/12/a.webp"' in html
+
+    def test_bucket_urls_rewritten_for_images_and_video(self):
+        from shared.bucket import rewrite_html
+
+        html = self._render(
+            "![a](../../assets/bucket/2026/12/a.webp)\n\n"
+            '<div class="moment-video-wrap"><video class="moment-video" controls '
+            'poster="../../assets/bucket/2026/12/clip.poster.webp">'
+            '<source src="../../assets/bucket/2026/12/clip.mp4" type="video/mp4">'
+            "</video></div>"
+        )
+        out = rewrite_html(html, MAPPINGS)
+        assert 'src="http://xxx.r2.dev/web-assets/img/2026/12/a.webp"' in out
+        assert 'href="http://xxx.r2.dev/web-assets/img/2026/12/a.webp"' in out
+        assert 'poster="http://xxx.r2.dev/web-assets/img/2026/12/clip.poster.webp"' in out
+        assert 'src="http://xxx.r2.dev/web-assets/img/2026/12/clip.mp4"' in out

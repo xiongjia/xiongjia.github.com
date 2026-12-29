@@ -454,3 +454,123 @@ a.moment-calendar__month-cell:hover .moment-calendar__month-count {
     overflow-y: auto;
 }
 .moment-popup-all-row { padding: 0.15em 0; }
+
+/* video player (Plyr-enhanced <video class="moment-video">) — video markup
+   comes from create_moment.py's <div class="moment-video-wrap"> wrapper;
+   same rounded-tile feel as images, capped to a comfortable reading width */
+.moment-video-wrap {
+    display: inline-block;
+    vertical-align: top;
+    width: min(100%, 520px);
+    margin: 0 8px 8px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.moment-entry__content .moment-video-wrap,
+.moment-archive__content .moment-video-wrap {
+    width: min(100%, 420px);
+}
+.moment-video-wrap video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+/* Opt-in portrait marker for mixed-orientation rows: a 9:16 clip shrinks so
+   its height matches the 16:9 clip next to it (420 * 9/16 * 9/16 ≈ 133px in
+   the feed, 520 * 9/16 * 9/16 ≈ 165px in the detail view). */
+.moment-video-wrap.moment-video-portrait {
+    width: min(100%, 133px);
+}
+.moment-detail__content .moment-video-wrap.moment-video-portrait {
+    width: min(100%, 165px);
+}
+.moment-video-wrap .plyr {
+    border-radius: 8px;
+}
+.moment-video-wrap .plyr__control--overlaid {
+    background: rgba(0, 0, 0, 0.55);
+}
+.moment-video-wrap .plyr__control--overlaid:hover {
+    background: var(--md-typeset-a-color, #448aff);
+}
+
+/* Opt-in layout overrides for hand-edited moments (media tiles default to
+   inline-block, so images and a video flow on the same row when they fit):
+   - moment-video-block: give the video its own line (before and after)
+   - moment-video-portrait: shrink a 9:16 clip so its height matches the
+     16:9 clip in the same row (mixed-orientation rows)
+   - moment-media-break: empty block that forces a new line between tiles */
+.moment-video-wrap.moment-video-block {
+    display: block;
+}
+.moment-media-break {
+    display: block;
+    height: 0;
+    margin: 0;
+    padding: 0;
+}
+/* visible blank lines between media rows: one line ≈ 1.6em (container
+   line-height); combine with .moment-media-break or use inline height */
+.moment-media-break--1 { height: 1.6em; }
+.moment-media-break--2 { height: 3.2em; }
+.moment-media-break--3 { height: 4.8em; }
+
+/* markdown attr_list layout hooks for image tiles (preferred over raw HTML
+   break divs for images). attr_list is enabled site-wide, so a block-level
+   attribute line right below the image lands the class on the <p>:
+
+     ![alt](../../assets/bucket/x.webp)
+     {: .moment-media-block .moment-media-gap-2 }
+
+   the inline form (class on the <img>) is matched too:
+     ![alt](../../assets/bucket/x.webp){: .moment-media-block }
+
+   - moment-media-block: force this tile onto its own line
+   - moment-media-gap-1/2/3: blank space below the row (1.6em per line) */
+.moment-entry__content p.moment-media-block,
+.moment-entry__content p:has(.moment-media-block),
+.moment-detail__content p.moment-media-block,
+.moment-detail__content p:has(.moment-media-block),
+.moment-archive__content p.moment-media-block,
+.moment-archive__content p:has(.moment-media-block),
+.moment-map__feed .moment-entry__content p.moment-media-block,
+.moment-map__feed .moment-entry__content p:has(.moment-media-block),
+.moment-entry__content figure.moment-media-block,
+.moment-entry__content figure:has(.moment-media-block),
+.moment-detail__content figure.moment-media-block,
+.moment-detail__content figure:has(.moment-media-block),
+.moment-archive__content figure.moment-media-block,
+.moment-archive__content figure:has(.moment-media-block) {
+    display: block !important;
+}
+.moment-entry__content :is(p, figure).moment-media-gap-1,
+.moment-entry__content :is(p, figure):has(.moment-media-gap-1),
+.moment-detail__content :is(p, figure).moment-media-gap-1,
+.moment-detail__content :is(p, figure):has(.moment-media-gap-1),
+.moment-archive__content :is(p, figure).moment-media-gap-1,
+.moment-archive__content :is(p, figure):has(.moment-media-gap-1),
+.moment-map__feed .moment-entry__content :is(p, figure).moment-media-gap-1,
+.moment-map__feed .moment-entry__content :is(p, figure):has(.moment-media-gap-1) {
+    margin-bottom: 1.6em !important;
+}
+.moment-entry__content :is(p, figure).moment-media-gap-2,
+.moment-entry__content :is(p, figure):has(.moment-media-gap-2),
+.moment-detail__content :is(p, figure).moment-media-gap-2,
+.moment-detail__content :is(p, figure):has(.moment-media-gap-2),
+.moment-archive__content :is(p, figure).moment-media-gap-2,
+.moment-archive__content :is(p, figure):has(.moment-media-gap-2),
+.moment-map__feed .moment-entry__content :is(p, figure).moment-media-gap-2,
+.moment-map__feed .moment-entry__content :is(p, figure):has(.moment-media-gap-2) {
+    margin-bottom: 3.2em !important;
+}
+.moment-entry__content :is(p, figure).moment-media-gap-3,
+.moment-entry__content :is(p, figure):has(.moment-media-gap-3),
+.moment-detail__content :is(p, figure).moment-media-gap-3,
+.moment-detail__content :is(p, figure):has(.moment-media-gap-3),
+.moment-archive__content :is(p, figure).moment-media-gap-3,
+.moment-archive__content :is(p, figure):has(.moment-media-gap-3),
+.moment-map__feed .moment-entry__content :is(p, figure).moment-media-gap-3,
+.moment-map__feed .moment-entry__content :is(p, figure):has(.moment-media-gap-3) {
+    margin-bottom: 4.8em !important;
+}

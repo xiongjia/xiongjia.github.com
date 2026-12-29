@@ -15,6 +15,7 @@ Usage:
     uv run python scripts/create_moment.py "Content text" --time "yesterday 9am"
     uv run python scripts/create_moment.py "Content text" --time "30 9pm"
     uv run python scripts/create_moment.py "Content text" --image photo.jpg --time-from-exif
+    uv run python scripts/create_moment.py "Content text" --video clip.mov --draft
     uv run python scripts/create_moment.py "Content text" --meta name="La Mian" --meta rating=4
 
 Images (``--image``, repeatable): each source is converted to WebP
@@ -30,6 +31,15 @@ are read and saved as ``lng``/``lat`` (WGS-84) when no explicit
 capture time (DateTimeOriginal) becomes the moment ``date:`` instead of
 ``--time``/now. ``--no-upload`` stages the WebP locally without
 the rclone upload (e.g. for a later ``poe bucket-upload`` / PicList).
+
+Videos (``--video``, repeatable): each source is transcoded to a web MP4
+(H.264/yuv420p, max ``extra.optimize_video.max_dimension`` wide, CRF from
+config, metadata stripped, faststart), a poster WebP is extracted next to
+it (``<stem>.poster.webp``), both are staged under ``docs/assets/bucket/``
+and uploaded with the same key rule (``.mp4`` suffix). The moment embeds
+it as raw ``<video class="moment-video">`` markup — moment pages enhance it
+with Plyr (docs/assets/javascripts/moment-video.js). ``--no-upload`` stages
+locally only, same as images.
 """
 
 import argparse
@@ -64,6 +74,12 @@ from scripts.bucket_upload import (
     sanitize_filename,
 )
 from scripts.optimize_images import IMAGE_EXTENSIONS, config_max_dimension, convert_to_webp
+from scripts.optimize_video import (
+    VIDEO_EXTENSIONS,
+    extract_poster,
+    transcode_video,
+    video_config,
+)
 from shared.bucket import is_enabled as bucket_is_enabled
 from shared.date import parse_datetime_arg
 from shared.env import load_env_files
@@ -340,6 +356,197 @@ def _process_image(
     return webp
 
 
+def _bucket_context(args) -> dict:
+    """Bucket config + local staging/upload settings shared by --image/--video.
+
+    R2 credentials / BUCKET_* overrides come from .env (like bucket-upload).
+    Targets THE generic (shortest-prefix) mapping, never mappings[0] —
+    specific prefixes like assets/bucket/running/ are listed FIRST in
+    mkdocs.yml so URL rewriting matches them before the generic
+    assets/bucket/; moment media must still target the generic mapping
+    (assets/bucket/ → data/img), see bucket_sync._generic_mapping. An empty
+    mapping keeps the "no mappings → upload disabled" fallback (no
+    SystemExit).
+    """
+    load_env_files()
+    cfg = _bucket_config()
+    mapping = _generic_mapping(cfg) if cfg.get("mappings") else {}
+    if mapping and not str(mapping.get("prefix") or "").strip():
+        # a mapping without a usable prefix would stage at the bucket root
+        # and upload with an empty object prefix — treat it as absent so the
+        # "no mappings → upload disabled" fallback applies (local stage only),
+        # never a root-level upload
+        mapping = {}
+    upload_cfg = cfg.get("upload") or {}
+    quality = _clamp_quality(resolve_quality(None, config_quality()))
+    max_dimension = config_max_dimension()
+    max_bytes = int(
+        _resolve_max_size_mb(None, str(upload_cfg.get("max_size_mb") or "")) * 1024 * 1024
+    )
+    fallback = _pick(
+        None,
+        "BUCKET_UPLOAD_FALLBACK_NAME",
+        str(upload_cfg.get("fallback_name") or DEFAULT_FALLBACK_NAME),
+    )
+    rule = _pick(None, "BUCKET_UPLOAD_RULE", str(upload_cfg.get("rule") or DEFAULT_RULE))
+    prefix = _pick(None, "BUCKET_SYNC_PREFIX", str(mapping.get("prefix") or "assets/bucket/"))
+    # cwd-based (not REPO_ROOT): the bot runs inside a worktree whose
+    # docs/assets/bucket is symlinked to the main repo, and the md link must
+    # stay relative to the moment file inside that worktree — a REPO_ROOT-
+    # anchored local_dir would cross the worktree boundary and produce a
+    # broken link.
+    local_dir = Path.cwd() / "docs" / prefix.strip("/")
+
+    upload = not args.no_upload
+    if upload and shutil.which("rclone") is None:
+        print(
+            "create-moment: WARNING rclone not found — media staged locally without "
+            "upload (install rclone or re-upload later with poe bucket-upload)",
+            file=sys.stderr,
+        )
+        upload = False
+    if upload and not mapping:
+        print(
+            "create-moment: WARNING extra.bucket has no mappings — media staged "
+            "locally without upload",
+            file=sys.stderr,
+        )
+        upload = False
+
+    remote = bucket = remote_prefix = ""
+    if upload:
+        remote = resolve_remote(None, label="create-moment")
+        bucket = _pick(None, "BUCKET_SYNC_BUCKET", str(mapping.get("bucket") or ""))
+        if not bucket:
+            bucket = remote
+            print(
+                "create-moment: WARNING bucket name fell back to the rclone remote name — "
+                "set BUCKET_SYNC_BUCKET (.env) or mappings[].bucket (mkdocs.yml)",
+                file=sys.stderr,
+            )
+        remote_prefix = _pick(
+            None, "BUCKET_SYNC_REMOTE_PREFIX", str(mapping.get("remote_prefix") or "")
+        )
+    return {
+        "cfg": cfg,
+        "quality": quality,
+        "max_dimension": max_dimension,
+        "max_bytes": max_bytes,
+        "fallback": fallback,
+        "rule": rule,
+        "local_dir": local_dir,
+        "upload": upload,
+        "remote": remote,
+        "bucket": bucket,
+        "remote_prefix": remote_prefix,
+    }
+
+
+def _process_video(
+    raw: str,
+    *,
+    now,
+    local_dir: Path,
+    vcfg: dict,
+    poster_quality: int,
+    poster_max_dimension: int | None,
+    fallback: str,
+    rule: str,
+    remote: str,
+    bucket: str,
+    remote_prefix: str,
+    upload: bool,
+) -> tuple[Path, Path | None] | None:
+    """Transcode one video, extract a poster, upload both, return (mp4, poster).
+
+    Key rendering mirrors ``_process_image`` (same rule; ``.mp4`` suffix
+    instead of ``.webp``; the poster is ``<stem>.poster.webp`` beside the
+    video). The size limit applies to the transcoded output, not the phone
+    source. Returns None on failure — upload errors degrade to a local-only
+    stage with a warning (same as images).
+    """
+    src = Path(raw).expanduser()
+    if not src.is_file():
+        print(f"  [WARN]  path not found: {raw}", file=sys.stderr)
+        return None
+    if src.suffix.lower() not in VIDEO_EXTENSIONS:
+        print(f"  [WARN]  unsupported video type: {src.suffix} ({raw})", file=sys.stderr)
+        return None
+
+    stem = sanitize_filename(src.stem, fallback)
+    rendered = render_rule(rule, now, stem)
+    if rendered.lower().endswith(".mp4"):
+        rendered = rendered[: -len(".mp4")]
+    rel = _unique_relative_path(rendered + ".mp4", local_dir)
+    video_path = local_dir / rel
+    poster_rel = str(Path(rel).with_suffix("")) + ".poster.webp"
+    poster_path = local_dir / poster_rel
+
+    out = transcode_video(
+        src,
+        video_path,
+        max_dimension=vcfg["max_dimension"],
+        crf=vcfg["crf"],
+        fps=vcfg["fps"],
+        audio_bitrate=vcfg["audio_bitrate"],
+        preset=vcfg["preset"],
+    )
+    if out is None:
+        print(f"  [SKIP]  {src}: video transcode failed", file=sys.stderr)
+        return None
+    size = video_path.stat().st_size
+    max_bytes = int(vcfg["max_size_mb"] * 1024 * 1024)
+    if size > max_bytes:
+        print(
+            f"  [WARN]  {raw}: transcoded {size / 1e6:.1f}MB exceeds the "
+            f"{vcfg['max_size_mb']:g}MB video limit — skipped",
+            file=sys.stderr,
+        )
+        video_path.unlink(missing_ok=True)
+        return None
+
+    poster = extract_poster(
+        video_path,
+        poster_path,
+        quality=poster_quality,
+        max_dimension=poster_max_dimension,
+    )
+    if poster is None:
+        print(f"  [WARN]  {src}: no poster extracted — video without poster", file=sys.stderr)
+    print(f"  [VIDEO]  {src} -> {video_path}  ({size / 1e6:.1f}MB)")
+
+    if upload:
+        uploads = [(video_path, rel)]
+        if poster is not None:
+            uploads.append((poster_path, poster_rel))
+        for local_file, key_rel in uploads:
+            key = f"{remote_prefix}/{key_rel}" if remote_prefix else key_rel
+            rpath = f"{remote}:{bucket}/{key}"
+            rc = subprocess.call(
+                ["rclone", "copyto", str(local_file), rpath, "--s3-no-check-bucket", "--progress"]
+            )
+            if rc != 0:
+                print(
+                    f"  [WARN]  upload failed (rclone rc={rc}) — staged locally at "
+                    f"{local_file}; upload it later via PicList or rclone (key: {key})",
+                    file=sys.stderr,
+                )
+            else:
+                print(f"  [UPLOAD]  {rpath}")
+    return video_path, poster
+
+
+def _video_snippet(video_link: str, poster_link: str | None) -> str:
+    """Moment markdown snippet for one video (Plyr-enhanced in moment pages)."""
+    poster = f' poster="{poster_link}"' if poster_link else ""
+    return (
+        '<div class="moment-video-wrap">'
+        f'<video class="moment-video" controls playsinline preload="metadata"{poster}>'
+        f'<source src="{video_link}" type="video/mp4">'
+        "</video></div>"
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description="Create a new Moment")
     parser.add_argument("content", nargs="?", help="Moment content (opens editor if empty)")
@@ -362,9 +569,21 @@ def main():
         ),
     )
     parser.add_argument(
+        "--video",
+        action="append",
+        metavar="PATH",
+        help=(
+            "video(s): transcoded to web MP4 (H.264, extra.optimize_video), poster "
+            "WebP extracted, uploaded to the bucket and embedded as <video> (repeatable)"
+        ),
+    )
+    parser.add_argument(
         "--no-upload",
         action="store_true",
-        help="with --image: stage the WebP under docs/assets/bucket/ only — skip the rclone upload",
+        help=(
+            "with --image/--video: stage the file under docs/assets/bucket/ only — "
+            "skip the rclone upload"
+        ),
     )
     parser.add_argument(
         "--caption",
@@ -460,77 +679,12 @@ def main():
 
     # --- images: WebP + bucket + GPS from EXIF -----------------------------
     image_links: list[str] = []
+    video_snippets: list[str] = []
     inline_captions: list[str] = []
     gps: tuple[float, float] | None = None
     camera = photo_date = ""  # EXIF Make/Model + DateTimeOriginal → meta
-    if args.image:
-        # R2 credentials / BUCKET_* overrides come from .env (like bucket-upload)
-        load_env_files()
-        cfg = _bucket_config()
-        # THE generic (shortest-prefix) mapping, never mappings[0] — specific
-        # prefixes like assets/bucket/running/ are listed FIRST in mkdocs.yml
-        # so URL rewriting matches them before the generic assets/bucket/;
-        # moment photos must still target the generic mapping (assets/bucket/
-        # → data/img), see bucket_sync._generic_mapping. An empty dict keeps
-        # the "no mappings → upload disabled" fallback below (no SystemExit).
-        mapping = _generic_mapping(cfg) if cfg.get("mappings") else {}
-        if mapping and not str(mapping.get("prefix") or "").strip():
-            # a mapping without a usable prefix would stage at the bucket root
-            # and upload with an empty object prefix — treat it as absent so
-            # the "no mappings → upload disabled" fallback applies (local
-            # stage only), never a root-level upload
-            mapping = {}
-        upload_cfg = cfg.get("upload") or {}
-        quality = _clamp_quality(resolve_quality(None, config_quality()))
-        max_dimension = config_max_dimension()
-        max_bytes = int(
-            _resolve_max_size_mb(None, str(upload_cfg.get("max_size_mb") or "")) * 1024 * 1024
-        )
-        fallback = _pick(
-            None,
-            "BUCKET_UPLOAD_FALLBACK_NAME",
-            str(upload_cfg.get("fallback_name") or DEFAULT_FALLBACK_NAME),
-        )
-        rule = _pick(None, "BUCKET_UPLOAD_RULE", str(upload_cfg.get("rule") or DEFAULT_RULE))
-        prefix = _pick(None, "BUCKET_SYNC_PREFIX", str(mapping.get("prefix") or "assets/bucket/"))
-        # cwd-based (not REPO_ROOT): the bot runs inside a worktree whose
-        # docs/assets/bucket is symlinked to the main repo, and the md link
-        # must stay relative to the moment file inside that worktree — a
-        # REPO_ROOT-anchored local_dir would cross the worktree boundary and
-        # produce a broken link.
-        local_dir = Path.cwd() / "docs" / prefix.strip("/")
-
-        upload = not args.no_upload
-        if upload and shutil.which("rclone") is None:
-            print(
-                "create-moment: WARNING rclone not found — images staged locally without "
-                "upload (install rclone or re-upload later with poe bucket-upload)",
-                file=sys.stderr,
-            )
-            upload = False
-        if upload and not mapping:
-            print(
-                "create-moment: WARNING extra.bucket has no mappings — images staged "
-                "locally without upload",
-                file=sys.stderr,
-            )
-            upload = False
-
-        remote = bucket = remote_prefix = ""
-        if upload:
-            remote = resolve_remote(None, label="create-moment")
-            bucket = _pick(None, "BUCKET_SYNC_BUCKET", str(mapping.get("bucket") or ""))
-            if not bucket:
-                bucket = remote
-                print(
-                    "create-moment: WARNING bucket name fell back to the rclone remote name — "
-                    "set BUCKET_SYNC_BUCKET (.env) or mappings[].bucket (mkdocs.yml)",
-                    file=sys.stderr,
-                )
-            remote_prefix = _pick(
-                None, "BUCKET_SYNC_REMOTE_PREFIX", str(mapping.get("remote_prefix") or "")
-            )
-
+    ctx = _bucket_context(args) if (args.image or args.video) else None
+    if args.image and ctx:
         # each --image may carry an inline caption: ``path|caption`` (the
         # exact pairing the console's paired rows emit; sparse captions stay
         # attached to the right image)
@@ -539,16 +693,16 @@ def main():
             webp = _process_image(
                 path.strip(),
                 now=dt,
-                local_dir=local_dir,
-                quality=quality,
-                max_dimension=max_dimension,
-                max_bytes=max_bytes,
-                fallback=fallback,
-                rule=rule,
-                remote=remote,
-                bucket=bucket,
-                remote_prefix=remote_prefix,
-                upload=upload,
+                local_dir=ctx["local_dir"],
+                quality=ctx["quality"],
+                max_dimension=ctx["max_dimension"],
+                max_bytes=ctx["max_bytes"],
+                fallback=ctx["fallback"],
+                rule=ctx["rule"],
+                remote=ctx["remote"],
+                bucket=ctx["bucket"],
+                remote_prefix=ctx["remote_prefix"],
+                upload=ctx["upload"],
             )
             if webp is None:
                 continue
@@ -571,12 +725,41 @@ def main():
                 if pdate and not photo_date:
                     photo_date = pdate
 
-        if image_links and not bucket_is_enabled(cfg):
-            print(
-                "create-moment: NOTE extra.bucket.enabled is false — assets/bucket/ links "
-                "resolve only in dev/VSCode preview until you enable it in mkdocs.yml",
-                file=sys.stderr,
+    # --- videos: H.264 MP4 + poster WebP + bucket ---------------------------
+    if args.video and ctx:
+        vcfg = video_config()
+        for raw in args.video:
+            res = _process_video(
+                raw,
+                now=dt,
+                local_dir=ctx["local_dir"],
+                vcfg=vcfg,
+                poster_quality=ctx["quality"],
+                poster_max_dimension=vcfg["max_dimension"],
+                fallback=ctx["fallback"],
+                rule=ctx["rule"],
+                remote=ctx["remote"],
+                bucket=ctx["bucket"],
+                remote_prefix=ctx["remote_prefix"],
+                upload=ctx["upload"],
             )
+            if res is None:
+                continue
+            video_path, poster_path = res
+            video_link = Path(os.path.relpath(video_path, full_dir)).as_posix()
+            poster_link = (
+                Path(os.path.relpath(poster_path, full_dir)).as_posix()
+                if poster_path is not None
+                else None
+            )
+            video_snippets.append(_video_snippet(video_link, poster_link))
+
+    if ctx and (image_links or video_snippets) and not bucket_is_enabled(ctx["cfg"]):
+        print(
+            "create-moment: NOTE extra.bucket.enabled is false — assets/bucket/ links "
+            "resolve only in dev/VSCode preview until you enable it in mkdocs.yml",
+            file=sys.stderr,
+        )
 
     # --- geo: explicit --lng/--lat (per --crs) else GPS from the photo ----
     lng = lat = None
@@ -685,6 +868,9 @@ def main():
             lines.append(f"![{alt}]({link})")
         else:
             lines.append(f"![Image]({link})")
+    for snippet in video_snippets:
+        lines.append("")
+        lines.append(snippet)
     lines.append("")
 
     with open(filepath, "w", encoding="utf-8") as f:
@@ -698,6 +884,9 @@ def main():
     print(f"Created: {filepath}")
     if image_links:
         print(f"Images:  {', '.join(image_links)}")
+    if video_snippets:
+        print(f"Videos:  {len(video_snippets)} embedded (Plyr-enhanced in moment pages)")
+    if image_links or video_snippets:
         print("         (assets/bucket/ links are rewritten to the bucket URL at build time)")
     if args.image and not image_links:
         # the moment is saved (content-only) but the run must not look like a
@@ -708,9 +897,16 @@ def main():
             file=sys.stderr,
         )
         return 1
+    if args.video and not video_snippets:
+        print(
+            "create-moment: ERROR all videos failed — moment saved without videos; "
+            "exit code 1 so the bot does not publish it",
+            file=sys.stderr,
+        )
+        return 1
     print("Preview: uv run poe server  →  http://localhost:8000/moments/")
     return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
