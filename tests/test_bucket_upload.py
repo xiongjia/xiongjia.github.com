@@ -304,3 +304,71 @@ class TestMaxSize:
     def test_config_and_default(self, clear_bucket_env):
         assert bu._resolve_max_size_mb(None, "5") == 5
         assert bu._resolve_max_size_mb(None, "") == 10
+
+
+# --- video uploads ---
+
+
+class TestVideoUpload:
+    def _mock_video(self, monkeypatch, payload=b"MP4DATA"):
+        vcfg = {
+            "max_dimension": 1280,
+            "crf": 27,
+            "fps": 30,
+            "audio_bitrate": "128k",
+            "preset": "medium",
+            "max_size_mb": 20.0,
+        }
+        monkeypatch.setattr(bu, "video_config", lambda: vcfg)
+
+        def _fake_transcode(src, dst, **kwargs):
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_bytes(payload)
+            return dst
+
+        monkeypatch.setattr(bu, "transcode_video", _fake_transcode)
+
+    def test_video_upload_flow(self, run, monkeypatch, tmp_path, capsys):
+        self._mock_video(monkeypatch)
+        src = tmp_path / "clip.mov"
+        src.write_bytes(b"PHONEVIDEO")
+        assert _main(monkeypatch, ["--confirm", str(src)]) == 0
+
+        assert run == [
+            [
+                "rclone",
+                "copyto",
+                str(tmp_path / ".bucket/img/2026/08/16_101112_clip.mp4"),
+                "r2:web-assets/data/img/img/2026/08/16_101112_clip.mp4",
+                "--s3-no-check-bucket",
+                "--progress",
+            ]
+        ]
+        local = tmp_path / "docs/assets/bucket/img/2026/08/16_101112_clip.mp4"
+        assert local.read_bytes() == b"MP4DATA"
+        assert not (tmp_path / ".bucket").exists()
+        out = capsys.readouterr().out
+        assert "key:   data/img/img/2026/08/16_101112_clip.mp4" in out
+
+    def test_video_dry_run_cleans_temp(self, run, monkeypatch, tmp_path, capsys):
+        self._mock_video(monkeypatch)
+        src = tmp_path / "clip.mov"
+        src.write_bytes(b"PHONEVIDEO")
+        assert _main(monkeypatch, [str(src)]) == 0
+        assert run == []
+        assert not (tmp_path / "docs").exists()
+        assert not (tmp_path / ".bucket").exists()
+        out = capsys.readouterr().out
+        assert "[DRY-RUN] rclone copyto" in out
+
+    def test_video_output_over_size_limit_rejected(self, run, monkeypatch, tmp_path, capsys):
+        self._mock_video(monkeypatch, payload=b"X" * 16)
+        vcfg = bu.video_config()
+        vcfg["max_size_mb"] = 0.00001  # 10 bytes
+        monkeypatch.setattr(bu, "video_config", lambda: vcfg)
+        src = tmp_path / "clip.mov"
+        src.write_bytes(b"SRC")
+        assert _main(monkeypatch, ["--confirm", str(src)]) == 1
+        assert run == []
+        assert not (tmp_path / "docs").exists()
+        assert "video limit" in capsys.readouterr().err

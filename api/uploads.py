@@ -3,11 +3,12 @@
 Files arrive as base64 JSON (no python-multipart dependency) and land in
 ``<BOT_API_LOG_DIR>/uploads/`` — git-ignored runtime data, the slot the
 history module already reserves for upload staging. The console references
-the returned absolute paths as ``--image`` values; create_moment reads them
-via absolute host paths, so worktree runs work unchanged.
+the returned absolute paths as ``--image`` / ``--video`` values;
+create_moment reads them via absolute host paths, so worktree runs work
+unchanged.
 
 Files keep the **uploaded (sanitized) name — no timestamp/uuid prefix** —
-so the image key stem stays the author's filename (create_moment sanitizes
+so the media key stem stays the author's filename (create_moment sanitizes
 it again for the bucket key). A re-upload of the same name **overwrites**
 the staging file (the moment flow converts + uploads to R2 immediately, so
 staging is transient) — note: a moment staged but not yet run would pick up
@@ -30,10 +31,16 @@ UPLOAD_DIR = LOG_DIR / "uploads"
 
 # accepted image types (create_moment's own set, incl. .webp sources)
 _IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
+# accepted video types (transcoded server-side by create_moment --video)
+_VIDEO_EXTS = {".mp4", ".mov", ".m4v", ".webm", ".mkv", ".avi"}
 
-# decoded-size guard per file: bucket-upload's default limit is 10 MB; keep
-# headroom while bounding the request body
+# decoded-size guard per file: bucket-upload's default image limit is 10 MB;
+# keep headroom while bounding the request body
 MAX_UPLOAD_BYTES = 25 * 1024 * 1024
+# phone videos are much larger than the 10MB image limit (30s 1080p ≈ 50-150MB)
+# before create_moment transcodes them down to a few MB — allow a generous
+# staging cap (base64 JSON doubles memory, keep it bounded)
+MAX_VIDEO_UPLOAD_BYTES = 300 * 1024 * 1024
 
 # staging is transient — prune upload files untouched for this long
 STALE_DAYS = 30
@@ -46,7 +53,8 @@ def sanitize_name(name: str) -> str:
 
     ``My Photo.JPG`` → ``my_photo.jpg``; the saved path stays space-free so
     it survives the bot spec format (which re-splits on whitespace). The
-    extension must be one of ``create_moment``'s accepted image types.
+    extension must be one of the accepted image/video types (``create_moment``
+    accepts the same sets for ``--image`` / ``--video``).
 
     Deliberately NOT reusing ``bucket_upload.sanitize_filename``: that one
     normalizes a bucket key *stem* (falls back to ``noname`` when no ASCII
@@ -57,8 +65,11 @@ def sanitize_name(name: str) -> str:
     cleaned = _FILENAME_SAFE.sub("_", raw)
     cleaned = re.sub(r"\.{2,}", ".", cleaned)  # photo..png → photo.png
     p = Path(cleaned.strip("._"))
-    if p.suffix.lower() not in _IMAGE_EXTS:
-        raise ValueError(f"unsupported image type: {p.suffix or '(none)'} (png/jpg/jpeg/webp)")
+    if p.suffix.lower() not in _IMAGE_EXTS | _VIDEO_EXTS:
+        raise ValueError(
+            f"unsupported media type: {p.suffix or '(none)'} "
+            "(png/jpg/jpeg/webp/mp4/mov/m4v/webm/mkv/avi)"
+        )
     return f"{p.stem}{p.suffix.lower()}"
 
 
@@ -133,10 +144,12 @@ def save_uploads(items: list[dict]) -> list[str]:
             raise ValueError(f"{name}: invalid base64 data") from exc
         if not raw:
             raise ValueError(f"{name}: empty file")
-        if len(raw) > MAX_UPLOAD_BYTES:
+        limit = (
+            MAX_VIDEO_UPLOAD_BYTES if Path(name).suffix.lower() in _VIDEO_EXTS else MAX_UPLOAD_BYTES
+        )
+        if len(raw) > limit:
             raise ValueError(
-                f"{name}: {len(raw) / 1e6:.1f}MB exceeds the "
-                f"{MAX_UPLOAD_BYTES / 1e6:.0f}MB upload limit"
+                f"{name}: {len(raw) / 1e6:.1f}MB exceeds the {limit / 1e6:.0f}MB upload limit"
             )
         decoded.append((name, raw))
     # same-name files inside one batch (original names or a shared save_as)

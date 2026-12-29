@@ -88,6 +88,16 @@ extra:
     # Setting it (e.g. 2000) is the single biggest size win for phone photos
     # — a 2186x2729 q90 photo is ~1.0MB, q85+max2000 is ~0.5MB.
     # max_dimension: 2000
+  # default web video encoding for `poe optimize-video` / `bucket-upload` /
+  # `create-moment --video`: H.264 MP4, no upscaling, metadata stripped,
+  # faststart. 30s of phone video typically lands at 3-8MB with these.
+  optimize_video:
+    max_dimension: 1280   # long-edge cap; 0 = keep source size
+    crf: 27               # x264 CRF, lower = better/bigger
+    fps: 30               # 0 = keep source frame rate
+    audio_bitrate: "128k"
+    preset: medium
+    max_size_mb: 20       # post-transcode output limit (upload rejects larger)
   # Film & TV archive (Douban sync; see internal/film-tv-design.md)
   film_tv:
     local_prefix: assets/bucket/film-tv/   # cover keys are archive-relative; consumers prepend this
@@ -196,6 +206,8 @@ extra:
         - { key: rating, label: 评分, type: rating }
       misc:
         - { key: name, label: 地点, type: text }
+      attraction:
+        - { key: name, label: 景点, type: text }
     # Rankings page (extra.moment.rankings): archive-style page at
     # /moments/rankings/ grouping rated moments per category (the meta_fields
     # tags that define a `rating` field) and listing them sorted by score.
@@ -252,6 +264,11 @@ extra:
           center: [121.5, 31.2]
           zoom: 12
           label: 上海
+        huzhou:
+          bbox: [119.3, 30.4, 120.5, 31.2]
+          center: [119.95, 30.76]
+          zoom: 12
+          label: 湖州
         tokyo:
           bbox: [139.4, 35.4, 140.2, 35.9]
           center: [139.8, 35.65]
@@ -260,7 +277,11 @@ extra:
       tag_emoji:
         film: 🎬
         food: 🍽️
+        coffee: ☕
+        hotel: 🏨
+        home: 🏠
         hospital: 🏥
+        attraction: 🏛️
       # Marker emoji for the generic 其他 bucket (moments whose tags have no
       # tag_emoji entry). Separate key on purpose: tag_emoji's own ``_other``
       # entry is reserved for a literal "_other" tag and never applies here.
@@ -312,6 +333,7 @@ extra_css:
   - assets/stylesheets/fitness.css
   - assets/stylesheets/running.css
   - assets/stylesheets/film-tv.css
+  - assets/stylesheets/plyr.min.css
 extra_javascript:
   - assets/javascripts/retire.js
   - assets/javascripts/fitness.js
@@ -320,6 +342,8 @@ extra_javascript:
   - assets/javascripts/film-tv-core.js
   - assets/javascripts/film-tv.js
   - assets/javascripts/film-tv-chart.js
+  - assets/javascripts/plyr.min.js
+  - assets/javascripts/moment-video.js
   
 # hooks (custom Python modules treated as plugins)
 hooks:

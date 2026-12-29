@@ -78,13 +78,14 @@ check-fmt = [
 ]
 lint-py = "ruff check ."
 optimize-images = { cmd = "python scripts/optimize_images.py", help = "Convert PNG/JPG/JPEG images in docs/ to WebP and update .md references (quality: --quality, else mkdocs.yml extra.optimize_images.quality; optional long-edge cap: --max-dimension, else extra.optimize_images.max_dimension, off by default)" }
+optimize-video = { cmd = "python scripts/optimize_video.py", help = "Transcode video(s) to web-friendly H.264 MP4 (max 1280px, faststart, metadata stripped; --poster extracts a WebP poster): uv run poe optimize-video clip.mov --poster" }
 add-weight-week = { cmd = "python scripts/add_weight_week.py", help = "Add an empty week to health weight data: uv run poe add-weight-week [count]" }
 update-weight = { cmd = "python scripts/update_weight.py", help = "Record a daily weight into health data: uv run poe update-weight 82 [date]" }
 update-health-summary = { cmd = "python scripts/update_health_summary.py", help = "Regenerate the health status summary on the health index page (calls local pi CLI)" }
 sync-running = { cmd = "python scripts/sync_running.py", help = "Sync running data from the deployed running_page site into docs/notes/health/data/running.yml" }
 sync-running-splits = { cmd = "python scripts/sync_running_splits.py", help = "Fetch per-km pace splits from Garmin API + route polylines, upload to R2 (dry-run by default, pass --confirm or set SYNC_RUNNING_CONFIRM=true to upload)" }
 bucket-sync = { cmd = "python scripts/bucket_sync.py", help = "Pull docs/assets/bucket/ from R2/S3 via rclone (incremental; checksum+fast-list by default; read-only; dry-run by default, --confirm to apply; uploads happen in PicList)" }
-bucket-upload = { cmd = "python scripts/bucket_upload.py", help = "Upload images to the R2 bucket as WebP with a configured rename rule (dry-run by default; needs a read-write R2 token in .env): uv run poe bucket-upload photo.png --confirm" }
+bucket-upload = { cmd = "python scripts/bucket_upload.py", help = "Upload images (-> WebP) or videos (-> H.264 MP4) to the R2 bucket with a configured rename rule (dry-run by default; needs a read-write R2 token in .env): uv run poe bucket-upload photo.png --confirm" }
 bucket-check = { cmd = "python scripts/bucket_check.py", help = "Cross-check bucket assets vs markdown references: unreferenced local files (cleanup candidates) + md links missing from the bucket (--check-remote checks against R2): uv run poe bucket-check [--check-remote]" }
 film-tv-login = { cmd = "python scripts/film_tv_login.py", help = "Capture/validate the Douban cookie used by the film & TV sync (CDP; log in by hand, then cookies are read from the browser): uv run poe film-tv-login [--check] [--force] [--manual]" }
 sync-film-tv = { cmd = "python scripts/sync_film_tv.py", help = "Sync the Douban film & TV collection into docs/notes/film-tv/data/*.yml (lists are read anonymously; details need the cookie): uv run poe sync-film-tv [--full] [--limit N] [--only slug] [--refresh-details N] [--prune] [--dry-run]" }
@@ -95,7 +96,7 @@ film-tv-check = { cmd = "python scripts/film_tv_check.py", help = "Validate the 
 rclone-config-init = { cmd = "python scripts/rclone_config.py", help = "Non-interactively configure the rclone R2 remote from .env (R2_ACCOUNT_ID / R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY)" }
 bot = { cmd = "python scripts/git_bot.py", help = "Local bot: run tasks in an isolated worktree and publish as a PR (e.g. poe bot \"weight 82\" / --plan morning / list / submit / abort / cleanup)" }
 md2wechat = { cmd = "python scripts/md2wechat.py", help = "Convert a blog post Markdown to WeChat-compatible HTML: uv run poe md2wechat [path]" }
-create-moment = { cmd = "python scripts/create_moment.py", help = "Create a new Moment: --image auto-WebP+bucket, --tags, --place/--lng/--lat (EXIF GPS auto), --draft, --time" }
+create-moment = { cmd = "python scripts/create_moment.py", help = "Create a new Moment: --image auto-WebP+bucket, --video transcodes to MP4+poster and embeds Plyr, --tags, --place/--lng/--lat (EXIF GPS auto), --draft, --time" }
 enu = { cmd = "python scripts/enu.py", help = "English Scraps: add a scrap (poe enu add 'cumbersome') or export Anki cards (poe enu export)" }
 reading-assist = { cmd = "uv run --with pymupdf --with pypdf python scripts/reading_assist.py", help = "Reading Assistant: list / cache (fetch+extract) / read (AI analysis) / run (cache+read) — [slug] | --dry-run" }
 collect-add = { cmd = "python scripts/collect.py add", help = "Collect a resource → inbox (needs AI arch): poe collect-add 'content'" }

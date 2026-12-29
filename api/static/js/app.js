@@ -263,6 +263,58 @@ function renderFieldList(container, fields) {
       container.appendChild(wrap);
       if (help) container.appendChild(help);
       continue;
+    } else if (f.type === "videos") {
+      // uploaded video rows: each row = [path | ×] — 📁 Upload videos is the
+      // primary action; a muted "add path manually" link appends an empty row.
+      const wrap = document.createElement("div");
+      wrap.className = "videos-wrap";
+      wrap.dataset.name = f.name;
+      if (help) {
+        wrap.setAttribute("role", "group");
+        wrap.setAttribute("aria-describedby", help.id);
+      }
+      if (f.upload) {
+        const bar = document.createElement("div");
+        bar.className = "videos-bar";
+        const fileInput = document.createElement("input");
+        fileInput.type = "file";
+        fileInput.accept = "video/*";
+        fileInput.multiple = true;
+        fileInput.hidden = true;
+        const saveAsInput = document.createElement("input");
+        saveAsInput.type = "text";
+        saveAsInput.placeholder = "save as (optional)";
+        saveAsInput.className = "video-saveas";
+        saveAsInput.title =
+          "Custom save filename for the uploads (extension kept from the original; " +
+          "empty = keep original names)";
+        fileInput.addEventListener("change", () => uploadVideos(wrap, fileInput, saveAsInput));
+        const upBtn = document.createElement("button");
+        upBtn.type = "button";
+        upBtn.className = "upload-btn";
+        upBtn.textContent = "📁 Upload videos";
+        upBtn.title = "Pick video files from this computer — each file becomes a row";
+        upBtn.addEventListener("click", () => fileInput.click());
+        bar.appendChild(upBtn);
+        bar.appendChild(saveAsInput);
+        bar.appendChild(fileInput);
+        wrap.appendChild(bar);
+      }
+      const manual = document.createElement("button");
+      manual.type = "button";
+      manual.className = "videos-add";
+      manual.textContent = "＋ add video path manually";
+      manual.title = "Add a row and type a video path (e.g. a .bot-api/uploads/… file)";
+      manual.addEventListener("click", () => {
+        const row = addVideoRow(wrap);
+        if (row) row.querySelector(".video-path").focus();
+      });
+      wrap.appendChild(manual);
+      label.textContent = labelText;
+      container.appendChild(label);
+      container.appendChild(wrap);
+      if (help) container.appendChild(help);
+      continue;
     } else if (f.type === "textarea") {
       input = document.createElement("textarea");
       input.placeholder = f.label;
@@ -346,10 +398,32 @@ function addImageRow(wrap, path) {
   return row;
 }
 
-// browser file picker → base64 JSON → /api/upload → one image row per file;
-// an optional "save as" value renames every uploaded file (extension kept
-// from the original)
-async function uploadImages(wrap, fileInput, saveAsInput) {
+// append one video row (path | ×) to the video list; *path* pre-fills the
+// path input (e.g. from an upload). Returns the row.
+function addVideoRow(wrap, path) {
+  const row = document.createElement("div");
+  row.className = "video-row";
+  const pathInput = document.createElement("input");
+  pathInput.type = "text";
+  pathInput.placeholder = "video path";
+  pathInput.className = "video-path";
+  if (path) pathInput.value = path;
+  const del = document.createElement("button");
+  del.type = "button";
+  del.className = "repeat-del";
+  del.textContent = "×";
+  del.title = "Remove this video";
+  del.addEventListener("click", () => row.remove());
+  row.appendChild(pathInput);
+  row.appendChild(del);
+  wrap.appendChild(row);
+  return row;
+}
+
+// browser file picker → base64 JSON → /api/upload → one row per file (images
+// or videos); an optional "save as" value renames every uploaded file
+// (extension kept from the original)
+async function uploadFiles(wrap, fileInput, saveAsInput, kind) {
   const files = [...fileInput.files];
   if (!files.length) return;
   const saveAs = (saveAsInput && saveAsInput.value.trim()) || "";
@@ -371,13 +445,28 @@ async function uploadImages(wrap, fileInput, saveAsInput) {
       method: "POST",
       body: JSON.stringify({ files: items }),
     });
-    for (const path of res.files) addImageRow(wrap, path);
-    appendLog({ time: "--:--:--", level: "ok", msg: `📁 uploaded ${res.files.length} image(s)` });
+    for (const path of res.files) {
+      if (kind === "video") addVideoRow(wrap, path);
+      else addImageRow(wrap, path);
+    }
+    appendLog({
+      time: "--:--:--",
+      level: "ok",
+      msg: `📁 uploaded ${res.files.length} ${kind}(s)`,
+    });
   } catch (err) {
     appendLog({ time: "--:--:--", level: "err", msg: `📁 upload failed: ${err.message}` });
   } finally {
     fileInput.value = ""; // allow re-picking the same file
   }
+}
+
+function uploadImages(wrap, fileInput, saveAsInput) {
+  return uploadFiles(wrap, fileInput, saveAsInput, "image");
+}
+
+function uploadVideos(wrap, fileInput, saveAsInput) {
+  return uploadFiles(wrap, fileInput, saveAsInput, "video");
 }
 
 // the sibling fields a checkbox gates (comma-separated `enables`)
@@ -522,6 +611,13 @@ function collectFields() {
       }))
       .filter((r) => r.path);
     if (rows.length) fields[wrap.dataset.name] = rows;
+  }
+  // uploaded video rows → [path, ...]
+  for (const wrap of box.querySelectorAll(".videos-wrap")) {
+    const values = [...wrap.querySelectorAll(".video-row")]
+      .map((row) => row.querySelector(".video-path").value.trim())
+      .filter((v) => v !== "");
+    if (values.length) fields[wrap.dataset.name] = values;
   }
   return fields;
 }

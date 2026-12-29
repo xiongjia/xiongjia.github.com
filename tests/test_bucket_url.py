@@ -237,3 +237,27 @@ class TestEnvBaseUrl:
             rewrite_url("../../assets/bucket/a.webp", mappings) == "https://test.example.com/a.webp"
         )
         monkeypatch.delenv(MKDOCS_BUCKET_BASE_URL_ENV)
+
+
+class TestRewritePoster:
+    def test_poster_attr_rewritten(self):
+        html = (
+            '<video poster="../../assets/bucket/clip.poster.webp">'
+            '<source src="../../assets/bucket/clip.mp4" type="video/mp4">'
+            "</video>"
+        )
+        out = rewrite_html(html, _normalized())
+        assert 'poster="http://xxx.r2.dev/web-assets/img/clip.poster.webp"' in out
+        assert 'src="http://xxx.r2.dev/web-assets/img/clip.mp4"' in out
+
+    def test_poster_external_untouched(self):
+        html = '<video poster="https://cdn.example/p.webp"></video>'
+        assert rewrite_html(html, _normalized()) == html
+
+
+class TestRewriteHtmlAttrBoundaries:
+    def test_data_attributes_not_rewritten(self):
+        html = (
+            '<img data-src="../../assets/bucket/x.webp" data-poster="../../assets/bucket/p.webp">'
+        )
+        assert rewrite_html(html, _normalized()) == html

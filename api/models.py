@@ -231,15 +231,29 @@ _TASK_FIELDS: dict[str, list[dict[str, Any]]] = {
         {
             "name": "no_upload",
             "type": "checkbox",
-            "label": "Stage image locally only (skip bucket upload)",
+            "label": "Stage media locally only (skip bucket upload)",
             "default": False,
             "arg": "--no-upload",
             "emit": "checked",
             "tab": "Images",
             "help": (
-                "Convert + stage the WebP under docs/assets/bucket/ without "
-                "uploading it to R2 — upload later with PicList or "
-                "`poe bucket-upload`."
+                "Convert/transcode + stage the media under docs/assets/bucket/ without "
+                "uploading it to R2 — upload later with PicList or `poe bucket-upload`."
+            ),
+        },
+        {
+            "name": "videos",
+            "type": "videos",
+            "label": "Videos (uploaded; transcoded to web MP4 + poster)",
+            "tab": "Video",
+            "upload": True,
+            "help": (
+                "Each video is transcoded to a web MP4 (H.264, max 1280px, metadata "
+                "stripped) with a poster WebP, uploaded to the bucket and embedded in "
+                "the moment with a Plyr player. 'save as' (optional) renames every "
+                "file in this batch, keeping the original extension. Phone videos of "
+                "~30s are usually 30-150MB — the console accepts them up to 300MB and "
+                "the transcode shrinks them to a few MB."
             ),
         },
         {
@@ -319,7 +333,7 @@ _TASK_FIELDS: dict[str, list[dict[str, Any]]] = {
                 "Structured metadata, one KEY=VALUE row each (values must not "
                 "contain spaces). Keys depend on the moment's tags, as "
                 "configured in mkdocs.yml extra.moment.meta_fields: "
-                "food → name + rating, film → name + rating, misc → name. "
+                "food → name + rating, film → name + rating, misc → name, attraction → name. "
                 "Examples: name=老上海面馆, rating=4 — rating is an integer "
                 "1–5 rendered as ★ stars (out-of-range values are hidden). "
                 "A photo's EXIF camera/photo_date are added automatically. "
@@ -518,9 +532,9 @@ def _is_field_set(field: FieldSchema, value: Any) -> bool:
     if isinstance(value, dict):
         return bool(value)
     if isinstance(value, list):
-        if field.type == "images":
-            # mirror assembly: only a row with a path yields an --image arg,
-            # so [{"path": ""}] must NOT satisfy `requires: images`
+        if field.type in ("images", "videos"):
+            # mirror assembly: only a row with a path yields an --image / --video
+            # arg, so [{"path": ""}] must NOT satisfy `requires: images`
             return any(
                 str(row.get("path") or "").strip()
                 if isinstance(row, dict)
@@ -632,6 +646,21 @@ def assemble_args(task: str, fields: dict[str, Any]) -> list[str]:
                 if cap:
                     _no_space(cap, f"{f.name}.caption")
                 flags.append(f"--image={path}" if not cap else f"--image={path}|{cap}")
+            continue
+        if f.type == "videos":
+            # uploaded video paths → one --video per row (list of paths or
+            # [{path}] rows; captions/alt text are not attached to videos)
+            rows = value if isinstance(value, list) else ([value] if value else [])
+            for row in rows:
+                path = (
+                    str(row.get("path") or "").strip()
+                    if isinstance(row, dict)
+                    else str(row or "").strip()
+                )
+                if not path:
+                    continue
+                _no_space(path, f.name)
+                flags.append(f"--video={path}")
             continue
         if isinstance(f.arg, int):
             if value is None or value == "":

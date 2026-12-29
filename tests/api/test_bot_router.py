@@ -124,7 +124,7 @@ def test_upload_rejects_unsupported(client):
         json={"files": [{"name": "notes.txt", "data": base64.b64encode(b"x").decode()}]},
     )
     assert r.status_code == 400
-    assert "unsupported image type" in r.json()["detail"]
+    assert "unsupported media type" in r.json()["detail"]
 
 
 def test_upload_rejects_invalid_base64(client):

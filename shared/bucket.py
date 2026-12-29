@@ -161,11 +161,11 @@ def rewrite_url(url: str, mappings: list[dict]) -> str:
     return url
 
 
-_ATTR_PATTERN = re.compile(r'(src|href)=(["\'])([^"\']*)\2')
+_ATTR_PATTERN = re.compile(r'(?<![\w-])(src|href|poster)=(["\'])([^"\']*)\2')
 
 
 def rewrite_html(html: str, mappings: list[dict]) -> str:
-    """Rewrite every src/href in an HTML fragment that matches a mapping.
+    """Rewrite every src/href/poster in an HTML fragment that matches a mapping.
 
     Used by the build hook (``on_page_content``) and by the moment plugin for
     its own rendered HTML (``moment.html``), which never passes through

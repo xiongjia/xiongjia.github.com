@@ -185,6 +185,7 @@ def test_text_moment_schema_exposes_all_parameters():
         "slug:text",
         "tags:text",
         "images:images",
+        "videos:videos",
         "no_upload:checkbox",
         "draft:checkbox",
         "place:text",
@@ -201,6 +202,8 @@ def test_text_moment_schema_exposes_all_parameters():
     assert s["images"].arg is None  # paired rows are assembled specially
     assert s["meta"].arg == "--meta"
     assert s["images"].upload is True  # browser file-picker stages via /api/upload
+    assert s["videos"].upload is True
+    assert s["videos"].arg is None  # rows are assembled specially into --video
     assert s["meta"].upload is False
 
 
@@ -211,9 +214,10 @@ def test_text_moment_tab_grouping():
     for f in s.fields:
         if f.tab:
             tabs.setdefault(f.tab, []).append(f.name)
-    assert list(tabs) == ["Content", "Images", "Location", "Meta"]
+    assert list(tabs) == ["Content", "Images", "Video", "Location", "Meta"]
     assert tabs["Content"] == ["content", "time", "time_from_exif", "slug", "tags", "draft"]
     assert tabs["Images"] == ["images", "no_upload"]
+    assert tabs["Video"] == ["videos"]
     assert tabs["Location"] == ["place", "set_gps", "lng", "lat", "crs", "region"]
     assert tabs["Meta"] == ["meta"]
 
@@ -685,3 +689,13 @@ def test_trim_active(monkeypatch):
     assert len(active_runs) == 3
     assert "0" not in active_runs and "1" not in active_runs
     active_runs.clear()
+
+
+def test_text_moment_videos_assemble():
+    """Uploaded video rows map to --video=<path> flags (no caption folding)."""
+    assert assemble_args(
+        "text-moment",
+        {"content": "x", "videos": ["a.mp4", {"path": "b.mov"}, {"path": ""}, ""]},
+    ) == ["x", "--video=a.mp4", "--video=b.mov"]
+    with pytest.raises(ValueError, match="must not contain spaces"):
+        assemble_args("text-moment", {"content": "x", "videos": ["a b.mp4"]})
