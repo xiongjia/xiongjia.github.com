@@ -377,6 +377,7 @@ plugins:
         - assets/javascripts/film-tv-core.js
         - assets/javascripts/film-tv.js
         - assets/javascripts/film-tv-chart.js
+        - assets/javascripts/moment-video.js
   - search:
   - macros:
       # single local module_name allowed by the plugin → shared/macros/loader.py
