@@ -912,3 +912,47 @@ details.film-tv-chart[open] > summary::after {
   max-width: 100%;
   height: auto;
 }
+
+/* Year-review poster wall (static HTML in a blog post; see the 2026 summary) */
+.film-tv-year__wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0 1.4rem;
+}
+
+.film-tv-year__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin: 0;
+}
+
+.film-tv-year__card img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 0.3rem;
+  background: var(--md-default-fg-color--lightest);
+  box-shadow: 0 0.05rem 0.3rem rgba(0, 0, 0, 0.18);
+}
+
+.film-tv-year__card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-size: 0.68rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.film-tv-year__stars {
+  color: #f59e0b;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.film-tv-year__ticket {
+  margin-left: 0.2rem;
+  font-size: 0.62rem;
+}
