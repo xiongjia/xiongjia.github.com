@@ -1,7 +1,201 @@
 {
  "count": 200,
- "first_date": "2017-01-27",
+ "first_date": "2017-01-28",
  "items": [
+  {
+   "casts": [
+    "元斌",
+    "金赛纶",
+    "Thanayong Wongtrakul（坦纳永·王特拉库）",
+    "金太勋",
+    "金熙元",
+    "宋永彰",
+    "李忠弼",
+    "金成伍",
+    "金孝书",
+    "白秀莲"
+   ],
+   "category": "feature",
+   "comment": "元斌演完这部后就去忙着生小孩了...",
+   "cover": "covers/4249355/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4249355/01.webp",
+   "date": "2017-01-28",
+   "directors": [
+    "李桢凡"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "剧情",
+    "动作",
+    "惊悚",
+    "犯罪"
+   ],
+   "id": "4249355",
+   "missing": false,
+   "original_title": "아저씨",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 119,
+   "slug": "the-man-from-nowhere",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "孤胆特工",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/4249355/",
+   "writers": [
+    "李桢凡"
+   ],
+   "year": 2010
+  },
+  {
+   "casts": [
+    "刘烨",
+    "张译",
+    "段博文",
+    "王子文",
+    "谭卓",
+    "王砚辉",
+    "颜北",
+    "孙磊",
+    "施宁",
+    "王云辉"
+   ],
+   "category": "feature",
+   "comment": "凶手死的时候还挺难过的...",
+   "cover": "covers/26284621/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26284621/01.webp",
+   "date": "2017-01-28",
+   "directors": [
+    "曹保平"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "犯罪"
+   ],
+   "id": "26284621",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 110,
+   "slug": "cock-and-bull",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "追凶者也",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26284621/",
+   "writers": [
+    "张天辉",
+    "阳建军",
+    "曹保平"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Luke Treadaway（卢克·崔德威）",
+    "猫鲍勃",
+    "Ruta Gedmintas（露塔·格德米纳斯）",
+    "Joanne Froggatt（琼安·弗洛加特）",
+    "Anthony Head（安东尼·海德）",
+    "戴伦·伊万斯",
+    "里维拉·吉迪恩",
+    "Lorraine Ashbourne（洛琳·阿什伯恩）",
+    "阿卡巴尔·库尔塔",
+    "约翰·亨肖"
+   ],
+   "category": "feature",
+   "comment": "全场最佳 Bob",
+   "cover": "covers/26685451/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26685451/01.webp",
+   "date": "2017-01-27",
+   "directors": [
+    "Roger Spottiswoode（罗杰·斯波蒂斯伍德）"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "传记"
+   ],
+   "id": "26685451",
+   "missing": false,
+   "original_title": "A Street Cat Named Bob",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "英国"
+   ],
+   "runtime": 103,
+   "slug": "a-street-cat-named-bob",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "流浪猫鲍勃",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26685451/",
+   "writers": [
+    "詹姆斯·鲍恩",
+    "加里·詹金斯",
+    "提姆·约翰",
+    "玛丽亚·内申"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "沈恩敬",
+    "金成伍",
+    "尹宰文"
+   ],
+   "category": "feature",
+   "comment": "做个作业真不容易...",
+   "cover": "covers/25890079/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25890079/01.webp",
+   "date": "2017-01-27",
+   "directors": [
+    "毛弘镇"
+   ],
+   "douban_score": 6.8,
+   "genres": [
+    "惊悚"
+   ],
+   "id": "25890079",
+   "missing": false,
+   "original_title": "널 기다리며",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 108,
+   "slug": "missing-you",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "KOR"
+   ],
+   "title": "等着你",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/25890079/",
+   "writers": [
+    "毛弘镇"
+   ],
+   "year": 2016
+  },
   {
    "casts": [
     "堺雅人",
@@ -9630,204 +9824,7 @@
     "翁子光"
    ],
    "year": 2015
-  },
-  {
-   "casts": [
-    "文彩元",
-    "柳演锡",
-    "赵在允",
-    "朴敏雨",
-    "李妍度",
-    "柯得熙",
-    "李姃垠",
-    "金瑟祺",
-    "李珠雨",
-    "赵仁宇"
-   ],
-   "category": "feature",
-   "cover": "covers/21766698/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/21766698/01.webp",
-   "date": "2016-05-29",
-   "directors": [
-    "曹圭章"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "喜剧",
-    "爱情"
-   ],
-   "id": "21766698",
-   "missing": false,
-   "original_title": "그날의 분위기",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "韩国"
-   ],
-   "runtime": 103,
-   "slug": "mood-of-the-day",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "KOR"
-   ],
-   "title": "那天的氛围",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/21766698/",
-   "writers": [
-    "曹圭章"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Vin Diesel（范·迪塞尔）",
-    "Paul Walker（保罗·沃克）",
-    "Dwayne Johnson（道恩·强森）",
-    "Jordana Brewster（乔丹娜·布鲁斯特）",
-    "Michelle Rodriguez（米歇尔·罗德里格兹）",
-    "Tyrese Gibson（泰瑞斯·吉布森）",
-    "姜成镐",
-    "Gal Gadot（盖尔·加朵）",
-    "卢达克里斯",
-    "Luke Evans（路克·伊凡斯）"
-   ],
-   "category": "feature",
-   "cover": "covers/6537500/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6537500/01.webp",
-   "date": "2016-05-28",
-   "directors": [
-    "林诣彬"
-   ],
-   "douban_score": 7.9,
-   "genres": [
-    "动作",
-    "犯罪"
-   ],
-   "id": "6537500",
-   "missing": false,
-   "original_title": "Furious 6",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 130,
-   "slug": "furious-6",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "速度与激情6",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/6537500/",
-   "writers": [
-    "克里斯·摩根",
-    "盖瑞·斯科特·汤普森"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "Vin Diesel（范·迪塞尔）",
-    "Paul Walker（保罗·沃克）",
-    "Jordana Brewster（乔丹娜·布鲁斯特）",
-    "Tyrese Gibson（泰瑞斯·吉布森）",
-    "卢达克里斯",
-    "姜成镐",
-    "Gal Gadot（盖尔·加朵）",
-    "Dwayne Johnson（道恩·强森）",
-    "埃尔莎·帕塔奇",
-    "泰戈·卡德隆"
-   ],
-   "category": "feature",
-   "cover": "covers/4286017/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4286017/01.webp",
-   "date": "2016-05-28",
-   "directors": [
-    "林诣彬"
-   ],
-   "douban_score": 8.5,
-   "genres": [
-    "动作",
-    "犯罪"
-   ],
-   "id": "4286017",
-   "missing": false,
-   "original_title": "Fast Five",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 130,
-   "slug": "fast-five",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "速度与激情5",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/4286017/",
-   "writers": [
-    "克里斯·摩根",
-    "盖瑞·斯科特·汤普森"
-   ],
-   "year": 2011
-  },
-  {
-   "casts": [
-    "Dakota Johnson（达科塔·约翰逊）",
-    "Rebel Wilson（蕾蓓尔·威尔森）",
-    "Alison Brie（爱丽森·布里）",
-    "Leslie Mann（莱斯利·曼恩）",
-    "Damon Wayans Jr.（小达蒙·韦恩斯）",
-    "Anders Holm（安德斯·霍尔姆）",
-    "尼可拉斯·博朗",
-    "Jake Lacy（杰克·莱西）",
-    "Jason Mantzoukas（杰森·曼楚克斯）",
-    "科林·乔斯特"
-   ],
-   "category": "feature",
-   "cover": "covers/3217770/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3217770/01.webp",
-   "date": "2016-05-28",
-   "directors": [
-    "Christian Ditter（克利斯汀·迪特）"
-   ],
-   "douban_score": 6.8,
-   "genres": [
-    "喜剧",
-    "爱情"
-   ],
-   "id": "3217770",
-   "missing": false,
-   "original_title": "How to Be Single",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 110,
-   "slug": "how-to-be-single",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "单身指南",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3217770/",
-   "writers": [
-    "艾比·科恩",
-    "马克·西尔弗斯坦",
-    "达纳·福克斯",
-    "丽兹·塔琪萝"
-   ],
-   "year": 2016
   }
  ],
- "last_date": "2016-05-28"
+ "last_date": "2016-05-29"
 }

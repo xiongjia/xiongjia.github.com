@@ -1,7 +1,190 @@
 {
  "count": 200,
- "first_date": "2026-12-19",
+ "first_date": "2026-12-31",
  "items": [
+  {
+   "casts": [
+    "提莫西·查拉梅",
+    "赞达亚",
+    "Jason Momoa（杰森·莫玛）",
+    "Javier Bardem（哈维尔·巴登）",
+    "Rebecca Ferguson（丽贝卡·弗格森）",
+    "Florence Pugh（弗洛伦丝·皮尤）",
+    "Robert Pattinson（罗伯特·帕丁森）",
+    "Anya Taylor-Joy（安雅·泰勒-乔伊）",
+    "伊萨赫·德·班克尔",
+    "Josh Brolin（乔什·布洛林）"
+   ],
+   "category": "feature",
+   "cover": "covers/36787273/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36787273/01.webp",
+   "date": "2026-12-31",
+   "directors": [
+    "Denis Villeneuve（丹尼斯·维伦纽瓦）"
+   ],
+   "douban_score": null,
+   "genres": [
+    "剧情",
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "id": "36787273",
+   "missing": false,
+   "original_title": "Dune: Part Three",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 150,
+   "slug": "dune-part-three",
+   "status": "collect",
+   "tags": [],
+   "title": "沙丘3",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/36787273/",
+   "writers": [
+    "Denis Villeneuve（丹尼斯·维伦纽瓦）",
+    "布莱恩·K·沃恩"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "具教焕",
+    "高允贞",
+    "吴政世",
+    "姜末琴",
+    "朴解浚",
+    "裴宗玉",
+    "韩善伙",
+    "崔元英",
+    "全裴修",
+    "沈熙燮"
+   ],
+   "category": "series",
+   "cover": "covers/37335468/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/37335468/01.webp",
+   "date": "2026-12-30",
+   "directors": [
+    "车荣勋"
+   ],
+   "douban_score": 8.6,
+   "episodes": 12,
+   "genres": [
+    "剧情"
+   ],
+   "id": "37335468",
+   "missing": false,
+   "original_title": "모두가 자신의 무가치함과 싸우고 있다",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 68,
+   "slug": "everyone-is-fighting-their-own-worthlessness",
+   "status": "collect",
+   "tags": [],
+   "title": "努力克服自卑的我们",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/37335468/",
+   "writers": [
+    "朴惠英"
+   ],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "Elizabeth Holmes（伊丽莎白·霍姆斯）",
+    "Nathan Fielder（内森·菲尔德）",
+    "Billy Evans（比利·埃文斯）",
+    "Amanda Seyfried（阿曼达·塞弗里德）",
+    "Christopher Abbott（克里斯托弗·阿波特）",
+    "Lance Oppenheim（兰斯·奥本海姆）",
+    "加里·维尔姆斯",
+    "菲利普·安德瑞·波铁洛",
+    "尼克·乔克西"
+   ],
+   "category": "documentary",
+   "cover": "covers/38643086/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/38643086/01.webp",
+   "date": "2026-12-29",
+   "directors": [
+    "Nathan Fielder（内森·菲尔德）",
+    "Lance Oppenheim（兰斯·奥本海姆）"
+   ],
+   "douban_score": 8.4,
+   "genres": [
+    "纪录片",
+    "犯罪"
+   ],
+   "id": "38643086",
+   "missing": false,
+   "original_title": "You Can See Everything",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 174,
+   "slug": "you-can-see-everything",
+   "status": "collect",
+   "tags": [],
+   "title": "一切如你所见",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/38643086/",
+   "writers": [],
+   "year": 2026
+  },
+  {
+   "casts": [
+    "宋慧乔",
+    "孔刘",
+    "金雪炫",
+    "车胜元",
+    "李荷妮",
+    "罗文姬",
+    "金正宇",
+    "金政振",
+    "丁瑞妍",
+    "李载熙"
+   ],
+   "category": "series",
+   "cover": "covers/36924132/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36924132/01.webp",
+   "date": "2026-12-29",
+   "directors": [
+    "李允正"
+   ],
+   "douban_score": 9.0,
+   "episodes": 22,
+   "genres": [
+    "剧情",
+    "爱情",
+    "历史"
+   ],
+   "id": "36924132",
+   "missing": false,
+   "original_title": "천천히 강렬하게",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 55,
+   "slug": "tantara",
+   "status": "collect",
+   "tags": [],
+   "title": "梦响年代",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/36924132/",
+   "writers": [
+    "卢熙京"
+   ],
+   "year": 2026
+  },
   {
    "casts": [
     "Ranbir Kapoor（兰比尔·卡普尔）",
@@ -9232,185 +9415,7 @@
     "大卫·斯卡尔帕"
    ],
    "year": 2024
-  },
-  {
-   "casts": [
-    "佟心竹",
-    "张闻天",
-    "姜贺",
-    "李进",
-    "张遥函",
-    "林强",
-    "赵铭洲",
-    "张艾",
-    "王妮",
-    "张云明"
-   ],
-   "category": "anime",
-   "cover": "covers/37040084/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/37040084/01.webp",
-   "date": "2024-11-16",
-   "directors": [
-    "翁劼",
-    "黄成希",
-    "赵婧妍"
-   ],
-   "douban_score": null,
-   "episodes": 6,
-   "genres": [
-    "爱情",
-    "动画",
-    "悬疑",
-    "短片",
-    "奇幻",
-    "古装"
-   ],
-   "id": "37040084",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 5,
-   "slug": "douban-37040084",
-   "status": "collect",
-   "tags": [],
-   "title": "六样情",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/37040084/",
-   "writers": [
-    "杨奇"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "Demi Moore（黛米·摩尔）",
-    "Margaret Qualley（玛格丽特·库里）",
-    "Dennis Quaid（丹尼斯·奎德）",
-    "Edward Hamilton-Clark（爱德华·汉密尔顿-克拉克）",
-    "Gore Abrams（戈雷·阿布拉姆斯）",
-    "奥斯卡·莱斯格",
-    "克里斯蒂安·埃里克森",
-    "罗宾·格里尔",
-    "汤姆·莫顿",
-    "雨果·迭戈·加西亚"
-   ],
-   "category": "feature",
-   "cover": "covers/35882838/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35882838/01.webp",
-   "date": "2024-11-16",
-   "directors": [
-    "Coralie Fargeat（科拉莉·法尔雅）"
-   ],
-   "douban_score": 7.5,
-   "genres": [
-    "剧情",
-    "恐怖"
-   ],
-   "id": "35882838",
-   "missing": false,
-   "original_title": "The Substance",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "法国",
-    "英国",
-    "美国"
-   ],
-   "runtime": 141,
-   "slug": "the-substance",
-   "status": "collect",
-   "tags": [],
-   "title": "某种物质",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35882838/",
-   "writers": [
-    "Coralie Fargeat（科拉莉·法尔雅）"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "刘思岑",
-    "贺文潇",
-    "刘晴"
-   ],
-   "category": "anime",
-   "cover": "covers/36832646/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36832646/01.webp",
-   "date": "2024-11-11",
-   "directors": [
-    "段荣臻"
-   ],
-   "douban_score": 6.7,
-   "episodes": 16,
-   "genres": [
-    "动画",
-    "奇幻"
-   ],
-   "id": "36832646",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "immortality-iv",
-   "status": "collect",
-   "tags": [],
-   "title": "永生之海噬仙灵",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/36832646/",
-   "writers": [
-    "万佳龙",
-    "苗铱"
-   ],
-   "year": 2024
-  },
-  {
-   "casts": [
-    "刘思岑",
-    "贺文潇",
-    "刘晴"
-   ],
-   "category": "anime",
-   "cover": "covers/36590019/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36590019/01.webp",
-   "date": "2024-11-11",
-   "directors": [
-    "刘猛"
-   ],
-   "douban_score": 7.0,
-   "episodes": 16,
-   "genres": [
-    "动作",
-    "动画",
-    "奇幻",
-    "古装"
-   ],
-   "id": "36590019",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "immortality-iii",
-   "status": "collect",
-   "tags": [],
-   "title": "永生之气壮山河",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/36590019/",
-   "writers": [
-    "白杨",
-    "万佳龙"
-   ],
-   "year": 2024
   }
  ],
- "last_date": "2024-11-11"
+ "last_date": "2024-11-23"
 }

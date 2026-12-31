@@ -1,7 +1,185 @@
 {
  "count": 200,
- "first_date": "2024-11-10",
+ "first_date": "2024-11-16",
  "items": [
+  {
+   "casts": [
+    "佟心竹",
+    "张闻天",
+    "姜贺",
+    "李进",
+    "张遥函",
+    "林强",
+    "赵铭洲",
+    "张艾",
+    "王妮",
+    "张云明"
+   ],
+   "category": "anime",
+   "cover": "covers/37040084/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/37040084/01.webp",
+   "date": "2024-11-16",
+   "directors": [
+    "翁劼",
+    "黄成希",
+    "赵婧妍"
+   ],
+   "douban_score": null,
+   "episodes": 6,
+   "genres": [
+    "爱情",
+    "动画",
+    "悬疑",
+    "短片",
+    "奇幻",
+    "古装"
+   ],
+   "id": "37040084",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 5,
+   "slug": "douban-37040084",
+   "status": "collect",
+   "tags": [],
+   "title": "六样情",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/37040084/",
+   "writers": [
+    "杨奇"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "Demi Moore（黛米·摩尔）",
+    "Margaret Qualley（玛格丽特·库里）",
+    "Dennis Quaid（丹尼斯·奎德）",
+    "Edward Hamilton-Clark（爱德华·汉密尔顿-克拉克）",
+    "Gore Abrams（戈雷·阿布拉姆斯）",
+    "奥斯卡·莱斯格",
+    "克里斯蒂安·埃里克森",
+    "罗宾·格里尔",
+    "汤姆·莫顿",
+    "雨果·迭戈·加西亚"
+   ],
+   "category": "feature",
+   "cover": "covers/35882838/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35882838/01.webp",
+   "date": "2024-11-16",
+   "directors": [
+    "Coralie Fargeat（科拉莉·法尔雅）"
+   ],
+   "douban_score": 7.5,
+   "genres": [
+    "剧情",
+    "恐怖"
+   ],
+   "id": "35882838",
+   "missing": false,
+   "original_title": "The Substance",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "法国",
+    "英国",
+    "美国"
+   ],
+   "runtime": 141,
+   "slug": "the-substance",
+   "status": "collect",
+   "tags": [],
+   "title": "某种物质",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35882838/",
+   "writers": [
+    "Coralie Fargeat（科拉莉·法尔雅）"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "刘思岑",
+    "贺文潇",
+    "刘晴"
+   ],
+   "category": "anime",
+   "cover": "covers/36832646/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36832646/01.webp",
+   "date": "2024-11-11",
+   "directors": [
+    "段荣臻"
+   ],
+   "douban_score": 6.7,
+   "episodes": 16,
+   "genres": [
+    "动画",
+    "奇幻"
+   ],
+   "id": "36832646",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "immortality-iv",
+   "status": "collect",
+   "tags": [],
+   "title": "永生之海噬仙灵",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/36832646/",
+   "writers": [
+    "万佳龙",
+    "苗铱"
+   ],
+   "year": 2024
+  },
+  {
+   "casts": [
+    "刘思岑",
+    "贺文潇",
+    "刘晴"
+   ],
+   "category": "anime",
+   "cover": "covers/36590019/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/36590019/01.webp",
+   "date": "2024-11-11",
+   "directors": [
+    "刘猛"
+   ],
+   "douban_score": 7.0,
+   "episodes": 16,
+   "genres": [
+    "动作",
+    "动画",
+    "奇幻",
+    "古装"
+   ],
+   "id": "36590019",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "immortality-iii",
+   "status": "collect",
+   "tags": [],
+   "title": "永生之气壮山河",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/36590019/",
+   "writers": [
+    "白杨",
+    "万佳龙"
+   ],
+   "year": 2024
+  },
   {
    "casts": [
     "羊仔",
@@ -9071,196 +9249,7 @@
     "广濑清志"
    ],
    "year": 2022
-  },
-  {
-   "casts": [
-    "杨皓宇",
-    "艾丽娅",
-    "王一通",
-    "蒋奇明",
-    "盛晨晨",
-    "郭帆",
-    "龚格尔",
-    "洛翼云",
-    "罗娟",
-    "关云桐"
-   ],
-   "category": "feature",
-   "cover": "covers/34941536/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34941536/01.webp",
-   "date": "2023-05-14",
-   "directors": [
-    "孔大山"
-   ],
-   "douban_score": 8.0,
-   "genres": [
-    "喜剧",
-    "科幻"
-   ],
-   "id": "34941536",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 118,
-   "slug": "journey-to-the-west",
-   "status": "collect",
-   "tags": [],
-   "title": "宇宙探索编辑部",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/34941536/",
-   "writers": [
-    "孔大山",
-    "王一通"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "尾野真千子",
-    "安田显",
-    "小西真奈美",
-    "片桐仁",
-    "前川泰之",
-    "小柳友",
-    "西村和泉",
-    "滨津隆之",
-    "奥贯薰",
-    "酒井若菜"
-   ],
-   "category": "series",
-   "cover": "covers/30416100/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30416100/01.webp",
-   "date": "2023-05-07",
-   "directors": [
-    "水田成英"
-   ],
-   "douban_score": 8.1,
-   "episodes": 4,
-   "genres": [
-    "剧情",
-    "犯罪"
-   ],
-   "id": "30416100",
-   "missing": false,
-   "original_title": "絶叫",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 52,
-   "slug": "the-voice-calling-your-name",
-   "status": "collect",
-   "tags": [],
-   "title": "绝叫",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/30416100/",
-   "writers": [
-    "池田奈津子"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "Chris Pratt（克里斯·帕拉特）",
-    "Zoe Saldana（佐伊·索尔达娜）",
-    "Dave Bautista（戴夫·巴蒂斯塔）",
-    "Karen Gillan（凯伦·吉兰）",
-    "Pom Klementieff（庞·克莱门捷夫）",
-    "Bradley Cooper（布莱德利·库珀）",
-    "Vin Diesel（范·迪塞尔）",
-    "楚克武迪·武吉",
-    "Will Poulter（威尔·保尔特）",
-    "肖恩·古恩"
-   ],
-   "category": "feature",
-   "cover": "covers/26258779/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26258779/01.webp",
-   "date": "2023-05-07",
-   "directors": [
-    "James Gunn（詹姆斯·古恩）"
-   ],
-   "douban_score": 8.3,
-   "genres": [
-    "喜剧",
-    "动作",
-    "科幻",
-    "惊悚",
-    "冒险"
-   ],
-   "id": "26258779",
-   "missing": false,
-   "original_title": "Guardians of the Galaxy Vol. 3",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 150,
-   "slug": "guardians-of-the-galaxy-vol-3",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "银河护卫队3",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26258779/",
-   "writers": [
-    "James Gunn（詹姆斯·古恩）"
-   ],
-   "year": 2023
-  },
-  {
-   "casts": [
-    "范伟",
-    "秦昊",
-    "陈明昊",
-    "李庚希",
-    "刘奕铁",
-    "蒋奇明",
-    "刘琳",
-    "史彭元",
-    "侯岩松",
-    "林晓杰"
-   ],
-   "category": "series",
-   "cover": "covers/35588177/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35588177/01.webp",
-   "date": "2023-05-02",
-   "directors": [
-    "辛爽"
-   ],
-   "douban_score": 9.4,
-   "episodes": 12,
-   "genres": [
-    "剧情",
-    "家庭",
-    "犯罪"
-   ],
-   "id": "35588177",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 60,
-   "slug": "the-long-season",
-   "status": "collect",
-   "tags": [],
-   "title": "漫长的季节",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/35588177/",
-   "writers": [
-    "于小千",
-    "潘依然",
-    "陈骥"
-   ],
-   "year": 2023
   }
  ],
- "last_date": "2023-05-02"
+ "last_date": "2023-05-26"
 }

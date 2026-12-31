@@ -1,7 +1,211 @@
 {
  "count": 200,
- "first_date": "2015-10-06",
+ "first_date": "2015-10-07",
  "items": [
+  {
+   "casts": [
+    "Mickey Rourke（米基·洛克）",
+    "Jessica Alba（杰西卡·阿尔芭）",
+    "Josh Brolin（乔什·布洛林）",
+    "Joseph Gordon-Levitt（约瑟夫·高登-莱维特）",
+    "Rosario Dawson（罗莎里奥·道森）",
+    "Bruce Willis（布鲁斯·威利斯）",
+    "Eva Green（伊娃·格林）",
+    "鲍沃斯·布斯",
+    "雷·利奥塔",
+    "克里斯托弗·米洛尼"
+   ],
+   "category": "feature",
+   "comment": "画面太美，看得都忘记看剧情了",
+   "cover": "covers/1428055/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1428055/01.webp",
+   "date": "2015-10-07",
+   "directors": [
+    "Robert Rodriguez（罗伯特·罗德里格兹）",
+    "Frank Miller（弗兰克·米勒）"
+   ],
+   "douban_score": 6.9,
+   "genres": [
+    "动作",
+    "惊悚",
+    "犯罪"
+   ],
+   "id": "1428055",
+   "missing": false,
+   "original_title": "Sin City: A Dame to Kill For",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 102,
+   "slug": "sin-city-a-dame-to-kill-for",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "罪恶之城2",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1428055/",
+   "writers": [
+    "Frank Miller（弗兰克·米勒）"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "章子怡",
+    "金城武",
+    "宋慧乔",
+    "黄晓明",
+    "佟大为",
+    "长泽雅美",
+    "秦海璐",
+    "俞飞鸿",
+    "杨祐宁",
+    "杨贵媚"
+   ],
+   "category": "feature",
+   "comment": "船都没看到几眼",
+   "cover": "covers/3078390/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3078390/01.webp",
+   "date": "2015-10-06",
+   "directors": [
+    "吴宇森"
+   ],
+   "douban_score": 6.0,
+   "genres": [
+    "剧情",
+    "爱情",
+    "战争"
+   ],
+   "id": "3078390",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国",
+    "香港"
+   ],
+   "runtime": 129,
+   "slug": "the-crossing-part-1",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS"
+   ],
+   "title": "太平轮(上)",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3078390/",
+   "writers": [
+    "王蕙玲",
+    "苏照彬",
+    "陈静慧"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "章子怡",
+    "金城武",
+    "宋慧乔",
+    "黄晓明",
+    "佟大为",
+    "长泽雅美",
+    "秦海璐",
+    "俞飞鸿",
+    "杨祐宁",
+    "杨贵媚"
+   ],
+   "category": "feature",
+   "cover": "covers/25956520/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25956520/01.webp",
+   "date": "2015-10-06",
+   "directors": [
+    "吴宇森"
+   ],
+   "douban_score": 6.6,
+   "genres": [
+    "剧情",
+    "爱情",
+    "灾难"
+   ],
+   "id": "25956520",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国",
+    "香港"
+   ],
+   "runtime": 131,
+   "slug": "the-crossing-part-2",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS"
+   ],
+   "title": "太平轮(下)·彼岸",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/25956520/",
+   "writers": [
+    "王蕙玲",
+    "苏照彬",
+    "陈静慧"
+   ],
+   "year": 2015
+  },
+  {
+   "casts": [
+    "David Thewlis（大卫·休里斯）",
+    "Miranda Richardson（米兰达·理查森）",
+    "Sophie Rundle（苏菲·兰朵）",
+    "Ken Stott（肯·斯托特）",
+    "Finn Cole（芬恩·科尔）",
+    "克洛伊·皮里",
+    "凯尔·索列尔",
+    "弗洛拉·尼科尔森",
+    "加里·戴维斯",
+    "旺达·奥普琳斯卡"
+   ],
+   "category": "feature",
+   "comment": "不错，很“英国”",
+   "cover": "covers/25955491/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25955491/01.webp",
+   "date": "2015-10-06",
+   "directors": [
+    "Aisling Walsh（艾斯林·沃什）"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "剧情",
+    "悬疑"
+   ],
+   "id": "25955491",
+   "missing": false,
+   "original_title": "An Inspector Calls",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "英国"
+   ],
+   "runtime": 87,
+   "slug": "an-inspector-calls",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "罪恶之家",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/25955491/",
+   "writers": [
+    "约翰·博因顿·普里斯特利",
+    "海伦·埃德蒙森"
+   ],
+   "year": 2015
+  },
   {
    "casts": [
     "北野武",
@@ -9508,203 +9712,7 @@
     "黄百鸣"
    ],
    "year": 1982
-  },
-  {
-   "casts": [
-    "Martin Freeman（马丁·弗瑞曼）",
-    "Ian McKellen（伊恩·麦克莱恩）",
-    "Richard Armitage（理查德·阿米蒂奇）",
-    "Evangeline Lilly（伊万杰琳·莉莉）",
-    "Lee Pace（李·佩斯）",
-    "Luke Evans（路克·伊凡斯）",
-    "Benedict Cumberbatch（本尼迪克特·康伯巴奇）",
-    "Ken Stott（肯·斯托特）",
-    "詹姆斯·内斯比特",
-    "Billy Connolly（比利·康诺利）"
-   ],
-   "category": "feature",
-   "comment": "为什么不等精灵和矮人打完再出来 \"收割\" 呀?",
-   "cover": "covers/2973079/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2973079/01.webp",
-   "date": "2015-04-25",
-   "directors": [
-    "Peter Jackson（彼得·杰克逊）"
-   ],
-   "douban_score": 8.7,
-   "genres": [
-    "动作",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "2973079",
-   "missing": false,
-   "original_title": "The Hobbit: The Battle of the Five Armies",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "美国",
-    "新西兰"
-   ],
-   "runtime": 144,
-   "slug": "the-hobbit-the-battle-of-the-five-armies",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "霍比特人3：五军之战",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/2973079/",
-   "writers": [
-    "弗兰·威尔士",
-    "菲利帕·鲍恩斯",
-    "Peter Jackson（彼得·杰克逊）",
-    "Guillermo del Toro（吉尔莫·德尔·托罗）",
-    "J.R.R.托尔金"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "水田山葵",
-    "大原惠美",
-    "嘉数由美",
-    "木村昴",
-    "关智一",
-    "三石琴乃",
-    "松本保典",
-    "萩野志保子",
-    "宝龟克寿",
-    "小林优"
-   ],
-   "category": "anime",
-   "cover": "covers/24859558/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/24859558/01.webp",
-   "date": "2015-04-25",
-   "directors": [
-    "八锹新之介"
-   ],
-   "douban_score": 7.9,
-   "genres": [
-    "动画"
-   ],
-   "id": "24859558",
-   "missing": false,
-   "original_title": "映画ドラえもん 新・のび太の大魔境 ～ペコと5人の探検隊～",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 109,
-   "slug": "a-5",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "Animation"
-   ],
-   "title": "哆啦A梦：新·大雄的大魔境",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/24859558/",
-   "writers": [
-    "清水东",
-    "藤子·F·不二雄"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "新垣结衣",
-    "大泉洋",
-    "中村苍",
-    "福岛莉拉",
-    "鹤野刚士",
-    "波乃久里子",
-    "藤田弓子",
-    "小松政夫",
-    "石桥凌",
-    "富司纯子"
-   ],
-   "category": "feature",
-   "cover": "covers/25870671/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25870671/01.webp",
-   "date": "2015-04-23",
-   "directors": [
-    "深川荣洋"
-   ],
-   "douban_score": 7.0,
-   "genres": [
-    "剧情"
-   ],
-   "id": "25870671",
-   "missing": false,
-   "original_title": "トワイライト ささらさや",
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 114,
-   "slug": "twilight-sasara-saya",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "黎明的沙耶",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/25870671/",
-   "writers": [
-    "山室有纪子",
-    "深川荣洋",
-    "加纳朋子"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "中山裕介",
-    "小西真奈美",
-    "松本龟",
-    "铃木京香",
-    "要润"
-   ],
-   "category": "feature",
-   "cover": "covers/1788402/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1788402/01.webp",
-   "date": "2015-04-21",
-   "directors": [
-    "本广克行"
-   ],
-   "douban_score": 7.1,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "1788402",
-   "missing": false,
-   "original_title": "Udon",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 134,
-   "slug": "udon",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "乌冬",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1788402/",
-   "writers": [
-    "户田山雅司"
-   ],
-   "year": 2006
   }
  ],
- "last_date": "2015-04-21"
+ "last_date": "2015-04-26"
 }

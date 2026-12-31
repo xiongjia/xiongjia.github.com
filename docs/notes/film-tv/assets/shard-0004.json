@@ -1,7 +1,197 @@
 {
  "count": 200,
- "first_date": "2022-05-04",
+ "first_date": "2022-05-12",
  "items": [
+  {
+   "casts": [
+    "Colin Firth（科林·费尔斯）",
+    "Matthew Macfadyen（马修·麦克费登）",
+    "Kelly Macdonald（凯莉·麦克唐纳）",
+    "Penelope Wilton（佩内洛普·威尔顿）",
+    "Johnny Flynn（强尼·弗林）",
+    "Jason Isaacs（詹森·艾萨克）",
+    "Mark Gatiss（马克·加蒂斯）",
+    "Hattie Morahan（哈蒂·莫拉汉）",
+    "Mark Bonnar（马克·博纳尔）",
+    "保罗·里特"
+   ],
+   "category": "feature",
+   "cover": "covers/34816897/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34816897/01.webp",
+   "date": "2022-05-12",
+   "directors": [
+    "John Madden（约翰·马登）"
+   ],
+   "douban_score": 6.3,
+   "genres": [
+    "剧情",
+    "战争"
+   ],
+   "id": "34816897",
+   "missing": false,
+   "original_title": "Operation Mincemeat",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "英国",
+    "美国"
+   ],
+   "runtime": 128,
+   "slug": "operation-mincemeat",
+   "status": "collect",
+   "tags": [],
+   "title": "绞肉行动",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/34816897/",
+   "writers": [
+    "米歇尔·阿什福德"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "Eddie Redmayne（埃迪·雷德梅恩）",
+    "Jude Law（裘德·洛）",
+    "Mads Mikkelsen（麦斯·米科尔森）",
+    "Dan Fogler（丹·福勒）",
+    "Alison Sudol（艾莉森·萨多尔）",
+    "Katherine Waterston（凯瑟琳·沃特斯顿）",
+    "Ezra Miller（埃兹拉·米勒）",
+    "卡勒姆·特纳",
+    "杰西卡·威廉姆斯",
+    "理查德·柯伊尔"
+   ],
+   "category": "feature",
+   "cover": "covers/26147418/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26147418/01.webp",
+   "date": "2022-05-11",
+   "directors": [
+    "David Yates（大卫·叶茨）"
+   ],
+   "douban_score": 5.8,
+   "genres": [
+    "奇幻",
+    "冒险"
+   ],
+   "id": "26147418",
+   "missing": false,
+   "original_title": "Fantastic Beasts: The Secrets of Dumbledore",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "英国",
+    "美国"
+   ],
+   "runtime": 142,
+   "slug": "fantastic-beasts-the-secrets-of-dumbledore",
+   "status": "collect",
+   "tags": [],
+   "title": "神奇动物：邓布利多之谜",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26147418/",
+   "writers": [
+    "J·K·罗琳",
+    "史蒂夫·克洛夫斯"
+   ],
+   "year": 2022
+  },
+  {
+   "casts": [
+    "Sandra Bullock（桑德拉·布洛克）",
+    "Channing Tatum（查宁·塔图姆）",
+    "Daniel Radcliffe（丹尼尔·雷德克里夫）",
+    "Da'Vine Joy Randolph（达明·乔伊·伦道夫）",
+    "Brad Pitt（布拉德·皮特）",
+    "奥斯卡·努内斯",
+    "帕蒂·哈里森",
+    "杨伯文",
+    "乔安·普林格尔",
+    "赫克托·阿尼巴尔"
+   ],
+   "category": "feature",
+   "cover": "covers/35303842/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35303842/01.webp",
+   "date": "2022-05-10",
+   "directors": [
+    "Aaron Nee（艾伦·尼）",
+    "Adam Nee（亚当·尼）"
+   ],
+   "douban_score": 5.3,
+   "genres": [
+    "喜剧",
+    "动作",
+    "冒险"
+   ],
+   "id": "35303842",
+   "missing": false,
+   "original_title": "The Lost City",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 112,
+   "slug": "the-lost-city",
+   "status": "collect",
+   "tags": [],
+   "title": "迷失之城",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35303842/",
+   "writers": [
+    "奥伦·尤济尔",
+    "达纳·福克斯",
+    "Adam Nee（亚当·尼）",
+    "Aaron Nee（艾伦·尼）",
+    "Seth Gordon（赛斯·戈登）"
+   ],
+   "year": 2022
+  },
+  {
+   "casts": [
+    "Anson Mount（安松·蒙特）",
+    "Rebecca Romijn（丽贝卡·罗梅恩）",
+    "Christina Chong（克里斯蒂娜·钟）",
+    "Ethan Peck（伊森·派克）",
+    "巴布斯·奥卢桑莫昆",
+    "安德烈·金",
+    "Rong Fu",
+    "Prosha Hussein",
+    "奥斯卡·莫雷诺",
+    "安吉拉·贝夏拉"
+   ],
+   "category": "series",
+   "cover": "covers/35069688/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35069688/01.webp",
+   "date": "2022-05-09",
+   "directors": [
+    "Akiva Goldsman（阿齐瓦·高斯曼）"
+   ],
+   "douban_score": 8.2,
+   "episodes": 10,
+   "genres": [
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "id": "35069688",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 62,
+   "slug": "star-trek-strange-new-worlds-season-1",
+   "status": "collect",
+   "tags": [],
+   "title": "星际迷航：奇异新世界 第一季 Star Trek: Strange New Worlds Season 1",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/35069688/",
+   "writers": [
+    "Akiva Goldsman（阿齐瓦·高斯曼）"
+   ],
+   "year": 2022
+  },
   {
    "casts": [
     "张博恒",
@@ -9052,211 +9242,7 @@
     "谢伊·哈顿"
    ],
    "year": 2021
-  },
-  {
-   "casts": [
-    "任素汐",
-    "李保田",
-    "王子川",
-    "张本煜",
-    "李勤勤",
-    "董博",
-    "仁龙",
-    "史航",
-    "柳小海",
-    "刘丹"
-   ],
-   "category": "feature",
-   "cover": "covers/30464901/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30464901/01.webp",
-   "date": "2021-05-21",
-   "directors": [
-    "唐大年"
-   ],
-   "douban_score": 5.9,
-   "genres": [
-    "喜剧"
-   ],
-   "id": "30464901",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国",
-    "香港"
-   ],
-   "runtime": 106,
-   "slug": "miss-mom",
-   "status": "collect",
-   "tags": [],
-   "title": "寻汉计",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30464901/",
-   "writers": [
-    "赵赵"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "东山纪之",
-    "铃木保奈美",
-    "常盘贵子",
-    "益冈彻",
-    "田口浩正",
-    "木南晴夏",
-    "渊上泰史"
-   ],
-   "category": "feature",
-   "cover": "covers/35127546/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35127546/01.webp",
-   "date": "2021-05-15",
-   "directors": [
-    "光野道夫"
-   ],
-   "douban_score": 5.3,
-   "genres": [
-    "喜剧"
-   ],
-   "id": "35127546",
-   "missing": false,
-   "original_title": "おとなの事情",
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 100,
-   "slug": "douban-35127546",
-   "status": "collect",
-   "tags": [],
-   "title": "大人的事情",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35127546/",
-   "writers": [
-    "冈田惠和"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "Nolan North（诺兰·诺斯）",
-    "Emily O'Brien（艾米丽·奥布莱恩）",
-    "Elodie Yung（艾洛蒂·袁）",
-    "Ike Amadi（艾克·阿玛迪）",
-    "米歇尔·C·博尼拉",
-    "诺希尔·达拉尔",
-    "安德鲁·霍克斯",
-    "德博拉·卡尔多纳",
-    "阿亚娜·哈威夫",
-    "史蒂文·佩西"
-   ],
-   "category": "anime",
-   "comment": "没第一季惊艳了",
-   "cover": "covers/34418203/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34418203/01.webp",
-   "date": "2021-05-15",
-   "directors": [
-    "Tim Miller（蒂姆·米勒）",
-    "肉食部门",
-    "罗伯特·瓦利",
-    "吕寅荣",
-    "里昂·贝雷尔",
-    "多米尼克·博伊丁",
-    "雷米·科季拉",
-    "马克西姆·卢埃尔",
-    "西蒙·奥托",
-    "艾略特·迪尔",
-    "亚历克斯·比蒂"
-   ],
-   "douban_score": 6.9,
-   "episodes": 8,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "动作",
-    "科幻",
-    "动画",
-    "恐怖",
-    "短片",
-    "奇幻"
-   ],
-   "id": "34418203",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 10,
-   "slug": "love-death-robots-season-2",
-   "status": "collect",
-   "tags": [],
-   "title": "爱，死亡和机器人 第二季 Love, Death & Robots Season 2",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/34418203/",
-   "writers": [
-    "Tim Miller（蒂姆·米勒）",
-    "约翰·斯卡尔齐",
-    "肉食部门",
-    "里奇·拉尔森",
-    "菲利普·盖拉特",
-    "保罗·巴奇加卢皮",
-    "尼尔·艾舍尔",
-    "乔·R·兰斯代尔",
-    "约阿西姆·海恩德曼斯",
-    "哈兰·埃利森",
-    "J·G·巴拉德"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "易烊千玺",
-    "刘浩存",
-    "朱媛媛",
-    "高亚麟",
-    "夏雨",
-    "岳云鹏",
-    "陈祉希",
-    "李晓川",
-    "孔琳",
-    "吴晓亮"
-   ],
-   "category": "feature",
-   "cover": "covers/35096844/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35096844/01.webp",
-   "date": "2021-05-09",
-   "directors": [
-    "韩延"
-   ],
-   "douban_score": 7.2,
-   "genres": [
-    "剧情"
-   ],
-   "id": "35096844",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 128,
-   "slug": "a-little-red-flower",
-   "status": "collect",
-   "tags": [],
-   "title": "送你一朵小红花",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35096844/",
-   "writers": [
-    "韩延",
-    "韩今谅",
-    "贾佳薇",
-    "于勇敢",
-    "李晗"
-   ],
-   "year": 2020
   }
  ],
- "last_date": "2021-05-09"
+ "last_date": "2021-05-22"
 }

@@ -1,9 +1,9 @@
 average_rating: 3.29
 by_category:
   anime: 941
-  documentary: 187
-  feature: 2470
-  series: 666
+  documentary: 188
+  feature: 2471
+  series: 668
   variety: 26
 by_region:
   Japan: 1
@@ -58,7 +58,7 @@ by_region:
   瓜德罗普: 1
   突尼斯: 1
   约旦: 1
-  美国: 1307
+  美国: 1309
   芬兰: 7
   英国: 349
   荷兰: 12
@@ -66,7 +66,7 @@ by_region:
   越南: 1
   阿根廷: 2
   阿联酋: 5
-  韩国: 186
+  韩国: 188
   香港: 309
   马其顿: 1
   马拉维: 1
@@ -74,8 +74,8 @@ by_region:
   马耳他: 8
   黎巴嫩: 1
 by_type:
-  movie: 3099
-  tv: 1191
+  movie: 3101
+  tv: 1193
 by_year:
   '2008': 182
   '2009': 437
@@ -95,9 +95,9 @@ by_year:
   '2023': 162
   '2024': 119
   '2025': 95
-  '2026': 86
-hours: 18515
+  '2026': 90
+hours: 18554
 pending: 0
 people: 2000
-rated: 4289
-total: 4290
+rated: 4293
+total: 4294

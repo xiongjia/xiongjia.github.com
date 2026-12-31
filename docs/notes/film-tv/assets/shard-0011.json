@@ -1,7 +1,204 @@
 {
  "count": 200,
- "first_date": "2016-05-28",
+ "first_date": "2016-05-29",
  "items": [
+  {
+   "casts": [
+    "文彩元",
+    "柳演锡",
+    "赵在允",
+    "朴敏雨",
+    "李妍度",
+    "柯得熙",
+    "李姃垠",
+    "金瑟祺",
+    "李珠雨",
+    "赵仁宇"
+   ],
+   "category": "feature",
+   "cover": "covers/21766698/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/21766698/01.webp",
+   "date": "2016-05-29",
+   "directors": [
+    "曹圭章"
+   ],
+   "douban_score": 6.7,
+   "genres": [
+    "喜剧",
+    "爱情"
+   ],
+   "id": "21766698",
+   "missing": false,
+   "original_title": "그날의 분위기",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "韩国"
+   ],
+   "runtime": 103,
+   "slug": "mood-of-the-day",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "KOR"
+   ],
+   "title": "那天的氛围",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/21766698/",
+   "writers": [
+    "曹圭章"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Vin Diesel（范·迪塞尔）",
+    "Paul Walker（保罗·沃克）",
+    "Dwayne Johnson（道恩·强森）",
+    "Jordana Brewster（乔丹娜·布鲁斯特）",
+    "Michelle Rodriguez（米歇尔·罗德里格兹）",
+    "Tyrese Gibson（泰瑞斯·吉布森）",
+    "姜成镐",
+    "Gal Gadot（盖尔·加朵）",
+    "卢达克里斯",
+    "Luke Evans（路克·伊凡斯）"
+   ],
+   "category": "feature",
+   "cover": "covers/6537500/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/6537500/01.webp",
+   "date": "2016-05-28",
+   "directors": [
+    "林诣彬"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "动作",
+    "犯罪"
+   ],
+   "id": "6537500",
+   "missing": false,
+   "original_title": "Furious 6",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 130,
+   "slug": "furious-6",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "速度与激情6",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/6537500/",
+   "writers": [
+    "克里斯·摩根",
+    "盖瑞·斯科特·汤普森"
+   ],
+   "year": 2013
+  },
+  {
+   "casts": [
+    "Vin Diesel（范·迪塞尔）",
+    "Paul Walker（保罗·沃克）",
+    "Jordana Brewster（乔丹娜·布鲁斯特）",
+    "Tyrese Gibson（泰瑞斯·吉布森）",
+    "卢达克里斯",
+    "姜成镐",
+    "Gal Gadot（盖尔·加朵）",
+    "Dwayne Johnson（道恩·强森）",
+    "埃尔莎·帕塔奇",
+    "泰戈·卡德隆"
+   ],
+   "category": "feature",
+   "cover": "covers/4286017/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4286017/01.webp",
+   "date": "2016-05-28",
+   "directors": [
+    "林诣彬"
+   ],
+   "douban_score": 8.5,
+   "genres": [
+    "动作",
+    "犯罪"
+   ],
+   "id": "4286017",
+   "missing": false,
+   "original_title": "Fast Five",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 130,
+   "slug": "fast-five",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "速度与激情5",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/4286017/",
+   "writers": [
+    "克里斯·摩根",
+    "盖瑞·斯科特·汤普森"
+   ],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "Dakota Johnson（达科塔·约翰逊）",
+    "Rebel Wilson（蕾蓓尔·威尔森）",
+    "Alison Brie（爱丽森·布里）",
+    "Leslie Mann（莱斯利·曼恩）",
+    "Damon Wayans Jr.（小达蒙·韦恩斯）",
+    "Anders Holm（安德斯·霍尔姆）",
+    "尼可拉斯·博朗",
+    "Jake Lacy（杰克·莱西）",
+    "Jason Mantzoukas（杰森·曼楚克斯）",
+    "科林·乔斯特"
+   ],
+   "category": "feature",
+   "cover": "covers/3217770/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3217770/01.webp",
+   "date": "2016-05-28",
+   "directors": [
+    "Christian Ditter（克利斯汀·迪特）"
+   ],
+   "douban_score": 6.8,
+   "genres": [
+    "喜剧",
+    "爱情"
+   ],
+   "id": "3217770",
+   "missing": false,
+   "original_title": "How to Be Single",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 110,
+   "slug": "how-to-be-single",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "单身指南",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3217770/",
+   "writers": [
+    "艾比·科恩",
+    "马克·西尔弗斯坦",
+    "达纳·福克斯",
+    "丽兹·塔琪萝"
+   ],
+   "year": 2016
+  },
   {
    "casts": [
     "Vin Diesel（范·迪塞尔）",
@@ -9778,211 +9975,7 @@
     "金泽达也"
    ],
    "year": 2015
-  },
-  {
-   "casts": [
-    "Mickey Rourke（米基·洛克）",
-    "Jessica Alba（杰西卡·阿尔芭）",
-    "Josh Brolin（乔什·布洛林）",
-    "Joseph Gordon-Levitt（约瑟夫·高登-莱维特）",
-    "Rosario Dawson（罗莎里奥·道森）",
-    "Bruce Willis（布鲁斯·威利斯）",
-    "Eva Green（伊娃·格林）",
-    "鲍沃斯·布斯",
-    "雷·利奥塔",
-    "克里斯托弗·米洛尼"
-   ],
-   "category": "feature",
-   "comment": "画面太美，看得都忘记看剧情了",
-   "cover": "covers/1428055/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1428055/01.webp",
-   "date": "2015-10-07",
-   "directors": [
-    "Robert Rodriguez（罗伯特·罗德里格兹）",
-    "Frank Miller（弗兰克·米勒）"
-   ],
-   "douban_score": 6.9,
-   "genres": [
-    "动作",
-    "惊悚",
-    "犯罪"
-   ],
-   "id": "1428055",
-   "missing": false,
-   "original_title": "Sin City: A Dame to Kill For",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 102,
-   "slug": "sin-city-a-dame-to-kill-for",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "罪恶之城2",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1428055/",
-   "writers": [
-    "Frank Miller（弗兰克·米勒）"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "章子怡",
-    "金城武",
-    "宋慧乔",
-    "黄晓明",
-    "佟大为",
-    "长泽雅美",
-    "秦海璐",
-    "俞飞鸿",
-    "杨祐宁",
-    "杨贵媚"
-   ],
-   "category": "feature",
-   "comment": "船都没看到几眼",
-   "cover": "covers/3078390/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3078390/01.webp",
-   "date": "2015-10-06",
-   "directors": [
-    "吴宇森"
-   ],
-   "douban_score": 6.0,
-   "genres": [
-    "剧情",
-    "爱情",
-    "战争"
-   ],
-   "id": "3078390",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国",
-    "香港"
-   ],
-   "runtime": 129,
-   "slug": "the-crossing-part-1",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "太平轮(上)",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3078390/",
-   "writers": [
-    "王蕙玲",
-    "苏照彬",
-    "陈静慧"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "章子怡",
-    "金城武",
-    "宋慧乔",
-    "黄晓明",
-    "佟大为",
-    "长泽雅美",
-    "秦海璐",
-    "俞飞鸿",
-    "杨祐宁",
-    "杨贵媚"
-   ],
-   "category": "feature",
-   "cover": "covers/25956520/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25956520/01.webp",
-   "date": "2015-10-06",
-   "directors": [
-    "吴宇森"
-   ],
-   "douban_score": 6.6,
-   "genres": [
-    "剧情",
-    "爱情",
-    "灾难"
-   ],
-   "id": "25956520",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国",
-    "香港"
-   ],
-   "runtime": 131,
-   "slug": "the-crossing-part-2",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "太平轮(下)·彼岸",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/25956520/",
-   "writers": [
-    "王蕙玲",
-    "苏照彬",
-    "陈静慧"
-   ],
-   "year": 2015
-  },
-  {
-   "casts": [
-    "David Thewlis（大卫·休里斯）",
-    "Miranda Richardson（米兰达·理查森）",
-    "Sophie Rundle（苏菲·兰朵）",
-    "Ken Stott（肯·斯托特）",
-    "Finn Cole（芬恩·科尔）",
-    "克洛伊·皮里",
-    "凯尔·索列尔",
-    "弗洛拉·尼科尔森",
-    "加里·戴维斯",
-    "旺达·奥普琳斯卡"
-   ],
-   "category": "feature",
-   "comment": "不错，很“英国”",
-   "cover": "covers/25955491/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25955491/01.webp",
-   "date": "2015-10-06",
-   "directors": [
-    "Aisling Walsh（艾斯林·沃什）"
-   ],
-   "douban_score": 8.2,
-   "genres": [
-    "剧情",
-    "悬疑"
-   ],
-   "id": "25955491",
-   "missing": false,
-   "original_title": "An Inspector Calls",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "英国"
-   ],
-   "runtime": 87,
-   "slug": "an-inspector-calls",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU"
-   ],
-   "title": "罪恶之家",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/25955491/",
-   "writers": [
-    "约翰·博因顿·普里斯特利",
-    "海伦·埃德蒙森"
-   ],
-   "year": 2015
   }
  ],
- "last_date": "2015-10-06"
+ "last_date": "2015-10-07"
 }

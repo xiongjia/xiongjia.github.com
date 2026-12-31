@@ -1,6 +1,88 @@
 # Film & TV archive — top-level fields are machine-owned and rewritten from
 # Douban on every sync; edit the `user:` block freely, it is never touched.
 # generated_at: 2026-09-27T16:34+08:00
+- id: "37335468"
+  title: 努力克服自卑的我们
+  original_title: 모두가 자신의 무가치함과 싸우고 있다
+  year: 2026
+  type: tv
+  category: series
+  status: collect
+  user_rating: 5
+  douban_score: 8.6
+  douban_score_count: 37154
+  marked_at: "2026-12-30"
+  douban_comment: null
+  tags: []
+  genres: [剧情]
+  regions: [韩国]
+  languages: [韩语]
+  runtime: 68
+  credits:
+    directors: [车荣勋]
+    casts: [具教焕, 高允贞, 吴政世, 姜末琴, 朴解浚, 裴宗玉, 韩善伙, 崔元英, 全裴修, 沈熙燮]
+    writers: [朴惠英]
+  episodes: 12
+  slug: everyone-is-fighting-their-own-worthlessness
+  covers:
+  - covers/37335468/01.webp
+  douban_url: https://movie.douban.com/subject/37335468/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-31"
+    taxonomy_version: 2
+    fingerprint: ccd0123e
+    machine_hash: fec22c5b
+    missing_since: null
+    missing_reason: null
+- id: "36924132"
+  title: 梦响年代
+  original_title: 천천히 강렬하게
+  year: 2026
+  type: tv
+  category: series
+  status: collect
+  user_rating: 3
+  douban_score: 9.0
+  douban_score_count: 22968
+  marked_at: "2026-12-29"
+  douban_comment: null
+  tags: []
+  genres: [剧情, 爱情, 历史]
+  regions: [韩国]
+  languages: [韩语]
+  runtime: 55
+  credits:
+    directors: [李允正]
+    casts: [宋慧乔, 孔刘, 金雪炫, 车胜元, 李荷妮, 罗文姬, 金正宇, 金政振, 丁瑞妍, 李载熙]
+    writers: [卢熙京]
+  episodes: 22
+  slug: tantara
+  covers:
+  - covers/36924132/01.webp
+  douban_url: https://movie.douban.com/subject/36924132/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-31"
+    taxonomy_version: 2
+    fingerprint: 23763f6f
+    machine_hash: c6a934a6
+    missing_since: null
+    missing_reason: null
 - id: "37501131"
   title: 现在不是出轨的问题
   original_title: 지금 불륜이 문제가 아닙니다
