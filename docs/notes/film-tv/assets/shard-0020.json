@@ -4,6 +4,184 @@
  "items": [
   {
    "casts": [
+    "神谷明",
+    "难波圭一",
+    "千叶繁",
+    "一龙斋贞友"
+   ],
+   "category": "anime",
+   "cover": "covers/1481825/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1481825/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "芦田丰雄",
+    "板野一郎"
+   ],
+   "douban_score": 8.4,
+   "episodes": 109,
+   "genres": [
+    "动作",
+    "动画"
+   ],
+   "id": "1481825",
+   "missing": false,
+   "original_title": "世紀末救世主伝説 北斗の拳",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 25,
+   "slug": "douban-1481825",
+   "status": "collect",
+   "tags": [
+    "Animation",
+    "Movie",
+    "Teleplay",
+    "Sci-Fi",
+    "Kung-Fu"
+   ],
+   "title": "世纪末救世主传说 北斗神拳",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/1481825/",
+   "writers": [
+    "武論尊（原作）",
+    "原哲夫（原作）",
+    "上原正三",
+    "井上敏樹",
+    "戸田博史",
+    "花園由宇保",
+    "土屋斗紀雄",
+    "大橋志吉"
+   ],
+   "year": 1984
+  },
+  {
+   "casts": [
+    "Dan Gilvezan（丹·吉尔维赞）"
+   ],
+   "category": "anime",
+   "cover": "covers/1440937/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1440937/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "John Gibbs（约翰·吉布斯）"
+   ],
+   "douban_score": 8.9,
+   "episodes": 16,
+   "genres": [
+    "动作",
+    "科幻",
+    "动画",
+    "惊悚",
+    "家庭",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "1440937",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "日本"
+   ],
+   "runtime": 25,
+   "slug": "transformers-season-1",
+   "status": "collect",
+   "tags": [
+    "Animation",
+    "Sci-Fi",
+    "Teleplay",
+    "ENU"
+   ],
+   "title": "变形金刚 第一季 Transformers Season 1",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/1440937/",
+   "writers": [
+    "George Arthur Bloom"
+   ],
+   "year": 1984
+  },
+  {
+   "casts": [],
+   "category": "anime",
+   "cover": "covers/1431956/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431956/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "沈祖慰",
+    "周克勤"
+   ],
+   "douban_score": 8.3,
+   "genres": [
+    "动画",
+    "短片"
+   ],
+   "id": "1431956",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 16,
+   "slug": "panda-s-department-store",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "Animation",
+    "CHS"
+   ],
+   "title": "熊猫百货商店",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1431956/",
+   "writers": [
+    "丁午"
+   ],
+   "year": 1979
+  },
+  {
+   "casts": [],
+   "category": "anime",
+   "cover": "covers/1431951/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1431951/01.webp",
+   "date": "2009-10-07",
+   "directors": [
+    "万古蟾"
+   ],
+   "douban_score": 8.2,
+   "genres": [
+    "动画",
+    "短片",
+    "儿童"
+   ],
+   "id": "1431951",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 26,
+   "slug": "ginseng-baby",
+   "status": "collect",
+   "tags": [
+    "Animation",
+    "Movie",
+    "CHS"
+   ],
+   "title": "人参娃娃",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1431951/",
+   "writers": [
+    "包蕾",
+    "张士杰"
+   ],
+   "year": 1961
+  },
+  {
+   "casts": [
     "杨文元",
     "邱岳峰",
     "阳华"
@@ -9497,211 +9675,7 @@
     "横沟正史"
    ],
    "year": 2009
-  },
-  {
-   "casts": [
-    "神谷浩史",
-    "井上和彦",
-    "小林沙苗",
-    "藤村步",
-    "石田彰",
-    "堀江一真",
-    "木村良平",
-    "菅沼久义",
-    "伊藤美纪",
-    "伊藤荣次"
-   ],
-   "category": "anime",
-   "cover": "covers/3060542/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3060542/01.webp",
-   "date": "2009-05-25",
-   "directors": [
-    "大森贵弘",
-    "植田秀仁",
-    "小坂春女",
-    "清水久敏",
-    "境桥渡",
-    "黑田晃一郎",
-    "青柳宏宜",
-    "畠山茂树",
-    "河村智之",
-    "松本正幸"
-   ],
-   "douban_score": 9.4,
-   "episodes": 13,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻"
-   ],
-   "id": "3060542",
-   "missing": false,
-   "original_title": "夏目友人帳",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 24,
-   "slug": "douban-3060542",
-   "status": "collect",
-   "tags": [
-    "Animation",
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "夏目友人帐",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/3060542/",
-   "writers": [
-    "绿川幸",
-    "金卷兼一",
-    "关岛真赖",
-    "高木登",
-    "荒木宪一"
-   ],
-   "year": 2008
-  },
-  {
-   "casts": [
-    "全智贤",
-    "郑雨盛",
-    "李成宰",
-    "姜大卫",
-    "林迪安"
-   ],
-   "category": "feature",
-   "cover": "covers/1433360/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1433360/01.webp",
-   "date": "2009-05-25",
-   "directors": [
-    "刘伟强"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "剧情",
-    "爱情"
-   ],
-   "id": "1433360",
-   "missing": false,
-   "original_title": "데이지",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "韩国",
-    "香港"
-   ],
-   "runtime": 101,
-   "slug": "daisy",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "KOR"
-   ],
-   "title": "雏菊",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1433360/",
-   "writers": [
-    "郭在容",
-    "庄文强"
-   ],
-   "year": 2006
-  },
-  {
-   "casts": [
-    "竹内结子",
-    "中村狮童",
-    "武井证",
-    "大塚千弘",
-    "浅利阳介",
-    "平冈祐太",
-    "市川实日子",
-    "中村嘉葎雄",
-    "小日向文世",
-    "江原由希子"
-   ],
-   "category": "feature",
-   "cover": "covers/1395080/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1395080/01.webp",
-   "date": "2009-05-23",
-   "directors": [
-    "土井裕泰"
-   ],
-   "douban_score": 8.4,
-   "genres": [
-    "剧情",
-    "爱情",
-    "奇幻"
-   ],
-   "id": "1395080",
-   "missing": false,
-   "original_title": "いま、会いにゆきます",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 119,
-   "slug": "be-with-you",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "Sci-Fi"
-   ],
-   "title": "借着雨点说爱你",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1395080/",
-   "writers": [
-    "冈田惠和",
-    "市川拓司"
-   ],
-   "year": 2004
-  },
-  {
-   "casts": [
-    "黄澄澄",
-    "韩青"
-   ],
-   "category": "anime",
-   "cover": "covers/2156754/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2156754/01.webp",
-   "date": "2009-05-18",
-   "directors": [
-    "查侃"
-   ],
-   "douban_score": 8.8,
-   "episodes": 10,
-   "genres": [
-    "动画",
-    "儿童",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "2156754",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 18,
-   "slug": "a-building-of-cube",
-   "status": "collect",
-   "tags": [
-    "Animation",
-    "CHS"
-   ],
-   "title": "魔方大厦",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/2156754/",
-   "writers": [
-    "郑渊洁",
-    "强小柏",
-    "查侃"
-   ],
-   "year": 1990
   }
  ],
- "last_date": "2009-05-18"
+ "last_date": "2009-05-28"
 }

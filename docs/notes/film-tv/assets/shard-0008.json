@@ -1,7 +1,214 @@
 {
  "count": 200,
- "first_date": "2018-05-19",
+ "first_date": "2018-05-20",
  "items": [
+  {
+   "casts": [
+    "Marco Giallini（马可·贾利尼）",
+    "Kasia Smutniak（卡夏·斯穆特尼亚克）",
+    "Edoardo Leo（爱德华多·莱奥）",
+    "Alba Rohrwacher（阿尔芭·罗尔瓦赫尔）",
+    "Valerio Mastandrea（瓦莱里奥·马斯坦德雷亚）",
+    "安娜·福列塔",
+    "朱塞佩·巴蒂斯通"
+   ],
+   "category": "feature",
+   "comment": "剧情和月食关联，全食时达到高潮。完了后又回到日常...",
+   "cover": "covers/26614893/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26614893/01.webp",
+   "date": "2018-05-20",
+   "directors": [
+    "Paolo Genovese（保罗·杰诺维塞）"
+   ],
+   "douban_score": 8.5,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "id": "26614893",
+   "missing": false,
+   "original_title": "Perfetti sconosciuti",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "意大利"
+   ],
+   "runtime": 97,
+   "slug": "perfetti-sconosciuti",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "完美陌生人",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26614893/",
+   "writers": [
+    "Paolo Genovese（保罗·杰诺维塞）",
+    "菲利波·博洛尼亚",
+    "保罗·克斯泰拉",
+    "宝拉·马米妮",
+    "罗兰多·拉维洛"
+   ],
+   "year": 2016
+  },
+  {
+   "casts": [
+    "Emma Stone（艾玛·斯通）",
+    "Jeremy Allen White（杰瑞米·艾伦·怀特）",
+    "科洛·葛蕾丝·莫瑞兹",
+    "Elizabeth Banks（伊丽莎白·班克斯）",
+    "Hugh Jackman（休·杰克曼）",
+    "Gerard Butler（杰拉德·巴特勒）",
+    "Josh Duhamel（乔什·杜哈明）",
+    "Anna Faris（安娜·法瑞丝）",
+    "Kate Winslet（凯特·温斯莱特）",
+    "Leslie Bibb（莱丝莉·比伯）"
+   ],
+   "category": "feature",
+   "cover": "covers/3318306/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3318306/01.webp",
+   "date": "2018-05-19",
+   "directors": [
+    "Elizabeth Banks（伊丽莎白·班克斯）",
+    "Steven Brill（史蒂文·布里尔）",
+    "拉斯提·坎蒂耶夫",
+    "斯蒂芬·卡尔",
+    "詹姆斯·达菲",
+    "格里芬·邓恩",
+    "Peter Farrelly（彼得·法雷里）",
+    "帕特里克·福斯贝里",
+    "James Gunn（詹姆斯·古恩）",
+    "Bob Odenkirk（鲍勃·奥登科克）",
+    "Brett Ratner（布莱特·拉特纳）"
+   ],
+   "douban_score": 6.5,
+   "genres": [
+    "喜剧"
+   ],
+   "id": "3318306",
+   "missing": false,
+   "original_title": "Movie 43",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 94,
+   "slug": "movie-43",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "电影43",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3318306/",
+   "writers": [
+    "帕特里克·福斯贝里",
+    "史蒂夫·贝克",
+    "杰里米·索山克",
+    "史蒂夫·贝克尔",
+    "威尔·卡洛",
+    "马特·波特诺伊",
+    "格雷格·普里蒂金"
+   ],
+   "year": 2013
+  },
+  {
+   "casts": [
+    "赵文卓",
+    "唐文龙",
+    "维妮",
+    "李璐兵",
+    "陈晨",
+    "李炳渊",
+    "魏小欢",
+    "许政国"
+   ],
+   "category": "feature",
+   "comment": "“不要被洋人利用啊”...这代的十三姨，是不是整过？",
+   "cover": "covers/30207949/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30207949/01.webp",
+   "date": "2018-05-19",
+   "directors": [
+    "林珍钊"
+   ],
+   "douban_score": 4.5,
+   "genres": [
+    "动作",
+    "武侠"
+   ],
+   "id": "30207949",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 104,
+   "slug": "the-unity-of-heroes",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "黄飞鸿之南北英雄",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30207949/",
+   "writers": [
+    "牛新瑶",
+    "高煜浩",
+    "杨宁",
+    "李震霄"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "松下奈绪",
+    "古田新太",
+    "津田宽治",
+    "白石隼也",
+    "今野浩喜",
+    "八木亚希子",
+    "温水洋一",
+    "野间口彻",
+    "前野朋哉",
+    "真野响子"
+   ],
+   "category": "series",
+   "comment": "这么好的老板那里有...果然是拍给蓝领看的",
+   "cover": "covers/27606437/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27606437/01.webp",
+   "date": "2018-05-19",
+   "directors": [
+    "三木孝浩"
+   ],
+   "douban_score": 7.9,
+   "episodes": 5,
+   "genres": [
+    "剧情"
+   ],
+   "id": "27606437",
+   "missing": false,
+   "original_title": "闇の伴走者～編集長の条件",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 50,
+   "slug": "douban-27606437",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "暗之伴走者2：主编的条件",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/27606437/",
+   "writers": [
+    "阿相久美子"
+   ],
+   "year": 2018
+  },
   {
    "casts": [
     "松下奈绪",
@@ -9160,193 +9367,7 @@
     "张承"
    ],
    "year": 2009
-  },
-  {
-   "casts": [
-    "Akshay Kumar（阿克谢·库玛尔）",
-    "Anupam Kher（阿努潘·凯尔）",
-    "Bhumi Pednekar（布米·佩德卡尔）",
-    "Rajesh Sharma（拉杰什·沙玛）",
-    "Sachin Khedekar（萨钦·克德卡）",
-    "莎娜·可汗",
-    "迪韦严杜·沙玛"
-   ],
-   "category": "feature",
-   "cover": "covers/26942645/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26942645/01.webp",
-   "date": "2017-12-15",
-   "directors": [
-    "Shree Narayan Singh（什里·那拉扬·辛）"
-   ],
-   "douban_score": 7.1,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "26942645",
-   "missing": false,
-   "original_title": "Toilet - Ek Prem Katha",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "印度"
-   ],
-   "runtime": 155,
-   "slug": "toilet-ek-prem-katha",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "厕所英雄",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26942645/",
-   "writers": [
-    "格丽玛",
-    "西达尔特·辛格"
-   ],
-   "year": 2017
-  },
-  {
-   "casts": [
-    "孔刘",
-    "金高银",
-    "李栋旭",
-    "刘寅娜",
-    "陆星材",
-    "金所泫",
-    "金旻载",
-    "赵祐镇",
-    "李艾",
-    "崔雄"
-   ],
-   "category": "series",
-   "cover": "covers/26761935/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26761935/01.webp",
-   "date": "2017-12-11",
-   "directors": [
-    "李应福"
-   ],
-   "douban_score": 8.9,
-   "episodes": 16,
-   "genres": [
-    "剧情"
-   ],
-   "id": "26761935",
-   "missing": false,
-   "original_title": "쓸쓸하고 찬란하神 - 도깨비",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "韩国"
-   ],
-   "runtime": 70,
-   "slug": "goblin",
-   "status": "collect",
-   "tags": [
-    "Teleplay",
-    "KOR"
-   ],
-   "title": "孤单又灿烂的神：鬼怪",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/26761935/",
-   "writers": [
-    "金银淑"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "中川雅也",
-    "风吹淳",
-    "原田美枝子",
-    "小林薰",
-    "尾形一成"
-   ],
-   "category": "series",
-   "cover": "covers/25843131/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25843131/01.webp",
-   "date": "2017-12-10",
-   "directors": [
-    "加藤拓",
-    "中岛由贵"
-   ],
-   "douban_score": 8.6,
-   "episodes": 5,
-   "genres": [
-    "剧情"
-   ],
-   "id": "25843131",
-   "missing": false,
-   "original_title": "55歳からのハローライフ",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 58,
-   "slug": "55hello-life",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN"
-   ],
-   "title": "55岁开始的Hello Life",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/25843131/",
-   "writers": [
-    "村上龙",
-    "大森寿美男"
-   ],
-   "year": 2014
-  },
-  {
-   "casts": [
-    "大鹏",
-    "乔杉",
-    "古力娜扎",
-    "李鸿其",
-    "韩童生",
-    "曲隽希",
-    "于谦",
-    "岳云鹏",
-    "王劲松",
-    "于洋"
-   ],
-   "category": "feature",
-   "cover": "covers/26926321/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26926321/01.webp",
-   "date": "2017-12-09",
-   "directors": [
-    "大鹏"
-   ],
-   "douban_score": 6.6,
-   "genres": [
-    "喜剧",
-    "音乐"
-   ],
-   "id": "26926321",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 117,
-   "slug": "city-of-rock",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "缝纫机乐队",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26926321/",
-   "writers": [
-    "大鹏",
-    "苏彪"
-   ],
-   "year": 2017
   }
  ],
- "last_date": "2017-12-09"
+ "last_date": "2017-12-16"
 }

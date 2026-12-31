@@ -1,7 +1,193 @@
 {
  "count": 200,
- "first_date": "2020-02-20",
+ "first_date": "2020-02-22",
  "items": [
+  {
+   "casts": [
+    "赵圆瑗",
+    "刘怡潼",
+    "张明明",
+    "卢野"
+   ],
+   "category": "feature",
+   "cover": "covers/34906668/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34906668/01.webp",
+   "date": "2020-02-22",
+   "directors": [
+    "吴迪"
+   ],
+   "douban_score": null,
+   "genres": [
+    "剧情",
+    "动作",
+    "爱情",
+    "悬疑",
+    "武侠"
+   ],
+   "id": "34906668",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 67,
+   "slug": "sword-dynasty-the-treasure-of-sword",
+   "status": "collect",
+   "tags": [],
+   "title": "剑王朝之孤山剑藏",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/34906668/",
+   "writers": [
+    "史益鑫"
+   ],
+   "year": 2020
+  },
+  {
+   "casts": [
+    "George MacKay（乔治·麦凯）",
+    "Dean-Charles Chapman（迪恩-查尔斯·查普曼）",
+    "Colin Firth（科林·费尔斯）",
+    "Benedict Cumberbatch（本尼迪克特·康伯巴奇）",
+    "Mark Strong（马克·斯特朗）",
+    "Richard Madden（理查德·麦登）",
+    "Andrew Scott（安德鲁·斯科特）",
+    "Daniel Mays（丹尼尔·梅斯）",
+    "阿德里安·斯卡伯勒",
+    "John Hollingworth（约翰·霍林沃思）"
+   ],
+   "category": "feature",
+   "cover": "covers/30252495/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30252495/01.webp",
+   "date": "2020-02-22",
+   "directors": [
+    "Sam Mendes（萨姆·门德斯）"
+   ],
+   "douban_score": 8.5,
+   "genres": [
+    "剧情",
+    "战争"
+   ],
+   "id": "30252495",
+   "missing": false,
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "美国",
+    "英国",
+    "印度",
+    "西班牙",
+    "加拿大",
+    "中国"
+   ],
+   "runtime": 119,
+   "slug": "douban-30252495",
+   "status": "collect",
+   "tags": [],
+   "title": "1917",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30252495/",
+   "writers": [
+    "Sam Mendes（萨姆·门德斯）",
+    "克里斯蒂·威尔逊-凯恩斯"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "Ed Skrein（艾德·斯克林）",
+    "Patrick Wilson（帕特里克·威尔森）",
+    "Woody Harrelson（伍迪·哈里森）",
+    "Luke Evans（路克·伊凡斯）",
+    "Dennis Quaid（丹尼斯·奎德）",
+    "Mandy Moore（曼迪·摩尔）",
+    "Alexander Ludwig（亚历山大·路德韦格）",
+    "Aaron Eckhart（艾伦·艾克哈特）",
+    "达伦·克里斯",
+    "Nick Jonas（尼克·乔纳斯）"
+   ],
+   "category": "feature",
+   "comment": "南云忠一指挥不当",
+   "cover": "covers/26786669/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26786669/01.webp",
+   "date": "2020-02-22",
+   "directors": [
+    "Roland Emmerich（罗兰·艾默里奇）"
+   ],
+   "douban_score": 7.5,
+   "genres": [
+    "剧情",
+    "历史",
+    "战争"
+   ],
+   "id": "26786669",
+   "missing": false,
+   "original_title": "Midway",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国",
+    "香港",
+    "加拿大",
+    "美国"
+   ],
+   "runtime": 138,
+   "slug": "midway",
+   "status": "collect",
+   "tags": [],
+   "title": "决战中途岛",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26786669/",
+   "writers": [
+    "韦斯·图克"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "沈磊",
+    "程玉珠",
+    "黄翔宇",
+    "王肖兵",
+    "倪康",
+    "赵乾景",
+    "吴磊",
+    "张琦"
+   ],
+   "category": "anime",
+   "cover": "covers/34927904/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34927904/01.webp",
+   "date": "2020-02-20",
+   "directors": [
+    "沈乐平"
+   ],
+   "douban_score": 7.7,
+   "episodes": 52,
+   "genres": [
+    "剧情",
+    "动画",
+    "奇幻"
+   ],
+   "id": "34927904",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 20,
+   "slug": "douban-34927904",
+   "status": "collect",
+   "tags": [],
+   "title": "斗罗大陆1 第三季",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/34927904/",
+   "writers": [
+    "沈乐平",
+    "唐家三少"
+   ],
+   "year": 2019
+  },
   {
    "casts": [
     "刘北辰",
@@ -9062,212 +9248,7 @@
     "郭子圣"
    ],
    "year": 2019
-  },
-  {
-   "casts": [
-    "Rami Malek（拉米·马雷克）",
-    "Ben Hardy（本·哈迪）",
-    "Joseph Mazzello（约瑟夫·梅泽罗）",
-    "Gwilym Lee（格威利姆·李）",
-    "Allen Leech（艾伦·里奇）",
-    "露西·宝通",
-    "艾丹·吉伦",
-    "Tom Hollander（汤姆·霍兰德尔）",
-    "麦克·梅尔斯",
-    "阿隆·麦克卡斯克"
-   ],
-   "category": "feature",
-   "comment": "作为一个从不刻意听歌的人。看完后我发现，我竟然熟悉不止一首歌。",
-   "cover": "covers/5300054/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5300054/01.webp",
-   "date": "2019-03-09",
-   "directors": [
-    "Bryan Singer（布莱恩·辛格）"
-   ],
-   "douban_score": 8.6,
-   "genres": [
-    "剧情",
-    "同性",
-    "音乐",
-    "传记"
-   ],
-   "id": "5300054",
-   "missing": false,
-   "original_title": "Bohemian Rhapsody",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "英国",
-    "美国"
-   ],
-   "runtime": 135,
-   "slug": "bohemian-rhapsody",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "波西米亚狂想曲",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/5300054/",
-   "writers": [
-    "安东尼·麦卡滕",
-    "皮特·摩根"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "神谷浩史",
-    "井上和彦",
-    "高良健吾",
-    "小林沙苗",
-    "藤村步",
-    "村濑步",
-    "伊藤美纪",
-    "伊藤荣次",
-    "堀江一真",
-    "佐藤利奈"
-   ],
-   "category": "anime",
-   "comment": "排片很少，只找到一场。结束时没有人退场，都是看到黑屏才站起来的！",
-   "cover": "covers/27166442/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27166442/01.webp",
-   "date": "2019-03-09",
-   "directors": [
-    "大森贵弘",
-    "伊藤秀树"
-   ],
-   "douban_score": 8.0,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻"
-   ],
-   "id": "27166442",
-   "missing": false,
-   "original_title": "劇場版 夏目友人帳 ～うつせみに結ぶ～",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 104,
-   "slug": "natsume-s-book-of-friends-the-movie-tied-to-the-temporal-wor",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "夏目友人帐",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/27166442/",
-   "writers": [
-    "绿川幸",
-    "村井贞之"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "Brie Larson（布丽·拉尔森）",
-    "Jude Law（裘德·洛）",
-    "Samuel L. Jackson（塞缪尔·杰克逊）",
-    "Ben Mendelsohn（本·门德尔森）",
-    "Annette Bening（安妮特·贝宁）",
-    "Mckenna Grace（麦肯娜·格瑞丝）",
-    "克拉克·格雷格",
-    "Gemma Chan（嘉玛·陈）",
-    "Lee Pace（李·佩斯）",
-    "Djimon Hounsou（杰曼·翰苏）"
-   ],
-   "category": "feature",
-   "comment": "整部电影解释了妇联 3 的彩蛋，随后给妇联 4 留了一个彩蛋。彩蛋驱动开发。 Stan Lee 的片头是不是以后永久保留?",
-   "cover": "covers/26213252/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26213252/01.webp",
-   "date": "2019-03-09",
-   "directors": [
-    "Anna Boden（安娜·波顿）",
-    "Ryan Fleck（瑞安·弗雷克）"
-   ],
-   "douban_score": 6.8,
-   "genres": [
-    "动作",
-    "科幻",
-    "冒险"
-   ],
-   "id": "26213252",
-   "missing": false,
-   "original_title": "Captain Marvel",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国",
-    "澳大利亚"
-   ],
-   "runtime": 124,
-   "slug": "captain-marvel",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "惊奇队长",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26213252/",
-   "writers": [
-    "Anna Boden（安娜·波顿）",
-    "Ryan Fleck（瑞安·弗雷克）",
-    "吉内瓦·罗伯逊-德沃雷特",
-    "妮可·帕尔曼",
-    "梅格·勒福夫"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "Jay Baruchel（杰伊·巴鲁切尔）",
-    "Cate Blanchett（凯特·布兰切特）",
-    "Gerard Butler（杰拉德·巴特勒）",
-    "Craig Ferguson（克雷格·费格森）",
-    "America Ferrera（亚美莉卡·费雷拉）",
-    "Jonah Hill（乔纳·希尔）",
-    "Christopher Mintz-Plasse（克里斯托夫·梅兹-普莱瑟）",
-    "T.J. Miller（T·J·米勒）",
-    "Kristen Wiig（克里斯汀·韦格）",
-    "Djimon Hounsou（杰曼·翰苏）"
-   ],
-   "category": "anime",
-   "cover": "covers/4824512/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4824512/01.webp",
-   "date": "2019-03-03",
-   "directors": [
-    "Dean DeBlois（迪恩·戴布洛伊）"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "动画",
-    "奇幻",
-    "冒险"
-   ],
-   "id": "4824512",
-   "missing": false,
-   "original_title": "How to Train Your Dragon 2",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 102,
-   "slug": "how-to-train-your-dragon-2",
-   "status": "collect",
-   "tags": [],
-   "title": "驯龙高手2",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/4824512/",
-   "writers": [
-    "Dean DeBlois（迪恩·戴布洛伊）",
-    "葛蕾熙达·柯维尔"
-   ],
-   "year": 2014
   }
  ],
- "last_date": "2019-03-03"
+ "last_date": "2019-03-10"
 }

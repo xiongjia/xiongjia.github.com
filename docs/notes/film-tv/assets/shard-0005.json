@@ -1,7 +1,211 @@
 {
  "count": 200,
- "first_date": "2021-05-09",
+ "first_date": "2021-05-21",
  "items": [
+  {
+   "casts": [
+    "任素汐",
+    "李保田",
+    "王子川",
+    "张本煜",
+    "李勤勤",
+    "董博",
+    "仁龙",
+    "史航",
+    "柳小海",
+    "刘丹"
+   ],
+   "category": "feature",
+   "cover": "covers/30464901/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30464901/01.webp",
+   "date": "2021-05-21",
+   "directors": [
+    "唐大年"
+   ],
+   "douban_score": 5.9,
+   "genres": [
+    "喜剧"
+   ],
+   "id": "30464901",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国",
+    "香港"
+   ],
+   "runtime": 106,
+   "slug": "miss-mom",
+   "status": "collect",
+   "tags": [],
+   "title": "寻汉计",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/30464901/",
+   "writers": [
+    "赵赵"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "东山纪之",
+    "铃木保奈美",
+    "常盘贵子",
+    "益冈彻",
+    "田口浩正",
+    "木南晴夏",
+    "渊上泰史"
+   ],
+   "category": "feature",
+   "cover": "covers/35127546/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35127546/01.webp",
+   "date": "2021-05-15",
+   "directors": [
+    "光野道夫"
+   ],
+   "douban_score": 5.3,
+   "genres": [
+    "喜剧"
+   ],
+   "id": "35127546",
+   "missing": false,
+   "original_title": "おとなの事情",
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 100,
+   "slug": "douban-35127546",
+   "status": "collect",
+   "tags": [],
+   "title": "大人的事情",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35127546/",
+   "writers": [
+    "冈田惠和"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "Nolan North（诺兰·诺斯）",
+    "Emily O'Brien（艾米丽·奥布莱恩）",
+    "Elodie Yung（艾洛蒂·袁）",
+    "Ike Amadi（艾克·阿玛迪）",
+    "米歇尔·C·博尼拉",
+    "诺希尔·达拉尔",
+    "安德鲁·霍克斯",
+    "德博拉·卡尔多纳",
+    "阿亚娜·哈威夫",
+    "史蒂文·佩西"
+   ],
+   "category": "anime",
+   "comment": "没第一季惊艳了",
+   "cover": "covers/34418203/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34418203/01.webp",
+   "date": "2021-05-15",
+   "directors": [
+    "Tim Miller（蒂姆·米勒）",
+    "肉食部门",
+    "罗伯特·瓦利",
+    "吕寅荣",
+    "里昂·贝雷尔",
+    "多米尼克·博伊丁",
+    "雷米·科季拉",
+    "马克西姆·卢埃尔",
+    "西蒙·奥托",
+    "艾略特·迪尔",
+    "亚历克斯·比蒂"
+   ],
+   "douban_score": 6.9,
+   "episodes": 8,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "动作",
+    "科幻",
+    "动画",
+    "恐怖",
+    "短片",
+    "奇幻"
+   ],
+   "id": "34418203",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 10,
+   "slug": "love-death-robots-season-2",
+   "status": "collect",
+   "tags": [],
+   "title": "爱，死亡和机器人 第二季 Love, Death & Robots Season 2",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/34418203/",
+   "writers": [
+    "Tim Miller（蒂姆·米勒）",
+    "约翰·斯卡尔齐",
+    "肉食部门",
+    "里奇·拉尔森",
+    "菲利普·盖拉特",
+    "保罗·巴奇加卢皮",
+    "尼尔·艾舍尔",
+    "乔·R·兰斯代尔",
+    "约阿西姆·海恩德曼斯",
+    "哈兰·埃利森",
+    "J·G·巴拉德"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "易烊千玺",
+    "刘浩存",
+    "朱媛媛",
+    "高亚麟",
+    "夏雨",
+    "岳云鹏",
+    "陈祉希",
+    "李晓川",
+    "孔琳",
+    "吴晓亮"
+   ],
+   "category": "feature",
+   "cover": "covers/35096844/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35096844/01.webp",
+   "date": "2021-05-09",
+   "directors": [
+    "韩延"
+   ],
+   "douban_score": 7.2,
+   "genres": [
+    "剧情"
+   ],
+   "id": "35096844",
+   "missing": false,
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 128,
+   "slug": "a-little-red-flower",
+   "status": "collect",
+   "tags": [],
+   "title": "送你一朵小红花",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/35096844/",
+   "writers": [
+    "韩延",
+    "韩今谅",
+    "贾佳薇",
+    "于勇敢",
+    "李晗"
+   ],
+   "year": 2020
+  },
   {
    "casts": [],
    "category": "documentary",
@@ -8882,193 +9086,7 @@
    "url": "https://movie.douban.com/subject/34966347/",
    "writers": [],
    "year": 2020
-  },
-  {
-   "casts": [
-    "赵圆瑗",
-    "刘怡潼",
-    "张明明",
-    "卢野"
-   ],
-   "category": "feature",
-   "cover": "covers/34906668/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34906668/01.webp",
-   "date": "2020-02-22",
-   "directors": [
-    "吴迪"
-   ],
-   "douban_score": null,
-   "genres": [
-    "剧情",
-    "动作",
-    "爱情",
-    "悬疑",
-    "武侠"
-   ],
-   "id": "34906668",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 67,
-   "slug": "sword-dynasty-the-treasure-of-sword",
-   "status": "collect",
-   "tags": [],
-   "title": "剑王朝之孤山剑藏",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/34906668/",
-   "writers": [
-    "史益鑫"
-   ],
-   "year": 2020
-  },
-  {
-   "casts": [
-    "George MacKay（乔治·麦凯）",
-    "Dean-Charles Chapman（迪恩-查尔斯·查普曼）",
-    "Colin Firth（科林·费尔斯）",
-    "Benedict Cumberbatch（本尼迪克特·康伯巴奇）",
-    "Mark Strong（马克·斯特朗）",
-    "Richard Madden（理查德·麦登）",
-    "Andrew Scott（安德鲁·斯科特）",
-    "Daniel Mays（丹尼尔·梅斯）",
-    "阿德里安·斯卡伯勒",
-    "John Hollingworth（约翰·霍林沃思）"
-   ],
-   "category": "feature",
-   "cover": "covers/30252495/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30252495/01.webp",
-   "date": "2020-02-22",
-   "directors": [
-    "Sam Mendes（萨姆·门德斯）"
-   ],
-   "douban_score": 8.5,
-   "genres": [
-    "剧情",
-    "战争"
-   ],
-   "id": "30252495",
-   "missing": false,
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "美国",
-    "英国",
-    "印度",
-    "西班牙",
-    "加拿大",
-    "中国"
-   ],
-   "runtime": 119,
-   "slug": "douban-30252495",
-   "status": "collect",
-   "tags": [],
-   "title": "1917",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30252495/",
-   "writers": [
-    "Sam Mendes（萨姆·门德斯）",
-    "克里斯蒂·威尔逊-凯恩斯"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "Ed Skrein（艾德·斯克林）",
-    "Patrick Wilson（帕特里克·威尔森）",
-    "Woody Harrelson（伍迪·哈里森）",
-    "Luke Evans（路克·伊凡斯）",
-    "Dennis Quaid（丹尼斯·奎德）",
-    "Mandy Moore（曼迪·摩尔）",
-    "Alexander Ludwig（亚历山大·路德韦格）",
-    "Aaron Eckhart（艾伦·艾克哈特）",
-    "达伦·克里斯",
-    "Nick Jonas（尼克·乔纳斯）"
-   ],
-   "category": "feature",
-   "comment": "南云忠一指挥不当",
-   "cover": "covers/26786669/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26786669/01.webp",
-   "date": "2020-02-22",
-   "directors": [
-    "Roland Emmerich（罗兰·艾默里奇）"
-   ],
-   "douban_score": 7.5,
-   "genres": [
-    "剧情",
-    "历史",
-    "战争"
-   ],
-   "id": "26786669",
-   "missing": false,
-   "original_title": "Midway",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "中国",
-    "香港",
-    "加拿大",
-    "美国"
-   ],
-   "runtime": 138,
-   "slug": "midway",
-   "status": "collect",
-   "tags": [],
-   "title": "决战中途岛",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26786669/",
-   "writers": [
-    "韦斯·图克"
-   ],
-   "year": 2019
-  },
-  {
-   "casts": [
-    "沈磊",
-    "程玉珠",
-    "黄翔宇",
-    "王肖兵",
-    "倪康",
-    "赵乾景",
-    "吴磊",
-    "张琦"
-   ],
-   "category": "anime",
-   "cover": "covers/34927904/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34927904/01.webp",
-   "date": "2020-02-20",
-   "directors": [
-    "沈乐平"
-   ],
-   "douban_score": 7.7,
-   "episodes": 52,
-   "genres": [
-    "剧情",
-    "动画",
-    "奇幻"
-   ],
-   "id": "34927904",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 20,
-   "slug": "douban-34927904",
-   "status": "collect",
-   "tags": [],
-   "title": "斗罗大陆1 第三季",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/34927904/",
-   "writers": [
-    "沈乐平",
-    "唐家三少"
-   ],
-   "year": 2019
   }
  ],
- "last_date": "2020-02-20"
+ "last_date": "2020-02-22"
 }

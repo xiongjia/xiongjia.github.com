@@ -1,7 +1,210 @@
 {
  "count": 200,
- "first_date": "2012-04-21",
+ "first_date": "2012-04-28",
  "items": [
+  {
+   "casts": [
+    "Leonardo DiCaprio（莱昂纳多·迪卡普里奥）",
+    "Kate Winslet（凯特·温斯莱特）",
+    "Billy Zane（比利·赞恩）",
+    "Kathy Bates（凯西·贝茨）",
+    "Frances Fisher（弗兰西丝·费舍）",
+    "格劳瑞亚·斯图尔特",
+    "Bill Paxton（比尔·帕克斯顿）",
+    "Bernard Hill（伯纳德·希尔）",
+    "大卫·沃纳",
+    "Victor Garber（维克多·加博）"
+   ],
+   "category": "feature",
+   "comment": "10多年来第一次看了一下这个电影还是跳着看完的...",
+   "cover": "covers/1292722/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1292722/01.webp",
+   "date": "2012-04-28",
+   "directors": [
+    "James Cameron（詹姆斯·卡梅隆）"
+   ],
+   "douban_score": 9.5,
+   "genres": [
+    "剧情",
+    "爱情",
+    "灾难"
+   ],
+   "id": "1292722",
+   "missing": false,
+   "original_title": "Titanic",
+   "pending": false,
+   "rating": 1,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 194,
+   "slug": "titanic",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "泰坦尼克号",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1292722/",
+   "writers": [
+    "James Cameron（詹姆斯·卡梅隆）"
+   ],
+   "year": 1997
+  },
+  {
+   "casts": [
+    "竹内顺子",
+    "中村千绘",
+    "小山力也",
+    "井上和彦",
+    "寺杣昌纪",
+    "园崎未惠",
+    "中村悠一",
+    "河西健吾",
+    "广田行生",
+    "胜生真沙子"
+   ],
+   "category": "anime",
+   "cover": "covers/5407085/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5407085/01.webp",
+   "date": "2012-04-26",
+   "directors": [
+    "村田雅彦"
+   ],
+   "douban_score": 7.0,
+   "genres": [
+    "动画"
+   ],
+   "id": "5407085",
+   "missing": false,
+   "original_title": "劇場版 NARUTO -ナルト- ブラッド・プリズン",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 108,
+   "slug": "naruto",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "Animation",
+    "SP"
+   ],
+   "title": "火影忍者剧场版：血狱",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/5407085/",
+   "writers": [
+    "岸本齐史"
+   ],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "铃木福",
+    "友坂理惠",
+    "川冈大次郎",
+    "仲间由纪惠",
+    "永井大",
+    "高桥克典",
+    "白石美帆",
+    "滨田岳",
+    "渡边一计",
+    "忽那汐里"
+   ],
+   "category": "feature",
+   "cover": "covers/10573499/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10573499/01.webp",
+   "date": "2012-04-26",
+   "directors": [
+    "植田泰史"
+   ],
+   "douban_score": 7.1,
+   "genres": [
+    "悬疑",
+    "恐怖"
+   ],
+   "id": "10573499",
+   "missing": false,
+   "original_title": "世にも奇妙な物語 2012春の特別編",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 107,
+   "slug": "yonimo-kimyo-na-monogatari-spring-2012",
+   "status": "collect",
+   "tags": [
+    "SP",
+    "Movie",
+    "JPN"
+   ],
+   "title": "世界奇妙物语 2012年春之特別篇",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/10573499/",
+   "writers": [
+    "ふじきみつ彦",
+    "正岡謙一郎",
+    "春名功武",
+    "ブラジリィー・アン・山田",
+    "小峯裕之"
+   ],
+   "year": 2012
+  },
+  {
+   "casts": [
+    "Robert Downey Jr.（小罗伯特·唐尼）",
+    "Jude Law（裘德·洛）",
+    "Rachel McAdams（瑞秋·麦克亚当斯）",
+    "Noomi Rapace（劳米·拉佩斯）",
+    "Stephen Fry（斯蒂芬·弗雷）",
+    "Kelly Reilly（凯利·蕾莉）",
+    "Jared Harris（杰瑞德·哈里斯）",
+    "Geraldine James（杰拉丁妮·詹姆斯）",
+    "William Houston（威廉·休斯顿）",
+    "Paul W. S. Anderson（保罗·安德森）"
+   ],
+   "category": "feature",
+   "cover": "covers/4051753/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4051753/01.webp",
+   "date": "2012-04-23",
+   "directors": [
+    "Guy Ritchie（盖·里奇）"
+   ],
+   "douban_score": 7.7,
+   "genres": [
+    "动作",
+    "悬疑",
+    "犯罪"
+   ],
+   "id": "4051753",
+   "missing": false,
+   "original_title": "Sherlock Holmes: A Game of Shadows",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 129,
+   "slug": "sherlock-holmes-a-game-of-shadows",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "大侦探福尔摩斯2：诡影游戏",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/4051753/",
+   "writers": [
+    "阿瑟·柯南·道尔",
+    "基兰·马尔罗尼",
+    "米歇尔·马尔罗尼"
+   ],
+   "year": 2011
+  },
   {
    "casts": [
     "宫崎葵",
@@ -9679,199 +9882,7 @@
     "岩井志麻子"
    ],
    "year": 2005
-  },
-  {
-   "casts": [
-    "天海祐希",
-    "竹野内丰",
-    "户田惠梨香",
-    "沟端淳平",
-    "吉濑美智子",
-    "温水洋一",
-    "光石研",
-    "玉山铁二",
-    "相岛一之",
-    "长谷川博己"
-   ],
-   "category": "series",
-   "cover": "covers/3692611/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3692611/01.webp",
-   "date": "2011-04-16",
-   "directors": [
-    "光野道夫"
-   ],
-   "douban_score": 8.6,
-   "episodes": 11,
-   "genres": [
-    "剧情"
-   ],
-   "id": "3692611",
-   "missing": false,
-   "original_title": "BOSS",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 47,
-   "slug": "boss",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "老大",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/3692611/",
-   "writers": [
-    "林宏司"
-   ],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "斋藤工",
-    "比嘉爱未",
-    "阵内孝则",
-    "板谷由夏",
-    "池内博之",
-    "北川弘美",
-    "泉谷茂",
-    "品川彻",
-    "斋藤洋介",
-    "入江雅人"
-   ],
-   "category": "series",
-   "cover": "covers/5350010/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5350010/01.webp",
-   "date": "2011-04-11",
-   "directors": [
-    "麻生学",
-    "铃木浩介",
-    "木村尚",
-    "八木一介"
-   ],
-   "douban_score": 7.4,
-   "episodes": 10,
-   "genres": [
-    "剧情"
-   ],
-   "id": "5350010",
-   "missing": false,
-   "original_title": "最上の命医",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 58,
-   "slug": "douban-5350010",
-   "status": "collect",
-   "tags": [
-    "JPN",
-    "Teleplay"
-   ],
-   "title": "顶尖医生",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/5350010/",
-   "writers": [
-    "中园健司",
-    "岩村匡子"
-   ],
-   "year": 2011
-  },
-  {
-   "casts": [
-    "薛凯琪",
-    "陈怡蓉",
-    "李宗翰",
-    "凌潇肃",
-    "吴映洁",
-    "董春辉",
-    "罗家英",
-    "戚玉武",
-    "杨幂",
-    "辛芷蕾"
-   ],
-   "category": "series",
-   "cover": "covers/5250586/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5250586/01.webp",
-   "date": "2011-04-10",
-   "directors": [
-    "高林豹"
-   ],
-   "douban_score": 6.7,
-   "episodes": 34,
-   "genres": [
-    "剧情",
-    "奇幻"
-   ],
-   "id": "5250586",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 45,
-   "slug": "douban-5250586",
-   "status": "collect",
-   "tags": [
-    "Teleplay",
-    "CHS",
-    "Kung-Fu",
-    "Detective"
-   ],
-   "title": "画皮",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/5250586/",
-   "writers": [
-    "刘浩良"
-   ],
-   "year": 2011
-  },
-  {
-   "casts": [
-    "房祖名",
-    "薛凯琪"
-   ],
-   "category": "feature",
-   "cover": "covers/3804470/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3804470/01.webp",
-   "date": "2011-04-10",
-   "directors": [
-    "黄真真"
-   ],
-   "douban_score": 7.4,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "爱情"
-   ],
-   "id": "3804470",
-   "missing": false,
-   "original_title": "分手說愛你",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "香港"
-   ],
-   "runtime": 114,
-   "slug": "break-up-club",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "CHS"
-   ],
-   "title": "分手说爱你",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3804470/",
-   "writers": [
-    "黄真真",
-    "郑丹瑞"
-   ],
-   "year": 2010
   }
  ],
- "last_date": "2011-04-10"
+ "last_date": "2011-04-17"
 }

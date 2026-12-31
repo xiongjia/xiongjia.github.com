@@ -1,7 +1,196 @@
 {
  "count": 200,
- "first_date": "2023-05-02",
+ "first_date": "2023-05-14",
  "items": [
+  {
+   "casts": [
+    "杨皓宇",
+    "艾丽娅",
+    "王一通",
+    "蒋奇明",
+    "盛晨晨",
+    "郭帆",
+    "龚格尔",
+    "洛翼云",
+    "罗娟",
+    "关云桐"
+   ],
+   "category": "feature",
+   "cover": "covers/34941536/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34941536/01.webp",
+   "date": "2023-05-14",
+   "directors": [
+    "孔大山"
+   ],
+   "douban_score": 8.0,
+   "genres": [
+    "喜剧",
+    "科幻"
+   ],
+   "id": "34941536",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 118,
+   "slug": "journey-to-the-west",
+   "status": "collect",
+   "tags": [],
+   "title": "宇宙探索编辑部",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/34941536/",
+   "writers": [
+    "孔大山",
+    "王一通"
+   ],
+   "year": 2021
+  },
+  {
+   "casts": [
+    "尾野真千子",
+    "安田显",
+    "小西真奈美",
+    "片桐仁",
+    "前川泰之",
+    "小柳友",
+    "西村和泉",
+    "滨津隆之",
+    "奥贯薰",
+    "酒井若菜"
+   ],
+   "category": "series",
+   "cover": "covers/30416100/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30416100/01.webp",
+   "date": "2023-05-07",
+   "directors": [
+    "水田成英"
+   ],
+   "douban_score": 8.1,
+   "episodes": 4,
+   "genres": [
+    "剧情",
+    "犯罪"
+   ],
+   "id": "30416100",
+   "missing": false,
+   "original_title": "絶叫",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 52,
+   "slug": "the-voice-calling-your-name",
+   "status": "collect",
+   "tags": [],
+   "title": "绝叫",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/30416100/",
+   "writers": [
+    "池田奈津子"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "Chris Pratt（克里斯·帕拉特）",
+    "Zoe Saldana（佐伊·索尔达娜）",
+    "Dave Bautista（戴夫·巴蒂斯塔）",
+    "Karen Gillan（凯伦·吉兰）",
+    "Pom Klementieff（庞·克莱门捷夫）",
+    "Bradley Cooper（布莱德利·库珀）",
+    "Vin Diesel（范·迪塞尔）",
+    "楚克武迪·武吉",
+    "Will Poulter（威尔·保尔特）",
+    "肖恩·古恩"
+   ],
+   "category": "feature",
+   "cover": "covers/26258779/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26258779/01.webp",
+   "date": "2023-05-07",
+   "directors": [
+    "James Gunn（詹姆斯·古恩）"
+   ],
+   "douban_score": 8.3,
+   "genres": [
+    "喜剧",
+    "动作",
+    "科幻",
+    "惊悚",
+    "冒险"
+   ],
+   "id": "26258779",
+   "missing": false,
+   "original_title": "Guardians of the Galaxy Vol. 3",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 150,
+   "slug": "guardians-of-the-galaxy-vol-3",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "银河护卫队3",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26258779/",
+   "writers": [
+    "James Gunn（詹姆斯·古恩）"
+   ],
+   "year": 2023
+  },
+  {
+   "casts": [
+    "范伟",
+    "秦昊",
+    "陈明昊",
+    "李庚希",
+    "刘奕铁",
+    "蒋奇明",
+    "刘琳",
+    "史彭元",
+    "侯岩松",
+    "林晓杰"
+   ],
+   "category": "series",
+   "cover": "covers/35588177/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35588177/01.webp",
+   "date": "2023-05-02",
+   "directors": [
+    "辛爽"
+   ],
+   "douban_score": 9.4,
+   "episodes": 12,
+   "genres": [
+    "剧情",
+    "家庭",
+    "犯罪"
+   ],
+   "id": "35588177",
+   "missing": false,
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 60,
+   "slug": "the-long-season",
+   "status": "collect",
+   "tags": [],
+   "title": "漫长的季节",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/35588177/",
+   "writers": [
+    "于小千",
+    "潘依然",
+    "陈骥"
+   ],
+   "year": 2023
+  },
   {
    "casts": [
     "Pedro Pascal（佩德罗·帕斯卡）",
@@ -9113,197 +9302,7 @@
     "伯克·沙普利斯"
    ],
    "year": 2022
-  },
-  {
-   "casts": [
-    "Colin Firth（科林·费尔斯）",
-    "Matthew Macfadyen（马修·麦克费登）",
-    "Kelly Macdonald（凯莉·麦克唐纳）",
-    "Penelope Wilton（佩内洛普·威尔顿）",
-    "Johnny Flynn（强尼·弗林）",
-    "Jason Isaacs（詹森·艾萨克）",
-    "Mark Gatiss（马克·加蒂斯）",
-    "Hattie Morahan（哈蒂·莫拉汉）",
-    "Mark Bonnar（马克·博纳尔）",
-    "保罗·里特"
-   ],
-   "category": "feature",
-   "cover": "covers/34816897/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/34816897/01.webp",
-   "date": "2022-05-12",
-   "directors": [
-    "John Madden（约翰·马登）"
-   ],
-   "douban_score": 6.3,
-   "genres": [
-    "剧情",
-    "战争"
-   ],
-   "id": "34816897",
-   "missing": false,
-   "original_title": "Operation Mincemeat",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "英国",
-    "美国"
-   ],
-   "runtime": 128,
-   "slug": "operation-mincemeat",
-   "status": "collect",
-   "tags": [],
-   "title": "绞肉行动",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/34816897/",
-   "writers": [
-    "米歇尔·阿什福德"
-   ],
-   "year": 2021
-  },
-  {
-   "casts": [
-    "Eddie Redmayne（埃迪·雷德梅恩）",
-    "Jude Law（裘德·洛）",
-    "Mads Mikkelsen（麦斯·米科尔森）",
-    "Dan Fogler（丹·福勒）",
-    "Alison Sudol（艾莉森·萨多尔）",
-    "Katherine Waterston（凯瑟琳·沃特斯顿）",
-    "Ezra Miller（埃兹拉·米勒）",
-    "卡勒姆·特纳",
-    "杰西卡·威廉姆斯",
-    "理查德·柯伊尔"
-   ],
-   "category": "feature",
-   "cover": "covers/26147418/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26147418/01.webp",
-   "date": "2022-05-11",
-   "directors": [
-    "David Yates（大卫·叶茨）"
-   ],
-   "douban_score": 5.8,
-   "genres": [
-    "奇幻",
-    "冒险"
-   ],
-   "id": "26147418",
-   "missing": false,
-   "original_title": "Fantastic Beasts: The Secrets of Dumbledore",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "英国",
-    "美国"
-   ],
-   "runtime": 142,
-   "slug": "fantastic-beasts-the-secrets-of-dumbledore",
-   "status": "collect",
-   "tags": [],
-   "title": "神奇动物：邓布利多之谜",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26147418/",
-   "writers": [
-    "J·K·罗琳",
-    "史蒂夫·克洛夫斯"
-   ],
-   "year": 2022
-  },
-  {
-   "casts": [
-    "Sandra Bullock（桑德拉·布洛克）",
-    "Channing Tatum（查宁·塔图姆）",
-    "Daniel Radcliffe（丹尼尔·雷德克里夫）",
-    "Da'Vine Joy Randolph（达明·乔伊·伦道夫）",
-    "Brad Pitt（布拉德·皮特）",
-    "奥斯卡·努内斯",
-    "帕蒂·哈里森",
-    "杨伯文",
-    "乔安·普林格尔",
-    "赫克托·阿尼巴尔"
-   ],
-   "category": "feature",
-   "cover": "covers/35303842/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35303842/01.webp",
-   "date": "2022-05-10",
-   "directors": [
-    "Aaron Nee（艾伦·尼）",
-    "Adam Nee（亚当·尼）"
-   ],
-   "douban_score": 5.3,
-   "genres": [
-    "喜剧",
-    "动作",
-    "冒险"
-   ],
-   "id": "35303842",
-   "missing": false,
-   "original_title": "The Lost City",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 112,
-   "slug": "the-lost-city",
-   "status": "collect",
-   "tags": [],
-   "title": "迷失之城",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/35303842/",
-   "writers": [
-    "奥伦·尤济尔",
-    "达纳·福克斯",
-    "Adam Nee（亚当·尼）",
-    "Aaron Nee（艾伦·尼）",
-    "Seth Gordon（赛斯·戈登）"
-   ],
-   "year": 2022
-  },
-  {
-   "casts": [
-    "Anson Mount（安松·蒙特）",
-    "Rebecca Romijn（丽贝卡·罗梅恩）",
-    "Christina Chong（克里斯蒂娜·钟）",
-    "Ethan Peck（伊森·派克）",
-    "巴布斯·奥卢桑莫昆",
-    "安德烈·金",
-    "Rong Fu",
-    "Prosha Hussein",
-    "奥斯卡·莫雷诺",
-    "安吉拉·贝夏拉"
-   ],
-   "category": "series",
-   "cover": "covers/35069688/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/35069688/01.webp",
-   "date": "2022-05-09",
-   "directors": [
-    "Akiva Goldsman（阿齐瓦·高斯曼）"
-   ],
-   "douban_score": 8.2,
-   "episodes": 10,
-   "genres": [
-    "动作",
-    "科幻",
-    "冒险"
-   ],
-   "id": "35069688",
-   "missing": false,
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 62,
-   "slug": "star-trek-strange-new-worlds-season-1",
-   "status": "collect",
-   "tags": [],
-   "title": "星际迷航：奇异新世界 第一季 Star Trek: Strange New Worlds Season 1",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/35069688/",
-   "writers": [
-    "Akiva Goldsman（阿齐瓦·高斯曼）"
-   ],
-   "year": 2022
   }
  ],
- "last_date": "2022-05-09"
+ "last_date": "2022-05-14"
 }

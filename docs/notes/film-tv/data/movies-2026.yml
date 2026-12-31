@@ -1,6 +1,86 @@
 # Film & TV archive — top-level fields are machine-owned and rewritten from
 # Douban on every sync; edit the `user:` block freely, it is never touched.
 # generated_at: 2026-09-27T16:21+08:00
+- id: "36787273"
+  title: 沙丘3
+  original_title: 'Dune: Part Three'
+  year: 2026
+  type: movie
+  category: feature
+  status: collect
+  user_rating: 4
+  douban_score: null
+  douban_score_count: null
+  marked_at: "2026-12-31"
+  douban_comment: null
+  tags: []
+  genres: [剧情, 动作, 科幻, 冒险]
+  regions: [美国]
+  languages: [英语]
+  runtime: 150
+  credits:
+    directors: [Denis Villeneuve（丹尼斯·维伦纽瓦）]
+    casts: [提莫西·查拉梅, 赞达亚, Jason Momoa（杰森·莫玛）, Javier Bardem（哈维尔·巴登）, Rebecca Ferguson（丽贝卡·弗格森）, 弗洛伦丝·皮尤, 罗伯特·帕丁森, 安雅·泰勒-乔伊, 伊萨赫·德·班克尔, 乔什·布洛林]
+    writers: [Denis Villeneuve（丹尼斯·维伦纽瓦）, 布莱恩·K·沃恩]
+  slug: dune-part-three
+  covers:
+  - covers/36787273/01.webp
+  douban_url: https://movie.douban.com/subject/36787273/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-31"
+    taxonomy_version: 2
+    fingerprint: f8bef3f4
+    machine_hash: e17f3340
+    missing_since: null
+    missing_reason: null
+- id: "38643086"
+  title: 一切如你所见
+  original_title: You Can See Everything
+  year: 2026
+  type: movie
+  category: documentary
+  status: collect
+  user_rating: 4
+  douban_score: 8.4
+  douban_score_count: 59718
+  marked_at: "2026-12-29"
+  douban_comment: null
+  tags: []
+  genres: [纪录片, 犯罪]
+  regions: [美国]
+  languages: [英语]
+  runtime: 174
+  credits:
+    directors: [Nathan Fielder（内森·菲尔德）, Lance Oppenheim（兰斯·奥本海姆）]
+    casts: [Elizabeth Holmes（伊丽莎白·霍姆斯）, Nathan Fielder（内森·菲尔德）, Billy Evans（比利·埃文斯）, Amanda Seyfried（阿曼达·塞弗里德）, 克里斯托弗·阿波特, Lance Oppenheim（兰斯·奥本海姆）, 加里·维尔姆斯, 菲利普·安德瑞·波铁洛, 尼克·乔克西]
+    writers: []
+  slug: you-can-see-everything
+  covers:
+  - covers/38643086/01.webp
+  douban_url: https://movie.douban.com/subject/38643086/
+  user:
+    cover: ""
+    hidden_comment: false
+    my_rating: null
+    my_tags: []
+    watched_at: ""
+    review: ""
+    hidden: false
+  meta:
+    detail_synced_at: "2026-12-31"
+    taxonomy_version: 2
+    fingerprint: ac1a61c6
+    machine_hash: c3ae6147
+    missing_since: null
+    missing_reason: null
 - id: "36899714"
   title: 罗摩衍那：传奇崛起
   original_title: रामायणम्

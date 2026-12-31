@@ -1,7 +1,212 @@
 {
  "count": 200,
- "first_date": "2019-03-03",
+ "first_date": "2019-03-09",
  "items": [
+  {
+   "casts": [
+    "Rami Malek（拉米·马雷克）",
+    "Ben Hardy（本·哈迪）",
+    "Joseph Mazzello（约瑟夫·梅泽罗）",
+    "Gwilym Lee（格威利姆·李）",
+    "Allen Leech（艾伦·里奇）",
+    "露西·宝通",
+    "艾丹·吉伦",
+    "Tom Hollander（汤姆·霍兰德尔）",
+    "麦克·梅尔斯",
+    "阿隆·麦克卡斯克"
+   ],
+   "category": "feature",
+   "comment": "作为一个从不刻意听歌的人。看完后我发现，我竟然熟悉不止一首歌。",
+   "cover": "covers/5300054/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5300054/01.webp",
+   "date": "2019-03-09",
+   "directors": [
+    "Bryan Singer（布莱恩·辛格）"
+   ],
+   "douban_score": 8.6,
+   "genres": [
+    "剧情",
+    "同性",
+    "音乐",
+    "传记"
+   ],
+   "id": "5300054",
+   "missing": false,
+   "original_title": "Bohemian Rhapsody",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "英国",
+    "美国"
+   ],
+   "runtime": 135,
+   "slug": "bohemian-rhapsody",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "波西米亚狂想曲",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/5300054/",
+   "writers": [
+    "安东尼·麦卡滕",
+    "皮特·摩根"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "神谷浩史",
+    "井上和彦",
+    "高良健吾",
+    "小林沙苗",
+    "藤村步",
+    "村濑步",
+    "伊藤美纪",
+    "伊藤荣次",
+    "堀江一真",
+    "佐藤利奈"
+   ],
+   "category": "anime",
+   "comment": "排片很少，只找到一场。结束时没有人退场，都是看到黑屏才站起来的！",
+   "cover": "covers/27166442/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27166442/01.webp",
+   "date": "2019-03-09",
+   "directors": [
+    "大森贵弘",
+    "伊藤秀树"
+   ],
+   "douban_score": 8.0,
+   "genres": [
+    "剧情",
+    "动画",
+    "奇幻"
+   ],
+   "id": "27166442",
+   "missing": false,
+   "original_title": "劇場版 夏目友人帳 ～うつせみに結ぶ～",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 104,
+   "slug": "natsume-s-book-of-friends-the-movie-tied-to-the-temporal-wor",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "夏目友人帐",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/27166442/",
+   "writers": [
+    "绿川幸",
+    "村井贞之"
+   ],
+   "year": 2018
+  },
+  {
+   "casts": [
+    "Brie Larson（布丽·拉尔森）",
+    "Jude Law（裘德·洛）",
+    "Samuel L. Jackson（塞缪尔·杰克逊）",
+    "Ben Mendelsohn（本·门德尔森）",
+    "Annette Bening（安妮特·贝宁）",
+    "Mckenna Grace（麦肯娜·格瑞丝）",
+    "克拉克·格雷格",
+    "Gemma Chan（嘉玛·陈）",
+    "Lee Pace（李·佩斯）",
+    "Djimon Hounsou（杰曼·翰苏）"
+   ],
+   "category": "feature",
+   "comment": "整部电影解释了妇联 3 的彩蛋，随后给妇联 4 留了一个彩蛋。彩蛋驱动开发。 Stan Lee 的片头是不是以后永久保留?",
+   "cover": "covers/26213252/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26213252/01.webp",
+   "date": "2019-03-09",
+   "directors": [
+    "Anna Boden（安娜·波顿）",
+    "Ryan Fleck（瑞安·弗雷克）"
+   ],
+   "douban_score": 6.8,
+   "genres": [
+    "动作",
+    "科幻",
+    "冒险"
+   ],
+   "id": "26213252",
+   "missing": false,
+   "original_title": "Captain Marvel",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "美国",
+    "澳大利亚"
+   ],
+   "runtime": 124,
+   "slug": "captain-marvel",
+   "status": "collect",
+   "tags": [
+    "Movie"
+   ],
+   "title": "惊奇队长",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/26213252/",
+   "writers": [
+    "Anna Boden（安娜·波顿）",
+    "Ryan Fleck（瑞安·弗雷克）",
+    "吉内瓦·罗伯逊-德沃雷特",
+    "妮可·帕尔曼",
+    "梅格·勒福夫"
+   ],
+   "year": 2019
+  },
+  {
+   "casts": [
+    "Jay Baruchel（杰伊·巴鲁切尔）",
+    "Cate Blanchett（凯特·布兰切特）",
+    "Gerard Butler（杰拉德·巴特勒）",
+    "Craig Ferguson（克雷格·费格森）",
+    "America Ferrera（亚美莉卡·费雷拉）",
+    "Jonah Hill（乔纳·希尔）",
+    "Christopher Mintz-Plasse（克里斯托夫·梅兹-普莱瑟）",
+    "T.J. Miller（T·J·米勒）",
+    "Kristen Wiig（克里斯汀·韦格）",
+    "Djimon Hounsou（杰曼·翰苏）"
+   ],
+   "category": "anime",
+   "cover": "covers/4824512/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4824512/01.webp",
+   "date": "2019-03-03",
+   "directors": [
+    "Dean DeBlois（迪恩·戴布洛伊）"
+   ],
+   "douban_score": 8.1,
+   "genres": [
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "4824512",
+   "missing": false,
+   "original_title": "How to Train Your Dragon 2",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "美国"
+   ],
+   "runtime": 102,
+   "slug": "how-to-train-your-dragon-2",
+   "status": "collect",
+   "tags": [],
+   "title": "驯龙高手2",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/4824512/",
+   "writers": [
+    "Dean DeBlois（迪恩·戴布洛伊）",
+    "葛蕾熙达·柯维尔"
+   ],
+   "year": 2014
+  },
   {
    "casts": [
     "Mashama Bailey（马什马·贝利）",
@@ -8993,214 +9198,7 @@
    "url": "https://movie.douban.com/subject/26665363/",
    "writers": [],
    "year": 2015
-  },
-  {
-   "casts": [
-    "Marco Giallini（马可·贾利尼）",
-    "Kasia Smutniak（卡夏·斯穆特尼亚克）",
-    "Edoardo Leo（爱德华多·莱奥）",
-    "Alba Rohrwacher（阿尔芭·罗尔瓦赫尔）",
-    "Valerio Mastandrea（瓦莱里奥·马斯坦德雷亚）",
-    "安娜·福列塔",
-    "朱塞佩·巴蒂斯通"
-   ],
-   "category": "feature",
-   "comment": "剧情和月食关联，全食时达到高潮。完了后又回到日常...",
-   "cover": "covers/26614893/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/26614893/01.webp",
-   "date": "2018-05-20",
-   "directors": [
-    "Paolo Genovese（保罗·杰诺维塞）"
-   ],
-   "douban_score": 8.5,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "id": "26614893",
-   "missing": false,
-   "original_title": "Perfetti sconosciuti",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "意大利"
-   ],
-   "runtime": 97,
-   "slug": "perfetti-sconosciuti",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "完美陌生人",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/26614893/",
-   "writers": [
-    "Paolo Genovese（保罗·杰诺维塞）",
-    "菲利波·博洛尼亚",
-    "保罗·克斯泰拉",
-    "宝拉·马米妮",
-    "罗兰多·拉维洛"
-   ],
-   "year": 2016
-  },
-  {
-   "casts": [
-    "Emma Stone（艾玛·斯通）",
-    "Jeremy Allen White（杰瑞米·艾伦·怀特）",
-    "科洛·葛蕾丝·莫瑞兹",
-    "Elizabeth Banks（伊丽莎白·班克斯）",
-    "Hugh Jackman（休·杰克曼）",
-    "Gerard Butler（杰拉德·巴特勒）",
-    "Josh Duhamel（乔什·杜哈明）",
-    "Anna Faris（安娜·法瑞丝）",
-    "Kate Winslet（凯特·温斯莱特）",
-    "Leslie Bibb（莱丝莉·比伯）"
-   ],
-   "category": "feature",
-   "cover": "covers/3318306/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3318306/01.webp",
-   "date": "2018-05-19",
-   "directors": [
-    "Elizabeth Banks（伊丽莎白·班克斯）",
-    "Steven Brill（史蒂文·布里尔）",
-    "拉斯提·坎蒂耶夫",
-    "斯蒂芬·卡尔",
-    "詹姆斯·达菲",
-    "格里芬·邓恩",
-    "Peter Farrelly（彼得·法雷里）",
-    "帕特里克·福斯贝里",
-    "James Gunn（詹姆斯·古恩）",
-    "Bob Odenkirk（鲍勃·奥登科克）",
-    "Brett Ratner（布莱特·拉特纳）"
-   ],
-   "douban_score": 6.5,
-   "genres": [
-    "喜剧"
-   ],
-   "id": "3318306",
-   "missing": false,
-   "original_title": "Movie 43",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 94,
-   "slug": "movie-43",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "电影43",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3318306/",
-   "writers": [
-    "帕特里克·福斯贝里",
-    "史蒂夫·贝克",
-    "杰里米·索山克",
-    "史蒂夫·贝克尔",
-    "威尔·卡洛",
-    "马特·波特诺伊",
-    "格雷格·普里蒂金"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "赵文卓",
-    "唐文龙",
-    "维妮",
-    "李璐兵",
-    "陈晨",
-    "李炳渊",
-    "魏小欢",
-    "许政国"
-   ],
-   "category": "feature",
-   "comment": "“不要被洋人利用啊”...这代的十三姨，是不是整过？",
-   "cover": "covers/30207949/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/30207949/01.webp",
-   "date": "2018-05-19",
-   "directors": [
-    "林珍钊"
-   ],
-   "douban_score": 4.5,
-   "genres": [
-    "动作",
-    "武侠"
-   ],
-   "id": "30207949",
-   "missing": false,
-   "pending": false,
-   "rating": 2,
-   "regions": [
-    "中国"
-   ],
-   "runtime": 104,
-   "slug": "the-unity-of-heroes",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "黄飞鸿之南北英雄",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/30207949/",
-   "writers": [
-    "牛新瑶",
-    "高煜浩",
-    "杨宁",
-    "李震霄"
-   ],
-   "year": 2018
-  },
-  {
-   "casts": [
-    "松下奈绪",
-    "古田新太",
-    "津田宽治",
-    "白石隼也",
-    "今野浩喜",
-    "八木亚希子",
-    "温水洋一",
-    "野间口彻",
-    "前野朋哉",
-    "真野响子"
-   ],
-   "category": "series",
-   "comment": "这么好的老板那里有...果然是拍给蓝领看的",
-   "cover": "covers/27606437/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/27606437/01.webp",
-   "date": "2018-05-19",
-   "directors": [
-    "三木孝浩"
-   ],
-   "douban_score": 7.9,
-   "episodes": 5,
-   "genres": [
-    "剧情"
-   ],
-   "id": "27606437",
-   "missing": false,
-   "original_title": "闇の伴走者～編集長の条件",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 50,
-   "slug": "douban-27606437",
-   "status": "collect",
-   "tags": [
-    "Movie"
-   ],
-   "title": "暗之伴走者2：主编的条件",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/27606437/",
-   "writers": [
-    "阿相久美子"
-   ],
-   "year": 2018
   }
  ],
- "last_date": "2018-05-19"
+ "last_date": "2018-05-20"
 }

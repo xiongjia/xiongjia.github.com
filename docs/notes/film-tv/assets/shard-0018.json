@@ -1,7 +1,199 @@
 {
  "count": 200,
- "first_date": "2011-04-09",
+ "first_date": "2011-04-16",
  "items": [
+  {
+   "casts": [
+    "天海祐希",
+    "竹野内丰",
+    "户田惠梨香",
+    "沟端淳平",
+    "吉濑美智子",
+    "温水洋一",
+    "光石研",
+    "玉山铁二",
+    "相岛一之",
+    "长谷川博己"
+   ],
+   "category": "series",
+   "cover": "covers/3692611/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3692611/01.webp",
+   "date": "2011-04-16",
+   "directors": [
+    "光野道夫"
+   ],
+   "douban_score": 8.6,
+   "episodes": 11,
+   "genres": [
+    "剧情"
+   ],
+   "id": "3692611",
+   "missing": false,
+   "original_title": "BOSS",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 47,
+   "slug": "boss",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay"
+   ],
+   "title": "老大",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/3692611/",
+   "writers": [
+    "林宏司"
+   ],
+   "year": 2009
+  },
+  {
+   "casts": [
+    "斋藤工",
+    "比嘉爱未",
+    "阵内孝则",
+    "板谷由夏",
+    "池内博之",
+    "北川弘美",
+    "泉谷茂",
+    "品川彻",
+    "斋藤洋介",
+    "入江雅人"
+   ],
+   "category": "series",
+   "cover": "covers/5350010/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5350010/01.webp",
+   "date": "2011-04-11",
+   "directors": [
+    "麻生学",
+    "铃木浩介",
+    "木村尚",
+    "八木一介"
+   ],
+   "douban_score": 7.4,
+   "episodes": 10,
+   "genres": [
+    "剧情"
+   ],
+   "id": "5350010",
+   "missing": false,
+   "original_title": "最上の命医",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 58,
+   "slug": "douban-5350010",
+   "status": "collect",
+   "tags": [
+    "JPN",
+    "Teleplay"
+   ],
+   "title": "顶尖医生",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/5350010/",
+   "writers": [
+    "中园健司",
+    "岩村匡子"
+   ],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "薛凯琪",
+    "陈怡蓉",
+    "李宗翰",
+    "凌潇肃",
+    "吴映洁",
+    "董春辉",
+    "罗家英",
+    "戚玉武",
+    "杨幂",
+    "辛芷蕾"
+   ],
+   "category": "series",
+   "cover": "covers/5250586/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/5250586/01.webp",
+   "date": "2011-04-10",
+   "directors": [
+    "高林豹"
+   ],
+   "douban_score": 6.7,
+   "episodes": 34,
+   "genres": [
+    "剧情",
+    "奇幻"
+   ],
+   "id": "5250586",
+   "missing": false,
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "中国"
+   ],
+   "runtime": 45,
+   "slug": "douban-5250586",
+   "status": "collect",
+   "tags": [
+    "Teleplay",
+    "CHS",
+    "Kung-Fu",
+    "Detective"
+   ],
+   "title": "画皮",
+   "type": "tv",
+   "url": "https://movie.douban.com/subject/5250586/",
+   "writers": [
+    "刘浩良"
+   ],
+   "year": 2011
+  },
+  {
+   "casts": [
+    "房祖名",
+    "薛凯琪"
+   ],
+   "category": "feature",
+   "cover": "covers/3804470/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3804470/01.webp",
+   "date": "2011-04-10",
+   "directors": [
+    "黄真真"
+   ],
+   "douban_score": 7.4,
+   "genres": [
+    "剧情",
+    "喜剧",
+    "爱情"
+   ],
+   "id": "3804470",
+   "missing": false,
+   "original_title": "分手說愛你",
+   "pending": false,
+   "rating": 3,
+   "regions": [
+    "香港"
+   ],
+   "runtime": 114,
+   "slug": "break-up-club",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "CHS"
+   ],
+   "title": "分手说爱你",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/3804470/",
+   "writers": [
+    "黄真真",
+    "郑丹瑞"
+   ],
+   "year": 2010
+  },
   {
    "casts": [],
    "category": "anime",
@@ -9655,198 +9847,7 @@
     "迈克尔·刘易斯"
    ],
    "year": 2009
-  },
-  {
-   "casts": [
-    "深田恭子",
-    "永作博美",
-    "永濑正敏",
-    "内田朝阳",
-    "佐藤めぐみ"
-   ],
-   "category": "feature",
-   "comment": "里面那个小孩好像是演 <樱桃小丸子> 的那个",
-   "cover": "covers/1826148/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1826148/01.webp",
-   "date": "2010-04-03",
-   "directors": [
-    "宮坂まゆみ"
-   ],
-   "douban_score": 6.7,
-   "genres": [
-    "爱情",
-    "奇幻"
-   ],
-   "id": "1826148",
-   "missing": false,
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 117,
-   "slug": "douban-1826148",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Teleplay"
-   ],
-   "title": "天使",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/1826148/",
-   "writers": [
-    "奥寺佐渡子"
-   ],
-   "year": 2006
-  },
-  {
-   "casts": [
-    "菅野美穗",
-    "谷原章介",
-    "塚本高史",
-    "永作博美"
-   ],
-   "category": "series",
-   "comment": "太不屈了...不过结局太假了...",
-   "cover": "covers/4176552/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4176552/01.webp",
-   "date": "2010-03-27",
-   "directors": [
-    "南云圣一",
-    "吉野洋"
-   ],
-   "douban_score": 7.9,
-   "episodes": 10,
-   "genres": [
-    "剧情",
-    "爱情"
-   ],
-   "id": "4176552",
-   "missing": false,
-   "original_title": "曲げられない女",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 45,
-   "slug": "douban-4176552",
-   "status": "collect",
-   "tags": [
-    "Teleplay",
-    "JPN"
-   ],
-   "title": "不屈服的女人",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/4176552/",
-   "writers": [
-    "游川和彦"
-   ],
-   "year": 2010
-  },
-  {
-   "casts": [
-    "Kristen Stewart（克里斯汀·斯图尔特）",
-    "Robert Pattinson（罗伯特·帕丁森）",
-    "Taylor Lautner（泰勒·洛特纳）",
-    "Dakota Fanning（达科塔·范宁）",
-    "Anna Kendrick（安娜·肯德里克）",
-    "杰米·坎贝尔·鲍尔",
-    "Ashley Greene（阿什丽·格林尼）",
-    "Michael Sheen（麦克·辛）",
-    "Jackson Rathbone（杰克逊·拉斯波恩）",
-    "Nikki Reed（妮基·瑞德）"
-   ],
-   "category": "feature",
-   "cover": "covers/3148027/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3148027/01.webp",
-   "date": "2010-03-27",
-   "directors": [
-    "Chris Weitz（克里斯·韦兹）"
-   ],
-   "douban_score": 6.9,
-   "genres": [
-    "剧情",
-    "爱情",
-    "惊悚",
-    "奇幻"
-   ],
-   "id": "3148027",
-   "missing": false,
-   "original_title": "The Twilight Saga: New Moon",
-   "pending": false,
-   "rating": 3,
-   "regions": [
-    "美国"
-   ],
-   "runtime": 130,
-   "slug": "the-twilight-saga-new-moon",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "ENU",
-    "History",
-    "Sci-Fi"
-   ],
-   "title": "暮光之城2：新月",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3148027/",
-   "writers": [
-    "梅莉莎·罗森伯格"
-   ],
-   "year": 2009
-  },
-  {
-   "casts": [
-    "Rachel Weisz（蕾切尔·薇兹）",
-    "Max Minghella（麦克思·明格拉）",
-    "Oscar Isaac（奥斯卡·伊萨克）",
-    "Ashraf Ghoniem（阿什拉弗·格尼姆）",
-    "Rupert Evans（鲁珀特·伊文斯）"
-   ],
-   "category": "feature",
-   "comment": "宗教能给人类带来什么?...愚昧无知的年代...",
-   "cover": "covers/3007809/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/3007809/01.webp",
-   "date": "2010-03-27",
-   "directors": [
-    "亚历杭德罗·阿梅纳瓦尔"
-   ],
-   "douban_score": 8.1,
-   "genres": [
-    "剧情",
-    "爱情",
-    "历史",
-    "冒险"
-   ],
-   "id": "3007809",
-   "missing": false,
-   "original_title": "Ágora",
-   "pending": false,
-   "rating": 5,
-   "regions": [
-    "西班牙",
-    "马耳他",
-    "保加利亚"
-   ],
-   "runtime": 127,
-   "slug": "agora",
-   "status": "collect",
-   "tags": [
-    "History",
-    "Movie",
-    "ENU",
-    "War"
-   ],
-   "title": "城市广场",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/3007809/",
-   "writers": [
-    "亚历杭德罗·阿梅纳瓦尔",
-    "马特奥·希尔"
-   ],
-   "year": 2009
   }
  ],
- "last_date": "2010-03-27"
+ "last_date": "2010-04-03"
 }

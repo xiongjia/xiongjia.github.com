@@ -1,7 +1,203 @@
 {
  "count": 200,
- "first_date": "2015-04-19",
+ "first_date": "2015-04-25",
  "items": [
+  {
+   "casts": [
+    "Martin Freeman（马丁·弗瑞曼）",
+    "Ian McKellen（伊恩·麦克莱恩）",
+    "Richard Armitage（理查德·阿米蒂奇）",
+    "Evangeline Lilly（伊万杰琳·莉莉）",
+    "Lee Pace（李·佩斯）",
+    "Luke Evans（路克·伊凡斯）",
+    "Benedict Cumberbatch（本尼迪克特·康伯巴奇）",
+    "Ken Stott（肯·斯托特）",
+    "詹姆斯·内斯比特",
+    "Billy Connolly（比利·康诺利）"
+   ],
+   "category": "feature",
+   "comment": "为什么不等精灵和矮人打完再出来 \"收割\" 呀?",
+   "cover": "covers/2973079/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/2973079/01.webp",
+   "date": "2015-04-25",
+   "directors": [
+    "Peter Jackson（彼得·杰克逊）"
+   ],
+   "douban_score": 8.7,
+   "genres": [
+    "动作",
+    "奇幻",
+    "冒险"
+   ],
+   "id": "2973079",
+   "missing": false,
+   "original_title": "The Hobbit: The Battle of the Five Armies",
+   "pending": false,
+   "rating": 5,
+   "regions": [
+    "美国",
+    "新西兰"
+   ],
+   "runtime": 144,
+   "slug": "the-hobbit-the-battle-of-the-five-armies",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "ENU"
+   ],
+   "title": "霍比特人3：五军之战",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/2973079/",
+   "writers": [
+    "弗兰·威尔士",
+    "菲利帕·鲍恩斯",
+    "Peter Jackson（彼得·杰克逊）",
+    "Guillermo del Toro（吉尔莫·德尔·托罗）",
+    "J.R.R.托尔金"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "水田山葵",
+    "大原惠美",
+    "嘉数由美",
+    "木村昴",
+    "关智一",
+    "三石琴乃",
+    "松本保典",
+    "萩野志保子",
+    "宝龟克寿",
+    "小林优"
+   ],
+   "category": "anime",
+   "cover": "covers/24859558/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/24859558/01.webp",
+   "date": "2015-04-25",
+   "directors": [
+    "八锹新之介"
+   ],
+   "douban_score": 7.9,
+   "genres": [
+    "动画"
+   ],
+   "id": "24859558",
+   "missing": false,
+   "original_title": "映画ドラえもん 新・のび太の大魔境 ～ペコと5人の探検隊～",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 109,
+   "slug": "a-5",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN",
+    "Animation"
+   ],
+   "title": "哆啦A梦：新·大雄的大魔境",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/24859558/",
+   "writers": [
+    "清水东",
+    "藤子·F·不二雄"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "新垣结衣",
+    "大泉洋",
+    "中村苍",
+    "福岛莉拉",
+    "鹤野刚士",
+    "波乃久里子",
+    "藤田弓子",
+    "小松政夫",
+    "石桥凌",
+    "富司纯子"
+   ],
+   "category": "feature",
+   "cover": "covers/25870671/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/25870671/01.webp",
+   "date": "2015-04-23",
+   "directors": [
+    "深川荣洋"
+   ],
+   "douban_score": 7.0,
+   "genres": [
+    "剧情"
+   ],
+   "id": "25870671",
+   "missing": false,
+   "original_title": "トワイライト ささらさや",
+   "pending": false,
+   "rating": 2,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 114,
+   "slug": "twilight-sasara-saya",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "黎明的沙耶",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/25870671/",
+   "writers": [
+    "山室有纪子",
+    "深川荣洋",
+    "加纳朋子"
+   ],
+   "year": 2014
+  },
+  {
+   "casts": [
+    "中山裕介",
+    "小西真奈美",
+    "松本龟",
+    "铃木京香",
+    "要润"
+   ],
+   "category": "feature",
+   "cover": "covers/1788402/01.webp",
+   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/1788402/01.webp",
+   "date": "2015-04-21",
+   "directors": [
+    "本广克行"
+   ],
+   "douban_score": 7.1,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "id": "1788402",
+   "missing": false,
+   "original_title": "Udon",
+   "pending": false,
+   "rating": 4,
+   "regions": [
+    "日本"
+   ],
+   "runtime": 134,
+   "slug": "udon",
+   "status": "collect",
+   "tags": [
+    "Movie",
+    "JPN"
+   ],
+   "title": "乌冬",
+   "type": "movie",
+   "url": "https://movie.douban.com/subject/1788402/",
+   "writers": [
+    "户田山雅司"
+   ],
+   "year": 2006
+  },
   {
    "casts": [
     "中井贵一",
@@ -9671,194 +9867,6 @@
    "url": "https://movie.douban.com/subject/5377120/",
    "writers": [
     "大河内一楼"
-   ],
-   "year": 2012
-  },
-  {
-   "casts": [
-    "小野坂昌也",
-    "佐藤利奈",
-    "浪川大辅",
-    "玄田哲章",
-    "神谷浩史"
-   ],
-   "category": "anime",
-   "cover": "covers/4858779/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4858779/01.webp",
-   "date": "2014-10-04",
-   "directors": [
-    "水岛努"
-   ],
-   "douban_score": 8.9,
-   "genres": [
-    "动画",
-    "短片"
-   ],
-   "id": "4858779",
-   "missing": false,
-   "original_title": "よんでますよ、アザゼルさん。 セーヤ編",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 25,
-   "slug": "oad2-2010",
-   "status": "collect",
-   "tags": [
-    "Animation",
-    "JPN",
-    "OVA"
-   ],
-   "title": "恶魔阿萨谢尔在召唤你 OAD2 赛亚篇",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/4858779/",
-   "writers": [],
-   "year": 2010
-  },
-  {
-   "casts": [
-    "小野坂昌也",
-    "佐藤利奈",
-    "浪川大辅",
-    "玄田哲章"
-   ],
-   "category": "anime",
-   "cover": "covers/4287119/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/4287119/01.webp",
-   "date": "2014-10-04",
-   "directors": [
-    "水岛努"
-   ],
-   "douban_score": 9.0,
-   "genres": [
-    "动画",
-    "短片"
-   ],
-   "id": "4287119",
-   "missing": false,
-   "original_title": "よんでますよ、アザゼルさん。 泣き牛編",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 12,
-   "slug": "oad1-2010",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "JPN",
-    "Animation"
-   ],
-   "title": "恶魔阿萨谢尔在召唤你 OAD1 泣牛篇",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/4287119/",
-   "writers": [
-    "谷村大四郎"
-   ],
-   "year": 2010
-  },
-  {
-   "casts": [
-    "浪川大辅",
-    "佐藤利奈",
-    "白石凉子",
-    "小野坂昌也",
-    "神谷浩史",
-    "小林优",
-    "中井和哉",
-    "玄田哲章",
-    "三木真一郎"
-   ],
-   "category": "anime",
-   "cover": "covers/20378778/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/20378778/01.webp",
-   "date": "2014-10-04",
-   "directors": [
-    "水岛努",
-    "满仲劝",
-    "湖山祯崇",
-    "日色如夏",
-    "井端义秀",
-    "小林敦"
-   ],
-   "douban_score": 9.1,
-   "episodes": 13,
-   "genres": [
-    "喜剧",
-    "动画",
-    "奇幻"
-   ],
-   "id": "20378778",
-   "missing": false,
-   "original_title": "よんでますよ、アザゼルさん。Z",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 12,
-   "slug": "you-re-being-summoned-azazel-san-season-2",
-   "status": "collect",
-   "tags": [
-    "Movie",
-    "Animation",
-    "JPN"
-   ],
-   "title": "恶魔阿萨谢尔在召唤你 第二季 Z",
-   "type": "tv",
-   "url": "https://movie.douban.com/subject/20378778/",
-   "writers": [
-    "后藤绿",
-    "谷村大四郎"
-   ],
-   "year": 2013
-  },
-  {
-   "casts": [
-    "小野坂昌也 Masaya Onosaka",
-    "佐藤利奈 Rina Satou",
-    "浪川大辅 Daisuke Namikawa",
-    "玄田哲章 Tesshô Genda",
-    "子安武人 Takehito Koyasu",
-    "神谷浩史 Hiroshi Kamiya"
-   ],
-   "category": "anime",
-   "cover": "covers/10767534/01.webp",
-   "cover_url": "https://pub-b2aff5be2d184901860b85a97a002a8c.r2.dev/data/film-tv/covers/10767534/01.webp",
-   "date": "2014-10-04",
-   "directors": [
-    "水岛努"
-   ],
-   "douban_score": 8.9,
-   "genres": [
-    "剧情",
-    "喜剧",
-    "动画",
-    "短片"
-   ],
-   "id": "10767534",
-   "missing": false,
-   "original_title": "よんでますよ、アザゼルさん。 ルシファー編",
-   "pending": false,
-   "rating": 4,
-   "regions": [
-    "日本"
-   ],
-   "runtime": 25,
-   "slug": "oad3",
-   "status": "collect",
-   "tags": [
-    "Animation",
-    "OVA",
-    "JPN"
-   ],
-   "title": "恶魔阿萨谢尔在召唤你 OAD3 路西法篇",
-   "type": "movie",
-   "url": "https://movie.douban.com/subject/10767534/",
-   "writers": [
-    "久保保久（原著）"
    ],
    "year": 2012
   }

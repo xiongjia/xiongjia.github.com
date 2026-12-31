@@ -3873,6 +3873,33 @@ people:
   roles:
   - actor
   works: 18
+- avg_rating: 3.24
+  douban_id: '27575652'
+  douban_url: https://www.douban.com/personage/27575652/
+  first_year: 2017
+  last_year: 2026
+  name: Anya Taylor-Joy（安雅·泰勒-乔伊）
+  ratings:
+  - 4
+  - 3
+  - 3
+  - 3
+  - 4
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 3
+  - 2
+  - 5
+  - 3
+  - 3
+  - 3
+  - 4
+  roles:
+  - actor
+  works: 17
 - avg_rating: 3.47
   douban_id: '27260220'
   douban_url: https://www.douban.com/personage/27260220/
@@ -4728,32 +4755,6 @@ people:
   roles:
   - writer
   works: 17
-- avg_rating: 3.19
-  douban_id: '27575652'
-  douban_url: https://www.douban.com/personage/27575652/
-  first_year: 2017
-  last_year: 2026
-  name: Anya Taylor-Joy（安雅·泰勒-乔伊）
-  ratings:
-  - 3
-  - 3
-  - 3
-  - 4
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 3
-  - 2
-  - 5
-  - 3
-  - 3
-  - 3
-  - 4
-  roles:
-  - actor
-  works: 16
 - avg_rating: 3.06
   douban_id: '27246757'
   douban_url: https://www.douban.com/personage/27246757/
@@ -7991,6 +7992,29 @@ people:
   roles:
   - actor
   works: 14
+- avg_rating: 3.0
+  douban_id: '27259354'
+  douban_url: https://www.douban.com/personage/27259354/
+  first_year: 2010
+  last_year: 2026
+  name: Amanda Seyfried（阿曼达·塞弗里德）
+  ratings:
+  - 4
+  - 3
+  - 4
+  - 3
+  - 3
+  - 4
+  - 3
+  - 3
+  - 2
+  - 3
+  - 3
+  - 1
+  - 3
+  roles:
+  - actor
+  works: 13
 - avg_rating: 3.15
   douban_id: '27228290'
   douban_url: https://www.douban.com/personage/27228290/
@@ -8224,6 +8248,29 @@ people:
   - actor
   - writer
   works: 13
+- avg_rating: 3.85
+  douban_id: '27210258'
+  douban_url: https://www.douban.com/personage/27210258/
+  first_year: 2012
+  last_year: 2026
+  name: Josh Brolin（乔什·布洛林）
+  ratings:
+  - 4
+  - 3
+  - 3
+  - 4
+  - 4
+  - 4
+  - 5
+  - 4
+  - 4
+  - 5
+  - 4
+  - 3
+  - 3
+  roles:
+  - actor
+  works: 13
 - avg_rating: 3.54
   douban_id: '27481821'
   douban_url: https://www.douban.com/personage/27481821/
@@ -8313,6 +8360,29 @@ people:
   - 5
   - 2
   - 1
+  roles:
+  - actor
+  works: 13
+- avg_rating: 3.15
+  douban_id: '27294076'
+  douban_url: https://www.douban.com/personage/27294076/
+  first_year: 2015
+  last_year: 2026
+  name: Rebecca Ferguson（丽贝卡·弗格森）
+  ratings:
+  - 4
+  - 3
+  - 4
+  - 3
+  - 4
+  - 4
+  - 2
+  - 3
+  - 3
+  - 2
+  - 4
+  - 3
+  - 2
   roles:
   - actor
   works: 13
@@ -9476,28 +9546,6 @@ people:
   roles:
   - actor
   works: 12
-- avg_rating: 2.92
-  douban_id: '27259354'
-  douban_url: https://www.douban.com/personage/27259354/
-  first_year: 2010
-  last_year: 2026
-  name: Amanda Seyfried（阿曼达·塞弗里德）
-  ratings:
-  - 3
-  - 4
-  - 3
-  - 3
-  - 4
-  - 3
-  - 3
-  - 2
-  - 3
-  - 3
-  - 1
-  - 3
-  roles:
-  - actor
-  works: 12
 - avg_rating: 3.87
   douban_id: '27242199'
   douban_url: https://www.douban.com/personage/27242199/
@@ -9914,28 +9962,6 @@ people:
   roles:
   - actor
   works: 12
-- avg_rating: 3.83
-  douban_id: '27210258'
-  douban_url: https://www.douban.com/personage/27210258/
-  first_year: 2012
-  last_year: 2026
-  name: Josh Brolin（乔什·布洛林）
-  ratings:
-  - 3
-  - 3
-  - 4
-  - 4
-  - 4
-  - 5
-  - 4
-  - 4
-  - 5
-  - 4
-  - 3
-  - 3
-  roles:
-  - actor
-  works: 12
 - avg_rating: 3.42
   douban_id: '27242093'
   douban_url: https://www.douban.com/personage/27242093/
@@ -10090,25 +10116,25 @@ people:
   roles:
   - actor
   works: 12
-- avg_rating: 3.08
-  douban_id: '27294076'
-  douban_url: https://www.douban.com/personage/27294076/
-  first_year: 2015
+- avg_rating: 3.33
+  douban_id: '27241404'
+  douban_url: https://www.douban.com/personage/27241404/
+  first_year: 2009
   last_year: 2026
-  name: Rebecca Ferguson（丽贝卡·弗格森）
+  name: Robert Pattinson（罗伯特·帕丁森）
   ratings:
+  - 4
+  - 4
+  - 4
+  - 4
+  - 5
   - 3
-  - 4
-  - 3
-  - 4
-  - 4
+  - 2
   - 2
   - 3
   - 3
-  - 2
-  - 4
   - 3
-  - 2
+  - 3
   roles:
   - actor
   works: 12
@@ -12159,27 +12185,6 @@ people:
   - director
   - writer
   works: 11
-- avg_rating: 3.27
-  douban_id: '27241404'
-  douban_url: https://www.douban.com/personage/27241404/
-  first_year: 2009
-  last_year: 2026
-  name: Robert Pattinson（罗伯特·帕丁森）
-  ratings:
-  - 4
-  - 4
-  - 4
-  - 5
-  - 3
-  - 2
-  - 2
-  - 3
-  - 3
-  - 3
-  - 3
-  roles:
-  - actor
-  works: 11
 - avg_rating: 3.36
   douban_id: '27208378'
   douban_url: https://www.douban.com/personage/27208378/
@@ -13889,6 +13894,27 @@ people:
   roles:
   - actor
   works: 11
+- avg_rating: 3.36
+  douban_id: '27496283'
+  douban_url: https://www.douban.com/personage/27496283/
+  first_year: 2016
+  last_year: 2026
+  name: 赞达亚
+  ratings:
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 3
+  - 4
+  - 2
+  - 2
+  - 2
+  roles:
+  - actor
+  works: 11
 - avg_rating: 1.64
   douban_id: '27481134'
   douban_url: https://www.douban.com/personage/27481134/
@@ -14316,6 +14342,46 @@ people:
   - 4
   - 4
   - 2
+  roles:
+  - actor
+  works: 10
+- avg_rating: 3.4
+  douban_id: '27228341'
+  douban_url: https://www.douban.com/personage/27228341/
+  first_year: 2017
+  last_year: 2026
+  name: Jason Momoa（杰森·莫玛）
+  ratings:
+  - 4
+  - 3
+  - 3
+  - 3
+  - 3
+  - 4
+  - 5
+  - 3
+  - 4
+  - 2
+  roles:
+  - actor
+  works: 10
+- avg_rating: 3.2
+  douban_id: '27260182'
+  douban_url: https://www.douban.com/personage/27260182/
+  first_year: 2013
+  last_year: 2026
+  name: Javier Bardem（哈维尔·巴登）
+  ratings:
+  - 4
+  - 3
+  - 4
+  - 2
+  - 4
+  - 4
+  - 2
+  - 3
+  - 3
+  - 3
   roles:
   - actor
   works: 10
@@ -15568,6 +15634,26 @@ people:
   roles:
   - actor
   works: 10
+- avg_rating: 3.5
+  douban_id: '27550728'
+  douban_url: https://www.douban.com/personage/27550728/
+  first_year: 2013
+  last_year: 2026
+  name: 提莫西·查拉梅
+  ratings:
+  - 4
+  - 4
+  - 3
+  - 3
+  - 4
+  - 3
+  - 3
+  - 4
+  - 4
+  - 3
+  roles:
+  - actor
+  works: 10
 - avg_rating: 2.9
   douban_id: '27494770'
   douban_url: https://www.douban.com/personage/27494770/
@@ -16294,26 +16380,6 @@ people:
   roles:
   - actor
   works: 10
-- avg_rating: 3.3
-  douban_id: '27496283'
-  douban_url: https://www.douban.com/personage/27496283/
-  first_year: 2016
-  last_year: 2026
-  name: 赞达亚
-  ratings:
-  - 4
-  - 4
-  - 4
-  - 4
-  - 4
-  - 3
-  - 4
-  - 2
-  - 2
-  - 2
-  roles:
-  - actor
-  works: 10
 - avg_rating: 4.0
   douban_id: '27211849'
   douban_url: https://www.douban.com/personage/27211849/
@@ -16781,6 +16847,25 @@ people:
   roles:
   - actor
   works: 9
+- avg_rating: 3.78
+  douban_id: '27569183'
+  douban_url: https://www.douban.com/personage/27569183/
+  first_year: 2021
+  last_year: 2026
+  name: Florence Pugh（弗洛伦丝·皮尤）
+  ratings:
+  - 4
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
+  - 3
+  - 4
+  - 4
+  roles:
+  - actor
+  works: 9
 - avg_rating: 3.22
   douban_id: '27216234'
   douban_url: https://www.douban.com/personage/27216234/
@@ -16857,25 +16942,6 @@ people:
   roles:
   - actor
   works: 9
-- avg_rating: 3.33
-  douban_id: '27228341'
-  douban_url: https://www.douban.com/personage/27228341/
-  first_year: 2017
-  last_year: 2026
-  name: Jason Momoa（杰森·莫玛）
-  ratings:
-  - 3
-  - 3
-  - 3
-  - 3
-  - 4
-  - 5
-  - 3
-  - 4
-  - 2
-  roles:
-  - actor
-  works: 9
 - avg_rating: 2.56
   douban_id: '27255247'
   douban_url: https://www.douban.com/personage/27255247/
@@ -16892,25 +16958,6 @@ people:
   - 3
   - 2
   - 2
-  roles:
-  - actor
-  works: 9
-- avg_rating: 3.11
-  douban_id: '27260182'
-  douban_url: https://www.douban.com/personage/27260182/
-  first_year: 2013
-  last_year: 2025
-  name: Javier Bardem（哈维尔·巴登）
-  ratings:
-  - 3
-  - 4
-  - 2
-  - 4
-  - 4
-  - 2
-  - 3
-  - 3
-  - 3
   roles:
   - actor
   works: 9
@@ -18367,25 +18414,6 @@ people:
   - 5
   - 5
   - 5
-  roles:
-  - actor
-  works: 9
-- avg_rating: 3.44
-  douban_id: '27550728'
-  douban_url: https://www.douban.com/personage/27550728/
-  first_year: 2013
-  last_year: 2024
-  name: 提莫西·查拉梅
-  ratings:
-  - 4
-  - 3
-  - 3
-  - 4
-  - 3
-  - 3
-  - 4
-  - 4
-  - 3
   roles:
   - actor
   works: 9
@@ -19914,24 +19942,6 @@ people:
   - 3
   - 3
   - 3
-  roles:
-  - actor
-  works: 8
-- avg_rating: 3.75
-  douban_id: '27569183'
-  douban_url: https://www.douban.com/personage/27569183/
-  first_year: 2021
-  last_year: 2026
-  name: Florence Pugh（弗洛伦丝·皮尤）
-  ratings:
-  - 4
-  - 4
-  - 3
-  - 4
-  - 4
-  - 3
-  - 4
-  - 4
   roles:
   - actor
   works: 8
@@ -21496,6 +21506,24 @@ people:
   - 1
   - 1
   - 3
+  roles:
+  - actor
+  works: 8
+- avg_rating: 3.5
+  douban_id: '27216701'
+  douban_url: https://www.douban.com/personage/27216701/
+  first_year: 2014
+  last_year: 2026
+  name: 孔刘
+  ratings:
+  - 3
+  - 3
+  - 3
+  - 5
+  - 3
+  - 3
+  - 3
+  - 5
   roles:
   - actor
   works: 8
@@ -25398,6 +25426,23 @@ people:
   roles:
   - actor
   works: 7
+- avg_rating: 3.57
+  douban_id: '27579062'
+  douban_url: https://www.douban.com/personage/27579062/
+  first_year: 2020
+  last_year: 2026
+  name: 具教焕
+  ratings:
+  - 5
+  - 3
+  - 3
+  - 3
+  - 5
+  - 3
+  - 3
+  roles:
+  - actor
+  works: 7
 - avg_rating: 2.86
   douban_id: '27552650'
   douban_url: https://www.douban.com/personage/27552650/
@@ -25946,23 +25991,6 @@ people:
   roles:
   - actor
   works: 7
-- avg_rating: 3.57
-  douban_id: '27216701'
-  douban_url: https://www.douban.com/personage/27216701/
-  first_year: 2014
-  last_year: 2025
-  name: 孔刘
-  ratings:
-  - 3
-  - 3
-  - 5
-  - 3
-  - 3
-  - 3
-  - 5
-  roles:
-  - actor
-  works: 7
 - avg_rating: 3.0
   douban_id: '27251890'
   douban_url: https://www.douban.com/personage/27251890/
@@ -25994,6 +26022,23 @@ people:
   - 3
   - 4
   - 3
+  roles:
+  - actor
+  works: 7
+- avg_rating: 3.14
+  douban_id: '27403492'
+  douban_url: https://www.douban.com/personage/27403492/
+  first_year: 2013
+  last_year: 2026
+  name: 宋慧乔
+  ratings:
+  - 3
+  - 4
+  - 4
+  - 2
+  - 3
+  - 2
+  - 4
   roles:
   - actor
   works: 7
@@ -29402,6 +29447,26 @@ people:
   roles:
   - actor
   works: 6
+- avg_rating: 4.11
+  douban_id: '27234071'
+  douban_url: https://www.douban.com/personage/27234071/
+  first_year: 2015
+  last_year: 2026
+  name: Denis Villeneuve（丹尼斯·维伦纽瓦）
+  ratings:
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 4
+  - 5
+  - 4
+  - 4
+  roles:
+  - director
+  - writer
+  works: 6
 - avg_rating: 3.0
   douban_id: '27233603'
   douban_url: https://www.douban.com/personage/27233603/
@@ -31176,22 +31241,6 @@ people:
   roles:
   - director
   works: 6
-- avg_rating: 3.33
-  douban_id: '27579062'
-  douban_url: https://www.douban.com/personage/27579062/
-  first_year: 2020
-  last_year: 2026
-  name: 具教焕
-  ratings:
-  - 3
-  - 3
-  - 3
-  - 5
-  - 3
-  - 3
-  roles:
-  - actor
-  works: 6
 - avg_rating: 4.0
   douban_id: '27493601'
   douban_url: https://www.douban.com/personage/27493601/
@@ -32008,22 +32057,6 @@ people:
   - 4
   - 4
   - 5
-  roles:
-  - actor
-  works: 6
-- avg_rating: 3.17
-  douban_id: '27403492'
-  douban_url: https://www.douban.com/personage/27403492/
-  first_year: 2013
-  last_year: 2023
-  name: 宋慧乔
-  ratings:
-  - 4
-  - 4
-  - 2
-  - 3
-  - 2
-  - 4
   roles:
   - actor
   works: 6
@@ -35711,24 +35744,6 @@ people:
   - 4
   - 4
   - 4
-  - 4
-  - 4
-  roles:
-  - director
-  - writer
-  works: 5
-- avg_rating: 4.14
-  douban_id: '27234071'
-  douban_url: https://www.douban.com/personage/27234071/
-  first_year: 2015
-  last_year: 2024
-  name: Denis Villeneuve（丹尼斯·维伦纽瓦）
-  ratings:
-  - 4
-  - 4
-  - 4
-  - 4
-  - 5
   - 4
   - 4
   roles:
