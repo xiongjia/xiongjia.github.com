@@ -7,7 +7,7 @@
 
 - **Dev & Build** — `server` / `server-prod` / `server-bucket` / `build` / `build-drafts` / `build-selfhost`
 - **Quality** — `fmt` / `lint-py` / `test`
-- **Content** — `create-post` / `create-moment` / `enu add` / `enu export`
+- **Content** — `create-post` / `create-moment` / `sync-mastodon` / `enu add` / `enu export`
 - **Health** — `update-weight` / `add-weight-week` / `update-health-summary` / `sync-running` / `sync-running-splits`
 - **Film & TV** — `film-tv-login` / `sync-film-tv` / `film-tv-check`
 - **Reading** — `reading-assist list` / `reading-assist run [slug]` / `--dry-run`
@@ -47,6 +47,7 @@ Details:
 | -------------------------- | ------------------------------------------- |
 | `poe create-post "Title"`  | New blog post (draft by default)            |
 | `poe create-moment "Text"` | New Moment micro-post                       |
+| `poe sync-mastodon`        | Sync Mastodon posts into moments (dry-run)  |
 | `poe enu add "scrap"`      | English Scraps: append a scrap to the inbox |
 | `poe enu export`           | English Scraps: export new cards → `.apkg`  |
 
@@ -61,7 +62,26 @@ Details:
   `--time` backdate; `--time-from-exif` = photo EXIF capture time as the moment
   date (requires `--image`, exclusive with `--time`); `--no-upload` converts +
   local stage only; `--meta name=.. rating=..` structured metadata (schema from
-  `extra.moment.meta_fields`).
+  `extra.moment.meta_fields`); `--source URL` writes a top-level `source:`
+  field (omitted by default); `--filename-prefix PREFIX` prepends a fixed
+  filename prefix (e.g. `mastodon-`); an existing target file is never
+  overwritten (error by default, `--suffix` picks the next `-2`/`-3` name).
+- `sync-mastodon`: sync `https://o3o.ca/@xiongjia` posts into `docs/moments`
+  (manual trigger; dry-run by default, `--confirm` writes). Only public,
+  self-authored top-level statuses (reblogs/replies/NeoDB link posts skipped;
+  overrides can exempt). `--since` sets/persists the start time in the tracked
+  `docs/moments/mastodon-sync.yml` (second precision; committed next to the
+  moment data so another machine / fresh clone reuses the start time, skip
+  list and overrides; media download tmp lives in the git-ignored
+  `.cache/mastodon-sync/tmp/`); `--limit N`; `--only <status id>`;
+  `--skip-id <id>`; `--skip-media`; `--include-replies`; `--no-upload`;
+  `--dir DIR`; `--cache-dir DIR`; `--with-source-link`; `--proxy URL` /
+  `--no-proxy` (proxy from `.env` `MASTODON_PROXY`, else `$https_proxy`, else
+  `http://127.0.0.1:1095`). Synced moments are always `draft: true` (remove the
+  line after review), named `mastodon-DD-HHMM.md` (collision → `-2`), and carry
+  `source: <post URL>` — that field is the idempotency key, so the same post
+  is never synced twice. `--fixture <status.json>` runs offline against saved
+  API data (test data: `tests/fixtures/mastodon/status_114085502080393845.json`).
 - `enu add`: auto date; `--date` backdate.
 - `enu export`: `--format csv` fallback (UTF-8 BOM, one file per type);
   `--type` / `--tag` filter; `--all`; `--dry-run`; rewrites `new → learning` on
@@ -500,23 +520,24 @@ keep their own copies).
 
 What it configures:
 
-| Variable                                                                                                     | Purpose                                                                                  |
-| ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| `R2_ACCOUNT_ID` / `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY`                                                | R2 API credentials for `poe rclone-config-init` (token scope: see `bucket-upload` notes) |
-| `BUCKET_SYNC_REMOTE` / `BUCKET_SYNC_BUCKET` / `BUCKET_SYNC_PREFIX` / `BUCKET_SYNC_REMOTE_PREFIX`             | rclone / bucket-sync overrides (priority: CLI arg > env > mkdocs.yml)                    |
-| `BUCKET_UPLOAD_RULE` / `BUCKET_UPLOAD_FALLBACK_NAME` / `BUCKET_UPLOAD_TMP_DIR` / `BUCKET_UPLOAD_MAX_SIZE_MB` | `bucket-upload` rename rule / fallback name / staging dir / size limit overrides         |
-| `RCLONE_HTTP_PROXY`                                                                                          | rclone proxy (fallback after direct fails; e.g. `http://127.0.0.1:1095`)                 |
-| `MKDOCS_BUCKET_ENABLED` / `MKDOCS_BUCKET_BASE_URL`                                                           | Force bucket prefix rewrite / override `base_url` for testing                            |
-| `SITE_NAME` / `SITE_URL` / `GIT_HASH`                                                                        | Site title / canonical URL / commit hash overrides                                       |
-| `CF_ANALYTICS_TOKEN` / `MERMAID_CDN_URL`                                                                     | Analytics beacon token (empty disables) / mermaid JS CDN fallback                        |
-| `BOT_GH_TOKEN` / `BOT_WORKTREE_DIR`                                                                          | Bot PAT / bot worktree base dir                                                          |
-| `BOT_BASE_BRANCH`                                                                                            | Bot fork base branch (default: `master`)                                                 |
-| `BOT_SKIP_TESTS`                                                                                             | Skip the python unit-test step in the bot's local CI gate                                |
-| `BOT_HTTP_PROXY`                                                                                             | Bot proxy for mermaid download; fallback route for git fetch/push + GitHub API calls     |
-| `BOT_HTTP_DIRECT`                                                                                            | `0` = skip the direct route for git fetch/push + GitHub API calls (proxy only)           |
-| `BOT_HTTP_TIMEOUT`                                                                                           | Per-attempt response timeout (s) for GitHub API calls (default: 30)                      |
-| `READING_PROXY`                                                                                              | Reading-assist URL fetch proxy (per machine)                                             |
-| `READING_CACHE_DIR`                                                                                          | Reading-assist extraction/pre-fetch local cache (default: system temp)                   |
+| Variable                                                                                                     | Purpose                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| `R2_ACCOUNT_ID` / `R2_ACCESS_KEY_ID` / `R2_SECRET_ACCESS_KEY`                                                | R2 API credentials for `poe rclone-config-init` (token scope: see `bucket-upload` notes)                           |
+| `BUCKET_SYNC_REMOTE` / `BUCKET_SYNC_BUCKET` / `BUCKET_SYNC_PREFIX` / `BUCKET_SYNC_REMOTE_PREFIX`             | rclone / bucket-sync overrides (priority: CLI arg > env > mkdocs.yml)                                              |
+| `BUCKET_UPLOAD_RULE` / `BUCKET_UPLOAD_FALLBACK_NAME` / `BUCKET_UPLOAD_TMP_DIR` / `BUCKET_UPLOAD_MAX_SIZE_MB` | `bucket-upload` rename rule / fallback name / staging dir / size limit overrides                                   |
+| `RCLONE_HTTP_PROXY`                                                                                          | rclone proxy (fallback after direct fails; e.g. `http://127.0.0.1:1095`)                                           |
+| `MKDOCS_BUCKET_ENABLED` / `MKDOCS_BUCKET_BASE_URL`                                                           | Force bucket prefix rewrite / override `base_url` for testing                                                      |
+| `SITE_NAME` / `SITE_URL` / `GIT_HASH`                                                                        | Site title / canonical URL / commit hash overrides                                                                 |
+| `CF_ANALYTICS_TOKEN` / `MERMAID_CDN_URL`                                                                     | Analytics beacon token (empty disables) / mermaid JS CDN fallback                                                  |
+| `BOT_GH_TOKEN` / `BOT_WORKTREE_DIR`                                                                          | Bot PAT / bot worktree base dir                                                                                    |
+| `BOT_BASE_BRANCH`                                                                                            | Bot fork base branch (default: `master`)                                                                           |
+| `BOT_SKIP_TESTS`                                                                                             | Skip the python unit-test step in the bot's local CI gate                                                          |
+| `BOT_HTTP_PROXY`                                                                                             | Bot proxy for mermaid download; fallback route for git fetch/push + GitHub API calls                               |
+| `BOT_HTTP_DIRECT`                                                                                            | `0` = skip the direct route for git fetch/push + GitHub API calls (proxy only)                                     |
+| `BOT_HTTP_TIMEOUT`                                                                                           | Per-attempt response timeout (s) for GitHub API calls (default: 30)                                                |
+| `READING_PROXY`                                                                                              | Reading-assist URL fetch proxy (per machine)                                                                       |
+| `READING_CACHE_DIR`                                                                                          | Reading-assist extraction/pre-fetch local cache (default: system temp)                                             |
+| `MASTODON_PROXY`                                                                                             | Mastodon sync proxy for o3o.ca API + cdn.o3o.ca media (falls back to `$https_proxy`, then `http://127.0.0.1:1095`) |
 
 Full env table (with defaults): [architecture.md](./architecture.md) →
 Environment Variables; full R2/bucket setup: [bucket-design.md](./bucket-design.md).
@@ -569,6 +590,14 @@ uv run poe create-moment "Lunch" --tags food --meta name="Old Shanghai Noodle Ho
 # All together
 uv run poe create-moment "Trip" --image photo.jpg --tags travel,shanghai \
     --place "West Bund" --lng 121.47 --lat 31.16 --meta name="Museum" --meta rating=5
+
+# Mastodon sync — o3o.ca/@xiongjia → docs/moments/mastodon-DD-HHMM.md (draft)
+uv run poe sync-mastodon --since "2027-01-01 00:00:00"   # set + save start time
+uv run poe sync-mastodon                                  # dry-run (default)
+uv run poe sync-mastodon --confirm                        # write moments (always draft)
+# offline test run against saved API data (no network / no upload / no docs)
+uv run poe sync-mastodon --fixture tests/fixtures/mastodon/status_114085502080393845.json \
+    --dir /tmp/moments-test --no-upload --confirm
 
 # English Scraps — jot down English learning scraps
 uv run poe enu add "cumbersome"

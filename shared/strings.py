@@ -2,7 +2,9 @@
 
 import re
 
-_RE_FILENAME_DATE = re.compile(r"^(\d{2})-(\d{4})(?:-(\S+))?$")  # 30-1430 or 30-1430-home-lab
+_RE_FILENAME_DATE = re.compile(
+    r"^(?:[a-z][a-z0-9]*-)?(\d{2})-(\d{4})(?:-(\S+))?$"
+)  # 30-1430, 30-1430-home-lab, mastodon-30-1430
 
 
 def slugify_title(text: str, *, fallback: str = "post") -> str:
@@ -22,7 +24,9 @@ def slug_from_filename(stem: str) -> str:
     """Extract the slug part from a moment filename stem.
 
     ``"30-1430-home-lab"`` → ``"home-lab"``, ``"30-1430"`` → ``"1430"``.
-    Returns the stem unchanged when it does not match the date pattern.
+    An optional lowercase prefix is ignored (synced moments use
+    ``mastodon-DD-HHMM``). Returns the stem unchanged when it does not match
+    the date pattern.
     """
     m = _RE_FILENAME_DATE.match(stem)
     if m and m.group(3):

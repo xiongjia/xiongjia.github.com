@@ -54,16 +54,17 @@ Wrote a TUI tool in Rust today — works nicely.
 ![Screenshot](./screenshot.webp)
 ````
 
-| Field       | Required | Format                                                                                   |
-| ----------- | -------- | ---------------------------------------------------------------------------------------- |
-| `date`      | ✅       | `YYYY-MM-DD HH:MM`, `YYYY-MM-DD`, ISO 8601                                               |
-| `tags`      | ❌       | YAML list (displayed as `#tag` links)                                                    |
-| `draft`     | ❌       | `true` — hidden in production builds                                                     |
-| `place`     | ❌       | Location display text (geo, see Geo/Map)                                                 |
-| `lng`/`lat` | ❌       | WGS-84 coordinates, must be a pair (geo)                                                 |
-| `crs`       | ❌       | `wgs84` (default) or `gcj02` (auto-converted, geo)                                       |
-| `region`    | ❌       | Basemap region; auto-probed by bbox (geo)                                                |
-| `meta`      | ❌       | Freeform metadata dict rendered via `extra.moment.meta_fields` (see Structured Metadata) |
+| Field       | Required | Format                                                                                                                                       |
+| ----------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `date`      | ✅       | `YYYY-MM-DD HH:MM`, `YYYY-MM-DD`, ISO 8601                                                                                                   |
+| `tags`      | ❌       | YAML list (displayed as `#tag` links)                                                                                                        |
+| `draft`     | ❌       | `true` — hidden in production builds                                                                                                         |
+| `place`     | ❌       | Location display text (geo, see Geo/Map)                                                                                                     |
+| `lng`/`lat` | ❌       | WGS-84 coordinates, must be a pair (geo)                                                                                                     |
+| `crs`       | ❌       | `wgs84` (default) or `gcj02` (auto-converted, geo)                                                                                           |
+| `region`    | ❌       | Basemap region; auto-probed by bbox (geo)                                                                                                    |
+| `meta`      | ❌       | Freeform metadata dict rendered via `extra.moment.meta_fields` (see Structured Metadata)                                                     |
+| `source`    | ❌       | Original post URL for synced moments (e.g. a Mastodon status); ignored by the plugin, used as the sync idempotency key (`poe sync-mastodon`) |
 
 Example with metadata:
 
@@ -91,7 +92,16 @@ docs/moments/YYYY-MM/DD-HHMM.md                  # standard
 docs/moments/YYYY-MM/DD-HHMM-slug.md             # with optional slug
 docs/moments/YYYY-MM/DD-HHMM-SS.md               # precise to seconds
 docs/moments/YYYY-MM/DD.md                        # pure date (one per day)
+docs/moments/YYYY-MM/mastodon-DD-HHMM.md         # synced from Mastodon (fixed prefix)
 ```
+
+Synced moments from `poe sync-mastodon` use the `mastodon-` filename prefix
+(so they never collide with hand-written `DD-HHMM.md` names) and carry a
+top-level `source:` field with the original post URL; the prefix is ignored
+by `slug_from_filename`. Same-minute collisions get a `-2` suffix via
+`create-moment --suffix`. The sync settings live in
+`docs/moments/mastodon-sync.yml` (excluded from the published site via
+`exclude_docs`; media download tmp goes to `.cache/mastodon-sync/tmp/`).
 
 Year and month come from the directory name; filename only contains
 `DD-HHMM`. This avoids repeating the year/month in the filename while

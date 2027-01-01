@@ -39,6 +39,33 @@ uv run poe enu add "cumbersome"    # English Scraps capture
 uv run poe reading-assist list    # list Reading Items (cache [slug] → read [slug], or run [slug] for both)
 ```
 
+### Daily: sync Mastodon posts → moments
+
+Pulls `https://o3o.ca/@xiongjia` posts into `docs/moments/mastodon-DD-HHMM.md`
+(manual trigger; public posts only; reblogs/replies/NeoDB links skipped):
+
+```bash
+uv run poe sync-mastodon            # dry-run: list what would be created
+uv run poe sync-mastodon --confirm  # create moment files (always draft: true)
+```
+
+- Synced moments land as **draft** — review them (`uv run poe server`), then
+  delete the `draft: true` line to publish before committing.
+- Re-running never duplicates or overwrites: the frontmatter
+  `source: <post URL>` field is the idempotency key. Already-synced posts are
+  skipped even after renaming the file or switching machines.
+- First run / change the start time (stored in `docs/moments/mastodon-sync.yml`,
+  second precision): `uv run poe sync-mastodon --since "2027-01-01 00:00:00"`.
+- Other useful flags: `--limit N`, `--only <status id>` (single retry, bypasses
+  `--since`), `--skip-id <id>` (persistently ignore a post), `--skip-media`,
+  `--no-upload` (stage media locally only), `--fixture <status.json>` (offline
+  test run against saved API data).
+- GPS/place is not available from the API — add `place`/`lng`/`lat` manually
+  to the moment, or pre-set them per status id in
+  `docs/moments/mastodon-sync.yml` → `overrides`. Proxy comes from
+  `MASTODON_PROXY` in `.env` (fallback `$https_proxy` → local
+  `http://127.0.0.1:1095`).
+
 ## CI / Deployment
 
 `.github/workflows/ci.yml` — `lint` job (pytest, ruff, mdformat, MkDocs

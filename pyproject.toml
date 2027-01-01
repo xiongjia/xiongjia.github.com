@@ -97,6 +97,7 @@ rclone-config-init = { cmd = "python scripts/rclone_config.py", help = "Non-inte
 bot = { cmd = "python scripts/git_bot.py", help = "Local bot: run tasks in an isolated worktree and publish as a PR (e.g. poe bot \"weight 82\" / --plan morning / list / submit / abort / cleanup)" }
 md2wechat = { cmd = "python scripts/md2wechat.py", help = "Convert a blog post Markdown to WeChat-compatible HTML: uv run poe md2wechat [path]" }
 create-moment = { cmd = "python scripts/create_moment.py", help = "Create a new Moment: --image auto-WebP+bucket, --video transcodes to MP4+poster and embeds Plyr, --tags, --place/--lng/--lat (EXIF GPS auto), --draft, --time" }
+sync-mastodon = { cmd = "python scripts/sync_mastodon.py", help = "Sync Mastodon posts (o3o.ca/@xiongjia) into docs/moments (dry-run by default; --confirm writes; --since sets start time; --fixture runs offline test data)" }
 enu = { cmd = "python scripts/enu.py", help = "English Scraps: add a scrap (poe enu add 'cumbersome') or export Anki cards (poe enu export)" }
 reading-assist = { cmd = "uv run --with pymupdf --with pypdf python scripts/reading_assist.py", help = "Reading Assistant: list / cache (fetch+extract) / read (AI analysis) / run (cache+read) — [slug] | --dry-run" }
 collect-add = { cmd = "python scripts/collect.py add", help = "Collect a resource → inbox (needs AI arch): poe collect-add 'content'" }

@@ -1,0 +1,80 @@
+{
+  "id": "114085502080393845",
+  "created_at": "2025-03-01T05:23:31.341Z",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "public",
+  "language": "en",
+  "uri": "https://o3o.ca/users/xiongjia/statuses/114085502080393845",
+  "url": "https://o3o.ca/@xiongjia/114085502080393845",
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "quotes_count": 0,
+  "edited_at": null,
+  "content": "<p>Skype is retiring in May 2025<br />​<br />​MSN -&gt; Skype 好多人再也找不回来了</p>",
+  "reblog": null,
+  "application": {
+    "name": "Web",
+    "website": null
+  },
+  "account": {
+    "id": "107416587690810323",
+    "username": "xiongjia",
+    "acct": "xiongjia",
+    "display_name": "",
+    "locked": false,
+    "bot": false,
+    "discoverable": null,
+    "indexable": false,
+    "group": false,
+    "created_at": "2021-12-09T00:00:00.000Z",
+    "note": "",
+    "url": "https://o3o.ca/@xiongjia",
+    "uri": "https://o3o.ca/users/xiongjia",
+    "avatar": "https://cdn.o3o.ca/accounts/avatars/107/416/587/690/810/323/original/b8c9e46e51b115b0.jpg",
+    "avatar_static": "https://cdn.o3o.ca/accounts/avatars/107/416/587/690/810/323/original/b8c9e46e51b115b0.jpg",
+    "avatar_description": "",
+    "header": "https://cdn.o3o.ca/accounts/headers/107/416/587/690/810/323/original/142316c456afc400.png",
+    "header_static": "https://cdn.o3o.ca/accounts/headers/107/416/587/690/810/323/original/142316c456afc400.png",
+    "header_description": "",
+    "followers_count": 1,
+    "following_count": 25,
+    "statuses_count": 173,
+    "last_status_at": "2026-02-23",
+    "hide_collections": null,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": true,
+    "feature_approval": {
+      "automatic": [],
+      "manual": [],
+      "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+      {
+        "name": "NEODB",
+        "value": "<a href=\"https://neodb.social/users/xiongjia@o3o.ca/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">neodb.social/users/xiongjia@o3</span><span class=\"invisible\">o.ca/</span></a>",
+        "verified_at": "2023-11-17T15:57:38.279+00:00"
+      }
+    ]
+  },
+  "media_attachments": [],
+  "mentions": [],
+  "tags": [],
+  "emojis": [],
+  "tagged_collections": [],
+  "quote": null,
+  "card": null,
+  "poll": null,
+  "quote_approval": {
+    "automatic": [],
+    "manual": [],
+    "current_user": "denied"
+  }
+}

@@ -321,6 +321,7 @@ extra:
 exclude_docs: |
   **/_*.md
   notes/film-tv/data/
+  moments/mastodon-sync.yml
 
 # extra CSS
 extra_css:

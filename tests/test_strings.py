@@ -26,3 +26,9 @@ def test_slug_from_filename():
     assert slug_from_filename("30-1430") == "1430"
     assert slug_from_filename("30") == "30"  # no match → unchanged
     assert slug_from_filename("not-a-date") == "not-a-date"
+
+
+def test_slug_from_filename_with_prefix():
+    """Synced moments use an optional lowercase prefix (mastodon-DD-HHMM)."""
+    assert slug_from_filename("mastodon-01-1323") == "1323"
+    assert slug_from_filename("mastodon-01-1323-lunch") == "lunch"

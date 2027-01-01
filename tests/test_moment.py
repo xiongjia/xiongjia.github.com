@@ -2403,12 +2403,12 @@ def _moment_bucket_run(monkeypatch):
 
 
 def _run_create_moment(monkeypatch, argv, tmp_path):
-    """Run create_moment.main() from a clean tmp dir with the given CLI args."""
+    """Run create_moment.main() from a clean tmp dir; returns its exit code."""
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr("sys.argv", ["create_moment", *argv])
     from scripts import create_moment
 
-    create_moment.main()
+    return create_moment.main()
 
 
 def test_create_moment_tags_dedup(tmp_path, monkeypatch, capsys):
@@ -3365,3 +3365,64 @@ def test_create_moment_cli_exit_code_on_all_images_failed(tmp_path):
     )
     assert proc.returncode == 1
     assert "all images failed" in proc.stderr
+
+
+# ---------------------------------------------------------------------------
+# create_moment.py --source / --filename-prefix / exists protection
+# ---------------------------------------------------------------------------
+
+
+def test_create_moment_source_optional(tmp_path, monkeypatch, capsys):
+    """--source writes a top-level source field; omitted → no source key."""
+    from shared.frontmatter import parse_frontmatter
+
+    rc = _run_create_moment(
+        monkeypatch,
+        [
+            "hello",
+            "--time",
+            "2025-03-01 13:23",
+            "--source",
+            "https://o3o.ca/@xiongjia/114085502080393845",
+            "--filename-prefix",
+            "mastodon-",
+            "--draft",
+        ],
+        tmp_path,
+    )
+    assert rc == 0
+    capsys.readouterr()
+    created = tmp_path / "docs/moments/2025-03/mastodon-01-1323.md"
+    assert created.is_file()
+    text = created.read_text(encoding="utf-8")
+    fm, body = parse_frontmatter(text)
+    assert fm["source"] == "https://o3o.ca/@xiongjia/114085502080393845"
+    assert fm["draft"] is True
+    assert body == "hello"
+
+    # default: no --source → no `source:` field
+    rc = _run_create_moment(monkeypatch, ["plain", "--time", "2025-03-02 10:00"], tmp_path)
+    assert rc == 0
+    capsys.readouterr()
+    other = tmp_path / "docs/moments/2025-03/02-1000.md"
+    fm2, _ = parse_frontmatter(other.read_text(encoding="utf-8"))
+    assert "source" not in fm2
+
+
+def test_create_moment_existing_target_protected(tmp_path, monkeypatch, capsys):
+    """Existing target: error out by default, --suffix picks the next name."""
+    argv = ["hello", "--time", "2025-03-01 13:23", "--filename-prefix", "mastodon-"]
+    assert _run_create_moment(monkeypatch, argv, tmp_path) == 0
+    first = tmp_path / "docs/moments/2025-03/mastodon-01-1323.md"
+    first.write_text("original content", encoding="utf-8")
+    capsys.readouterr()
+
+    rc = _run_create_moment(monkeypatch, argv, tmp_path)
+    assert rc == 1
+    assert "already exists" in capsys.readouterr().err
+    assert first.read_text(encoding="utf-8") == "original content"
+
+    rc = _run_create_moment(monkeypatch, [*argv, "--suffix"], tmp_path)
+    assert rc == 0
+    assert first.read_text(encoding="utf-8") == "original content"
+    assert (tmp_path / "docs/moments/2025-03/mastodon-01-1323-2.md").is_file()
