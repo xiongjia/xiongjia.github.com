@@ -1,0 +1,7 @@
+/target/
+# Generated wasm bindings, the copied icon set and the web bundle.
+/web/public/wasm/
+/web/public/static/
+/web/node_modules/
+/web/dist/
+.DS_Store

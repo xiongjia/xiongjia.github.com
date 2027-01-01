@@ -1,0 +1,18 @@
+[package]
+name = "gpui-lab-native"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "gpui-lab"
+path = "src/main.rs"
+
+# The native entry point: default gpui-kit features (official `gpui-pre`
+# engine) plus the OS-specific pieces the shared `app` crate must not know
+# about.
+[dependencies]
+gpui-kit.workspace = true
+gpui-lab-app = { path = "../app" }
+sysinfo = "0.40"

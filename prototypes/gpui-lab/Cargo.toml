@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["app", "native", "wasm"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+# One lockfile for the whole prototype, so the wasm chapter always builds
+# against the same gpui-kit that the native window runs on.
+[workspace.dependencies]
+gpui-kit = "=1.2.0"
