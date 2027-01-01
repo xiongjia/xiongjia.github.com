@@ -17,6 +17,8 @@ Usage:
     uv run python scripts/create_moment.py "Content text" --image photo.jpg --time-from-exif
     uv run python scripts/create_moment.py "Content text" --video clip.mov --draft
     uv run python scripts/create_moment.py "Content text" --meta name="La Mian" --meta rating=4
+    uv run python scripts/create_moment.py "Synced text" --source https://example.com/@me/123 \
+        --filename-prefix mastodon- --suffix --draft
 
 Images (``--image``, repeatable): each source is converted to WebP
 (PNG/JPG/JPEG at ``extra.optimize_images.quality``, optionally downscaled to
@@ -641,6 +643,28 @@ def main():
     )
     parser.add_argument("--region", help="Map region (e.g. shanghai); auto-probed when omitted")
     parser.add_argument(
+        "--source",
+        help=(
+            "original post URL stored as a top-level `source:` frontmatter field "
+            "(e.g. a synced Mastodon status); omitted → no `source:` field"
+        ),
+    )
+    parser.add_argument(
+        "--filename-prefix",
+        help=(
+            "prefix prepended to the moment filename, e.g. `mastodon-` → "
+            "mastodon-DD-HHMM.md (letters/digits/_/- only)"
+        ),
+    )
+    parser.add_argument(
+        "--suffix",
+        action="store_true",
+        help=(
+            "when the target file already exists, append -2/-3/... instead of "
+            "failing (default: error out, never overwrite)"
+        ),
+    )
+    parser.add_argument(
         "--meta",
         action="append",
         metavar="KEY=VALUE",
@@ -658,6 +682,10 @@ def main():
         # ``/`` or ``..`` would escape the month dir (path traversal) or
         # crash on a missing parent dir; restrict the charset
         parser.error(f"--slug must be letters/digits/_/- only, got {args.slug!r}")
+    if args.filename_prefix and not re.fullmatch(r"[A-Za-z0-9_-]+", args.filename_prefix):
+        parser.error(
+            f"--filename-prefix must be letters/digits/_/- only, got {args.filename_prefix!r}"
+        )
 
     exif_cache: dict[str, tuple[str, str]] = {}
     if args.time_from_exif:
@@ -670,12 +698,26 @@ def main():
         dt = parse_datetime_arg(args.time)
     month_dir = dt.strftime("%Y-%m")
     time_slug = dt.strftime("%d-%H%M")
-    filename = f"{time_slug}{'-' + args.slug if args.slug else ''}.md"
+    prefix = args.filename_prefix or ""
+    filename = f"{prefix}{time_slug}{'-' + args.slug if args.slug else ''}.md"
 
     full_dir = os.path.join(args.dir, month_dir)
     os.makedirs(full_dir, exist_ok=True)
 
     filepath = os.path.join(full_dir, filename)
+    if os.path.exists(filepath):
+        if not args.suffix:
+            print(
+                f"create-moment: ERROR target already exists: {filepath} "
+                "(pass --suffix to pick the next free name)",
+                file=sys.stderr,
+            )
+            return 1
+        base = filename[: -len(".md")]
+        n = 2
+        while os.path.exists(os.path.join(full_dir, f"{base}-{n}.md")):
+            n += 1
+        filepath = os.path.join(full_dir, f"{base}-{n}.md")
 
     # --- images: WebP + bucket + GPS from EXIF -----------------------------
     image_links: list[str] = []
@@ -798,8 +840,10 @@ def main():
     lines = [
         "---",
         f"date: {dt.strftime('%Y-%m-%d %H:%M')}",
-        "tags:",
     ]
+    if args.source:
+        lines.append(f"source: {_yaml_scalar(args.source.strip())}")
+    lines.append("tags:")
     for t in tags:
         lines.append(f"  - {_yaml_scalar(t)}")
     if args.draft:
