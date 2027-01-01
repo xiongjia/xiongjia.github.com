@@ -100,6 +100,18 @@ Python `.venv/`, Node `node_modules/`).
   DOM, including real Recharts path geometry · created 2026-10-07 · status
   `working`
 
+- **[gpui-lab](./gpui-lab/README.md)** — learning prototype for GPUI Kit
+  (`gpui-kit 1.2.0` / GPUI 0.3.0): one shared Rust view crate (`app`) rendered
+  by two entry crates — a native window (`native`, `sysinfo` live metrics) and
+  a browser build (`wasm` cdylib + Vite frontend, single-threaded stable wasm,
+  embedded IBM Plex Sans, on-demand icons); pages for common controls, forms +
+  overlays (dialog/sheet/notification/popover), 10k-row virtualized sortable
+  DataTable, static line/area/bar/pie/radar charts and a 1s live chart, theme
+  tokens, actions/key bindings + command palette + async task; verified by 2
+  unit + 4 headless UI tests, clippy/fmt on host and wasm32, and a
+  headless-Chrome smoke check (wasm 29 MB raw / 7.8 MB gzip) · created
+  2027-01-01 · status `experimental`
+
 ## Maps
 
 - **[protomaps-map-view](./protomaps-map-view/README.md)** — React + Vite + TS

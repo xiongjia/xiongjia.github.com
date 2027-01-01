@@ -1,0 +1,24 @@
+[package]
+name = "gpui-lab-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Platform-agnostic views and state. No entry point lives here, so this crate
+# must not depend on `sysinfo`, `wasm-bindgen`, or any OS API.
+#
+# `default-features = false` drops gpui-kit's `web-threads` feature (which
+# needs nightly + shared memory). Native keeps the defaults anyway through
+# feature unification with the `native` crate; the wasm build never sees them.
+[dependencies]
+gpui-kit = { workspace = true, default-features = false, features = [
+    "gpui-pre",
+    "component",
+    "assets",
+] }
+
+# UI integration tests observe components through `test-support`. Kept as a
+# dev-dependency so the application builds never enable observation.
+[dev-dependencies]
+gpui-kit = { version = "=1.2.0", features = ["test-support"] }

@@ -1,0 +1,22 @@
+[package]
+name = "gpui-lab-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+# The browser entry point. `default-features = false` drops gpui-kit's
+# `web-threads` feature so the build stays on stable Rust and single-threaded
+# WebAssembly (no shared memory, no COOP/COEP headers).
+[dependencies]
+gpui-kit = { workspace = true, default-features = false, features = [
+    "gpui-pre",
+    "component",
+    "assets",
+] }
+gpui-lab-app = { path = "../app" }
+console_error_panic_hook = "0.1"
+wasm-bindgen = "0.2"

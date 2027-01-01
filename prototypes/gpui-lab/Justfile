@@ -1,0 +1,51 @@
+# Command recipes for the gpui-lab prototype.
+# Requires: just (https://github.com/casey/just), cargo, bun; wasm-bindgen-cli
+# matching the version in Cargo.lock for the web recipes.
+
+# Run the native window
+run:
+    cargo run -p gpui-lab-native
+
+# Unit tests + headless UI integration tests
+test:
+    cargo test -p gpui-lab-app
+
+# Format Rust code
+fmt:
+    cargo fmt --all
+
+# What CI would check for this prototype: formatting and clippy
+check: check-wasm
+    cargo fmt --all -- --check
+    cargo clippy -p gpui-lab-app -p gpui-lab-native --all-targets -- -D warnings
+
+# Copy the default icon set for the wasm asset loader (`/static/assets/icons/`).
+# The crate version below must match the `gpui-kit` pin in Cargo.toml.
+web-icons:
+    @set -e; src=$(ls -d ~/.cargo/registry/src/*/gpui-kit-assets-1.2.0 | head -1); \
+    dest=web/public/static/assets/icons; \
+    mkdir -p "$dest"; \
+    while read -r path; do cp "$src/assets/$path" "$dest/$(basename "$path")"; done < "$src/default-icons.txt"; \
+    echo "copied $(ls "$dest" | wc -l | tr -d ' ') icons"
+
+# Build the WebAssembly module and its JS bindings, then copy the icons
+web-wasm: web-icons
+    cargo rustc -p gpui-lab-wasm --target wasm32-unknown-unknown --release -- -C link-arg=-zstack-size=8388608
+    wasm-bindgen target/wasm32-unknown-unknown/release/gpui_lab_wasm.wasm --out-dir web/public/wasm --target web --no-typescript
+
+# Production web bundle in web/dist
+web-build: web-wasm
+    cd web && bun install && bun run build
+
+# Vite dev server at http://localhost:3000 (re-run `just web-wasm` after Rust edits)
+web-dev: web-wasm
+    cd web && bun install && bun run dev
+
+# Serve the production bundle locally
+web-preview: web-build
+    cd web && bun run preview
+
+# Lint the wasm entry against its real target (the browser entry only compiles
+# for wasm32, so it is checked separately)
+check-wasm:
+    cargo clippy -p gpui-lab-wasm --target wasm32-unknown-unknown -- -D warnings

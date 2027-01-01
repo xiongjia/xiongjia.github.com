@@ -27,6 +27,7 @@ hide:
 | [rust-patterns](#rust-patterns)                     | [Rust](#rust)                     | 🟡 Experimental | 2026-09-25 |
 | [tauri-demo](#tauri-demo)                           | [Desktop](#desktop)               | 🟢 Working      | 2026-10-07 |
 | [web-harvester](#web-harvester)                     | [Scraping](#scraping)             | 🟢 Working      | 2026-10-25 |
+| [gpui-lab](#gpui-lab)                               | [Desktop](#desktop)               | 🟡 Experimental | 2027-01-01 |
 
 状态：🟡 Experimental（实验性，随时变化）· 🟢 Working（已验证可用）· ⏸️ Shelved（搁置）· ✅ Done（完成）· 🗑️ Abandoned（废弃）
 
@@ -210,6 +211,41 @@ Tauri 2 桌面 Dashboard 原型：Rust 采集本机指标 → IPC → React + sh
 - 打包未做（`tauri build` 的 `.app` 约 4.2 MB），README 记录了
   `recharts 3.x`、APFS 卷重复上报等踩坑
 - :simple-github: [Source](https://github.com/xiongjia/xiongjia.github.com/tree/master/prototypes/tauri-demo)
+
+### gpui-lab
+
+GPUI Kit（`gpui-kit 1.2.0`，内置 GPUI `0.3.0`）的学习原型：**同一份 Rust
+视图代码**同时跑在原生桌面窗口和浏览器（WebAssembly）两个宿主里。
+
+- 结构：Cargo workspace 三个小 crate + 一个 Vite 前端 —— `app` 放共享视图与
+  状态（无平台 API、**零 `#[cfg(target_arch)]`**），`native` 是原生入口（gpui-kit
+  默认 feature + `sysinfo`），`wasm` 是 cdylib 入口（`#[wasm_bindgen] run(origin)`），
+  `web` 是 Vite 前端；拆 workspace 是因为 Cargo feature 不按 target 分，浏览器端
+  必须关掉 `web-threads`（要 nightly）而原生端保留默认
+- 8 个页面：常用控件（Button/Input/Select/Checkbox/Switch/Radio/Slider/Progress/
+  Badge/Tag/Avatar/Kbd）、表单与浮层（Form 必填校验 + DatePicker + Dialog/Sheet/
+  Notification/Popover/Tooltip）、数据展示（1 万行虚拟滚动可排序 DataTable +
+  delegate List + Tabs + Accordion）、静态图表（Line/Area/Bar/Pie 环形/Radar）、
+  实时图表（1s tick、60 点滑窗、暂停/恢复）、主题（亮/暗 + 语义色板 + 控件尺寸）、
+  交互（action + `cmd-i` 快捷键、focus、异步任务、Command 面板）、Web 边界说明
+- 双入口差异只关在两个入口 crate：feature 集、启动方式（`application().run` vs
+  `web_init()` + `single_threaded_web()` + `run_embedded`，并把 `ApplicationHandle`
+  存进 `thread_local` 保活）、字体（浏览器嵌 IBM Plex Sans）、图标 endpoint
+  （`<origin>/static`，绝对 URL）、度量源（`sysinfo` vs 合成数据）
+- 验证：2 个单测 + 4 个 headless UI 集成测试（`#[gpui_kit::test]`：首屏渲染、点
+  复选框、`cmd-i` 快捷键计数、侧栏导航 + 切暗色主题）；`just check` 跑 fmt +
+  clippy（host 与 `wasm32-unknown-unknown`）；headless Chrome 冒烟：loading 被替换、
+  `<canvas>` 存在、WebGPU 初始化成功、wasm 与图标请求 200，console 只剩 GPUI 自身的
+  信息/瞬时资源提示与 mono 字体回退警告
+- 体积/成本：wasm release 29 MB（gzip 7.8 MB），首次 wasm release 编译 2m22s、
+  增量约 4s；原生增量编译约 3s
+- 踩坑记录（README 有完整说明）：浏览器端 `Assets::new` 必须是绝对 URL（用相对路径
+  时 `reqwest` 报 `builder error`，图标全 404）；wasm 链接要
+  `-C link-arg=-zstack-size=8388608`（默认 1 MiB 栈会溢出）；不能用单 crate 同时
+  兼顾两端 feature
+- 未覆盖：Candlestick/Sankey 图表、TimeField、Tree/Dock 未演示；web 产物只本机跑、
+  不部署
+- :simple-github: [Source](https://github.com/xiongjia/xiongjia.github.com/tree/master/prototypes/gpui-lab)
 
 ______________________________________________________________________
 
