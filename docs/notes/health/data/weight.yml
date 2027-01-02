@@ -103,5 +103,5 @@ weeks:
   # Week 22 — Mon 2026-12-21
   - days: [82.10, 82.10, null, null, null, null, null]
   # Week 23 — Mon 2026-12-28
-  - days: [null, null, 82.20, 82.70, 82.70, null, null]
+  - days: [null, null, 82.20, 82.70, 82.70, 82.70, null]
 
